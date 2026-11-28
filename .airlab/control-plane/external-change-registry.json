@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-11-28T08:51:43Z"
+      "cursor_merged_at": "2026-11-28T14:10:04Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -11237,6 +11237,23 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1c494920fb9dadd31532a7768d9c4a315a2a49b0",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "2d210ef0445001bfbc59",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-28T14:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "bf586173436e6c07b2c325071d617b1ba63797cc",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-28T14:10:04Z",
+      "title": "fix(assistant): shared public-evidence gate across LOCAL CLOUD HYBRID (#1330)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/bf586173436e6c07b2c325071d617b1ba63797cc",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -11247,35 +11264,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-11-28T13:39:08Z",
+  "last_scan_at": "2026-11-28T14:39:02Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-11-28T13:39:08Z",
+      "last_success_at": "2026-11-28T14:39:02Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-11-28T13:39:08Z",
+      "last_success_at": "2026-11-28T14:39:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-11-28T13:39:08Z",
+      "last_success_at": "2026-11-28T14:39:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-11-28T13:39:08Z",
+      "last_success_at": "2026-11-28T14:39:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-11-28T13:39:08Z",
+      "last_success_at": "2026-11-28T14:39:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
