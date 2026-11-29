@@ -26,7 +26,7 @@
     {
       "repository": "pilialvu75-hue/AI-Orchestrator-Module-Researcher",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-11-29T15:54:34Z"
+      "cursor_merged_at": "2026-11-29T18:20:37Z"
     },
     {
       "repository": "pilialvu75-hue/Ai_orchestrator-prova",
@@ -11305,6 +11305,40 @@
       "url": "https://github.com/pilialvu75-hue/AI-Orchestrator-Module-Researcher/commit/61cd6c6666021a0c4c3583dfd607864f438b463e",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "5c29494e384f4de98886",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-29T18:39:10Z",
+      "repository": "pilialvu75-hue/AI-Orchestrator-Module-Researcher",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "8fe2d2135d3e9c21e5258e94cc66bc3509bcc5cb",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-29T18:20:26Z",
+      "title": "Fix diversified intake publication scope",
+      "url": "https://github.com/pilialvu75-hue/AI-Orchestrator-Module-Researcher/commit/8fe2d2135d3e9c21e5258e94cc66bc3509bcc5cb",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "9612b0029ee690b8dddf",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-29T18:39:10Z",
+      "repository": "pilialvu75-hue/AI-Orchestrator-Module-Researcher",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "7286596466257bb060bd17668aa02e4d17b2be1c",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-29T18:20:37Z",
+      "title": "Inspect nested package provenance for duplicate repositories",
+      "url": "https://github.com/pilialvu75-hue/AI-Orchestrator-Module-Researcher/commit/7286596466257bb060bd17668aa02e4d17b2be1c",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -11315,35 +11349,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-11-29T17:39:14Z",
+  "last_scan_at": "2026-11-29T18:39:10Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-11-29T17:39:14Z",
+      "last_success_at": "2026-11-29T18:39:10Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-11-29T17:39:14Z",
+      "last_success_at": "2026-11-29T18:39:10Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-11-29T17:39:14Z",
+      "last_success_at": "2026-11-29T18:39:10Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-11-29T17:39:14Z",
+      "last_success_at": "2026-11-29T18:39:10Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-11-29T17:39:14Z",
+      "last_success_at": "2026-11-29T18:39:10Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
