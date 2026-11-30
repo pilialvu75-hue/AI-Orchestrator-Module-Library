@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-11-29T20:50:16Z"
+      "cursor_merged_at": "2026-11-30T05:40:26Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -11356,6 +11356,74 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/e61ef916d7fb95ae429a81fb0fae5c5d1aa8a6ec",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "cf2a87ac8c0e81d2b7a9",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-30T05:40:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "24e36b957328936cf4efc0e2e6b70f4bc35e8b77",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-30T05:22:04Z",
+      "title": "feat(assistant): automatic public search and first parallel answer verification (#1333)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/24e36b957328936cf4efc0e2e6b70f4bc35e8b77",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "56b38cff141d62d5acd9",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-30T05:40:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "6ef0a0a0322ceb04bcc61be488c83708c403a9ce",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-30T05:33:50Z",
+      "title": "ops(web): request owner-authorized manual NVIDIA trial routes (#1334)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/6ef0a0a0322ceb04bcc61be488c83708c403a9ce",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "600d999de9a38c23f370",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-30T05:40:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "af94d7068255479b2326d0775d8b478d48f84f78",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-30T05:38:17Z",
+      "title": "ops(web): print sanitized NVIDIA builder readiness (#1335)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/af94d7068255479b2326d0775d8b478d48f84f78",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "450517841abc72abf965",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-30T05:40:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "073ffe48dc3549707d366af6f6a938d061d092ad",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-30T05:40:26Z",
+      "title": "ops(web): gated owner-only NVIDIA private trial builder (#1336)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/073ffe48dc3549707d366af6f6a938d061d092ad",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -11366,35 +11434,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-11-30T04:41:40Z",
+  "last_scan_at": "2026-11-30T05:40:47Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-11-30T04:41:40Z",
+      "last_success_at": "2026-11-30T05:40:47Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-11-30T04:41:40Z",
+      "last_success_at": "2026-11-30T05:40:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-11-30T04:41:40Z",
+      "last_success_at": "2026-11-30T05:40:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-11-30T04:41:40Z",
+      "last_success_at": "2026-11-30T05:40:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-11-30T04:41:40Z",
+      "last_success_at": "2026-11-30T05:40:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
