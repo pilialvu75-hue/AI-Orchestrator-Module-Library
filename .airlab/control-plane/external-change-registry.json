@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-11-30T13:02:38Z"
+      "cursor_merged_at": "2026-11-30T14:22:31Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -11628,6 +11628,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/01a9d23ba3f16406d5c633da23bde78b235115a3",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "8d3344fe0bef6e50d79f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-30T14:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "abb752ecac964a2337cebc1d159475aaea111de0",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-30T13:23:26Z",
+      "title": "perf(logging): consolidate cached UTF-8 byte accounting and regression tests",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/abb752ecac964a2337cebc1d159475aaea111de0",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "4c3fb639af5906c8e7cb",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-30T14:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "ef5eedaf7045e937857eb07f08a0b4887a21359e",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-30T13:23:28Z",
+      "title": "perf(logging): consolidate cached UTF-8 byte accounting and regression tests",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ef5eedaf7045e937857eb07f08a0b4887a21359e",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "062d1eaf577a3354c91e",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-30T14:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "2a7e77d9e239063867b0ca91e27187c5461397ce",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-30T14:22:31Z",
+      "title": "Merge pull request #1342 from pilialvu75-hue/fix/p0b-log-current-main",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/2a7e77d9e239063867b0ca91e27187c5461397ce",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -11638,35 +11689,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-11-30T13:39:33Z",
+  "last_scan_at": "2026-11-30T14:39:03Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-11-30T13:39:33Z",
+      "last_success_at": "2026-11-30T14:39:03Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-11-30T13:39:33Z",
+      "last_success_at": "2026-11-30T14:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-11-30T13:39:33Z",
+      "last_success_at": "2026-11-30T14:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-11-30T13:39:33Z",
+      "last_success_at": "2026-11-30T14:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-11-30T13:39:33Z",
+      "last_success_at": "2026-11-30T14:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
