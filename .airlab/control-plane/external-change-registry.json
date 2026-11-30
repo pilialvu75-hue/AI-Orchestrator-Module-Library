@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-11-30T21:30:17Z"
+      "cursor_merged_at": "2026-11-30T22:12:29Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -12155,6 +12155,91 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7b5ced1eda6deb6582384c1de7363e7d4f0e85a2",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "0dd06a81e0489c378f6d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-30T22:39:12Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "eee4fc6afff3bf17c15e4c72eaf5209f3bb00f6f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-30T21:43:19Z",
+      "title": "perf(search): reuse query norms and retain bounded exact top-k",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/eee4fc6afff3bf17c15e4c72eaf5209f3bb00f6f",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "e11017a3ad65dd522666",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-30T22:39:12Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "f30912bb5e60cb0df1385796f2e18663a806d10a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-30T21:43:21Z",
+      "title": "perf(search): use exact bounded ranking and precomputed query norms",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f30912bb5e60cb0df1385796f2e18663a806d10a",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "5035ba8ce15b742657cc",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-30T22:39:12Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "0fb613346ce1389fb62b73835b38455fb992d860",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-30T21:43:24Z",
+      "title": "perf(search): use exact bounded ranking and precomputed query norms",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/0fb613346ce1389fb62b73835b38455fb992d860",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "c17edf179dbe9c0ef179",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-30T22:39:12Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "9043e48d5963e5161825a58e97ed27be143cdd60",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-30T21:43:26Z",
+      "title": "test(search): verify exact ranking against full sort and cosine compatibility",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9043e48d5963e5161825a58e97ed27be143cdd60",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "a1d9ac648dcd8cc2305d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-11-30T22:39:12Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "91061431db122d5f55a20690f094178a00f79e78",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-11-30T22:12:29Z",
+      "title": "Merge pull request #1356 from pilialvu75-hue/fix/audit-perf01-semantic-top-k",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/91061431db122d5f55a20690f094178a00f79e78",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -12165,35 +12250,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-11-30T21:39:00Z",
+  "last_scan_at": "2026-11-30T22:39:12Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-11-30T21:39:00Z",
+      "last_success_at": "2026-11-30T22:39:12Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-11-30T21:39:00Z",
+      "last_success_at": "2026-11-30T22:39:12Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-11-30T21:39:00Z",
+      "last_success_at": "2026-11-30T22:39:12Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-11-30T21:39:00Z",
+      "last_success_at": "2026-11-30T22:39:12Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-11-30T21:39:00Z",
+      "last_success_at": "2026-11-30T22:39:12Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
