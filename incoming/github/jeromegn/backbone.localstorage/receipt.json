@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/jeromegn/Backbone.localStorage",
+  "commit": "190aa9e4e823a2f24d617a966376497351e62feb",
+  "package": "Backbone.localStorage",
+  "status": "SOURCE_REFERENCE_ONLY",
+  "license": "MIT",
+  "license_path": "LICENSE",
+  "static_security": {
+    "verdict": "CLEAR",
+    "scanned_files": 9,
+    "executed_untrusted_code": false
+  },
+  "security": "selected source static screening only; not full repository or antivirus clearance",
+  "files": {
+    "LICENSE": "ee4a6a8da46c49d94e0c65b16e71627fe4d9326a297d456c3822577513b0f858",
+    "build/backbone.localStorage.js": "1989e9f793f5f2eccd2bffeea7778ff5767e3fd7a30e525dce6afc20624165b8",
+    "build/backbone.localStorage.min.js": "f65286ccde89e150d000b502acbaf445c450f94c5fb54145665ea71d2b624466",
+    "karma.conf.js": "f1bbc6c91c04183be86a0bdc25bb484f1a464e819556ac6fd3f3f33e575d19b6",
+    "package.json": "2de60af072e41eb2b309e673e4d5d4dcfae7a2198dd5b6ad6cc6e5ac70b2d84d",
+    "src/driver.js": "655cdd45ebc5138eaacad170f7dcecd21421adb52f40b484b69f36fa31140be2",
+    "src/localstorage.js": "29299d26a0a639c6bacde0ee1f08240c6e4f676473167564dbbf31f886358240",
+    "src/sync.js": "b4f9c4f7d3d3a51ea6bb729d6980ab68c9051b61382390d8c21c4ac2d342ddf4",
+    "src/utils.js": "c45a2fb6e51ba6bf6dc44a7d09b66a55acae75e445300f4f779870d0183f061b",
+    "webpack.config.js": "b63235bd1e3a24ce789f11b8779e32f3b4c7a2cf01edd5315c6075dc063afa3b"
+  }
+}
