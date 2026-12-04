@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-04T03:32:27Z"
+      "cursor_merged_at": "2026-12-04T20:19:10Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -13957,6 +13957,91 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/01b7b741f0eae2ebea2fd395cee7fe7bd25a0d99",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "f0dd4b34ab28392c4386",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-04T20:39:25Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "4369ca8744fc51fc287ad034e31922ade21fa9cb",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-04T19:25:50Z",
+      "title": "Gate Web workspaces by role and isolate customer projects",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/4369ca8744fc51fc287ad034e31922ade21fa9cb",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "e8aff1ece2f82b3514e8",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-04T20:39:25Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "b210a1b308c389cecb08243958795815ed845c3f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-04T19:26:46Z",
+      "title": "Keep shared apps scoped and authorize customer runtime records",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/b210a1b308c389cecb08243958795815ed845c3f",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "6eb133f6d194b24c58d5",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-04T20:39:25Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1150ce02cb85c9437170cd424192db2bc7fc4e05",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-04T19:52:00Z",
+      "title": "Add owner controls for Web invitations and recent presence",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1150ce02cb85c9437170cd424192db2bc7fc4e05",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "ca96d631b330cd775c90",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-04T20:39:25Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1b037ad1eb9cd8e8300fa60a440a3ef637323a04",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-04T20:03:05Z",
+      "title": "Update local D1 migration assertion for client presence",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1b037ad1eb9cd8e8300fa60a440a3ef637323a04",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "aa7edf396b26da1b781b",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-04T20:39:25Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "0107c1c960dfd6b1e0dc3c3e9e0d03126dccc4e4",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-04T20:19:10Z",
+      "title": "Merge pull request #1378 from pilialvu75-hue/aivexus-web/customer-project-isolation",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/0107c1c960dfd6b1e0dc3c3e9e0d03126dccc4e4",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -13967,35 +14052,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-04T19:39:35Z",
+  "last_scan_at": "2026-12-04T20:39:25Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-04T19:39:35Z",
+      "last_success_at": "2026-12-04T20:39:25Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-04T19:39:35Z",
+      "last_success_at": "2026-12-04T20:39:25Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-04T19:39:35Z",
+      "last_success_at": "2026-12-04T20:39:25Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-04T19:39:35Z",
+      "last_success_at": "2026-12-04T20:39:25Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-04T19:39:35Z",
+      "last_success_at": "2026-12-04T20:39:25Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
