@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-06T20:23:53Z"
+      "cursor_merged_at": "2026-12-06T22:02:28Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -15062,6 +15062,74 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/88010a0fbe017f6a850d5b5c14d98bad3b67e3cf",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "66301dd11af7b60fa8ef",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T22:38:59Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1e3c63b376bb51274ac48f2b08b64eb3c7de58d2",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T21:56:47Z",
+      "title": "fix(web): Comics 3-6 panels, multi-character FLUX and Gemma 502 checks (#1404)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1e3c63b376bb51274ac48f2b08b64eb3c7de58d2",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "66b2979b972a3e2b51e0",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T22:38:59Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "b90351e7e9f0fafe23f74502275f991764de7366",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T21:57:28Z",
+      "title": "ops(web): private Comics multi-character release request (#1405)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/b90351e7e9f0fafe23f74502275f991764de7366",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "8cef2155a715bdd32cbd",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T22:38:59Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "c2f07efe71310a7c5d1b8087082e714e50b3886a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T21:58:05Z",
+      "title": "ops(web): gated one-time Comics multi-cast provenance tag (#1406)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/c2f07efe71310a7c5d1b8087082e714e50b3886a",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "c86751ff57d9effceedd",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T22:38:59Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "3caf7a412845a594f8e907b61f2908a9c22c5232",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T22:02:28Z",
+      "title": "ops(web): remove temporary Comics multi-cast tag writer (#1407)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3caf7a412845a594f8e907b61f2908a9c22c5232",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -15072,35 +15140,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-06T21:39:10Z",
+  "last_scan_at": "2026-12-06T22:38:59Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-06T21:39:10Z",
+      "last_success_at": "2026-12-06T22:38:59Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-06T21:39:10Z",
+      "last_success_at": "2026-12-06T22:38:59Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-06T21:39:10Z",
+      "last_success_at": "2026-12-06T22:38:59Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-06T21:39:10Z",
+      "last_success_at": "2026-12-06T22:38:59Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-06T21:39:10Z",
+      "last_success_at": "2026-12-06T22:38:59Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
