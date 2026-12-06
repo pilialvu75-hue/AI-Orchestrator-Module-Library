@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-06T12:59:01Z"
+      "cursor_merged_at": "2026-12-06T15:12:50Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -14756,6 +14756,74 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/46e5bc441a19bbec9632365193897b436cd00717",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "82ac550bc6a8f91ff1fc",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T15:38:51Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "37669971980bb8f8aefeac0ce4cd106874504b23",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T13:08:19Z",
+      "title": "fix: require measured RAM recovery and honor cancellation after sampling",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/37669971980bb8f8aefeac0ce4cd106874504b23",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "c35129de6d9517fa2d0d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T15:38:51Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "00ac8e516e26ebdc1a8b665891deae8efb50dd8d",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T13:08:34Z",
+      "title": "test: regress incomplete telemetry and cancellation during RAM recovery",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/00ac8e516e26ebdc1a8b665891deae8efb50dd8d",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "85723aaa8de881862355",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T15:38:51Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "67b888be1425c20a2f53a36ba7960bf182a80204",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T13:09:46Z",
+      "title": "fix: use exact integer arithmetic for explicit multilingual multiplication and division",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/67b888be1425c20a2f53a36ba7960bf182a80204",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "5eb481f9f9f8519f8fa8",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T15:38:51Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "69538c14fd2fe0315385ed3d374d69eaadc53261",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T15:12:50Z",
+      "title": "Merge P0 RAM recovery and exact arithmetic regression fixes",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/69538c14fd2fe0315385ed3d374d69eaadc53261",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -14766,35 +14834,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-06T14:39:01Z",
+  "last_scan_at": "2026-12-06T15:38:51Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-06T14:39:01Z",
+      "last_success_at": "2026-12-06T15:38:51Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-06T14:39:01Z",
+      "last_success_at": "2026-12-06T15:38:51Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-06T14:39:01Z",
+      "last_success_at": "2026-12-06T15:38:51Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-06T14:39:01Z",
+      "last_success_at": "2026-12-06T15:38:51Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-06T14:39:01Z",
+      "last_success_at": "2026-12-06T15:38:51Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
