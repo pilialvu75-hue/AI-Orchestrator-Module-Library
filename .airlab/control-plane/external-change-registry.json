@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-06T15:12:50Z"
+      "cursor_merged_at": "2026-12-06T16:28:59Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -14824,6 +14824,142 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/69538c14fd2fe0315385ed3d374d69eaadc53261",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "07eb2e7e0dfc144d5b1f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T16:39:10Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "ab82e8f1d82fc903c2842c51998c64315739f523",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T15:13:52Z",
+      "title": "Merge current main into P0-A HYBRID test coverage without replacing existing tests",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ab82e8f1d82fc903c2842c51998c64315739f523",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "939c0de52586f85c2f4d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T16:39:10Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "c9cf4ed3e5df07cbb1bbdfc31c25a9e7124f8e11",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T15:15:08Z",
+      "title": "Merge current main and retain missing empty-search recovery regression",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/c9cf4ed3e5df07cbb1bbdfc31c25a9e7124f8e11",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "9b2e0c71269e42fd9ac6",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T16:39:10Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "d29f9efa64d65bd736d32f236c9435f492496669",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T15:15:29Z",
+      "title": "Merge current main into resident stream drain, retaining GPU and memory guards",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d29f9efa64d65bd736d32f236c9435f492496669",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "932a4620f9103d23748d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T16:39:10Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "49bd761e13e82adab61bd1637f18e720bb806b73",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T15:16:21Z",
+      "title": "Merge current main into Android Web evidence token budget without changing native context size",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/49bd761e13e82adab61bd1637f18e720bb806b73",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "a2b410015709b961b72c",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T16:39:10Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "5e504b8e649b8b8b2d269f8df714c9be8f0f78af",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T16:12:33Z",
+      "title": "Merge pull request #1344 from pilialvu75-hue/fix/assistant-web-recovery-20261130",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/5e504b8e649b8b8b2d269f8df714c9be8f0f78af",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "62de2dfd479c632e679d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T16:39:10Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "551936197a1e442c438ec678d051422493fb718c",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T16:12:46Z",
+      "title": "Merge pull request #1370 from pilialvu75-hue/chatgpt/p0-c-resident-stream-drain",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/551936197a1e442c438ec678d051422493fb718c",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "7933857f06ce6ef9f64a",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T16:39:10Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "ec875ee89986c260cc4ed73ca6887855ac68d40c",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T16:28:44Z",
+      "title": "Merge pull request #1368 from pilialvu75-hue/chatgpt/p0-a-hybrid-workshop-coverage",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ec875ee89986c260cc4ed73ca6887855ac68d40c",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "179ad32fea1aaf6b1807",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-06T16:39:10Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "ea75445a85ecc3d2c4cdc6a64a4b00c1ec54c5cc",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-06T16:28:59Z",
+      "title": "Merge pull request #1366 from pilialvu75-hue/fix/android-web-context-budget-dec02",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ea75445a85ecc3d2c4cdc6a64a4b00c1ec54c5cc",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -14834,35 +14970,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-06T15:38:51Z",
+  "last_scan_at": "2026-12-06T16:39:10Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-06T15:38:51Z",
+      "last_success_at": "2026-12-06T16:39:10Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-06T15:38:51Z",
+      "last_success_at": "2026-12-06T16:39:10Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-06T15:38:51Z",
+      "last_success_at": "2026-12-06T16:39:10Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-06T15:38:51Z",
+      "last_success_at": "2026-12-06T16:39:10Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-06T15:38:51Z",
+      "last_success_at": "2026-12-06T16:39:10Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
