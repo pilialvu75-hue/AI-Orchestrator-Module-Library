@@ -1,0 +1,88 @@
+{
+  "source": "backend-ab-20261207-151608.json",
+  "source_sha256": "98045294198895d17348da627dab5a5d5229c9b396b14bcd3d7361bdc6b811bd",
+  "hardware": "ASUS user physical run; CPU only",
+  "model": "Qwen2.5 3B Instruct Q4_K_M (user-selected filename)",
+  "model_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+  "backend_sha256": "0c4e85bc42c99f1383d94cdeedb51ff88ebfc378b80169c01fd2025ae40d577e",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "pairs": 6,
+  "median_speed_ratio": 1.0028531373303449,
+  "all_text_equal": true,
+  "all_token_ids_equal": true,
+  "all_counts_equal": true,
+  "baseline_tps_mean": 10.843173829569007,
+  "ngram_tps_mean": 10.998998805084785,
+  "wall_total_baseline": 36.45299999997951,
+  "wall_total_ngram": 36.17100000008941,
+  "paired_results": [
+    {
+      "prompt_index": 0,
+      "repeat": 0,
+      "baseline_tps": 10.421396616023642,
+      "variant_tps": 10.888159247797567,
+      "speed_ratio": 1.0447888751356267,
+      "text_equal": true,
+      "token_equal": true,
+      "count_equal": true
+    },
+    {
+      "prompt_index": 0,
+      "repeat": 1,
+      "baseline_tps": 10.534061889118465,
+      "variant_tps": 11.058319823460067,
+      "speed_ratio": 1.0497678806010389,
+      "text_equal": true,
+      "token_equal": true,
+      "count_equal": true
+    },
+    {
+      "prompt_index": 1,
+      "repeat": 0,
+      "baseline_tps": 10.98132999593865,
+      "variant_tps": 11.075526830287945,
+      "speed_ratio": 1.0085779076290515,
+      "text_equal": true,
+      "token_equal": true,
+      "count_equal": true
+    },
+    {
+      "prompt_index": 1,
+      "repeat": 1,
+      "baseline_tps": 11.022460976114154,
+      "variant_tps": 10.961342823652352,
+      "speed_ratio": 0.9944551264373496,
+      "text_equal": true,
+      "token_equal": true,
+      "count_equal": true
+    },
+    {
+      "prompt_index": 2,
+      "repeat": 0,
+      "baseline_tps": 11.047534207900565,
+      "variant_tps": 10.990122845150912,
+      "speed_ratio": 0.9948032419117928,
+      "text_equal": true,
+      "token_equal": true,
+      "count_equal": true
+    },
+    {
+      "prompt_index": 2,
+      "repeat": 1,
+      "baseline_tps": 11.052259292318574,
+      "variant_tps": 11.020521260159871,
+      "speed_ratio": 0.9971283670316384,
+      "text_equal": true,
+      "token_equal": true,
+      "count_equal": true
+    }
+  ],
+  "status": "MEASURED_NOT_QUALIFIED",
+  "limitations": [
+    "64 tokens per request",
+    "fixed order baseline then ngram",
+    "no draft counters",
+    "no RAM/VRAM or TTFT",
+    "no significant general speedup established"
+  ]
+}
