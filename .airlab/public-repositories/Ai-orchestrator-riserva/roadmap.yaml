@@ -1,3 +1,20 @@
+# RESEARCH-20261207-RD-BETA-002 — isolated prototype evidence, INFORMATION ONLY.
+# Source: https://github.com/pilialvu75-hue/AI-Orchestrator-Module-Library/tree/2ac1b54944c27ae83f27139dabd453cdcb1c8623/.airlab/research-prototypes/rd-beta-001
+# 13 source/evidence files match the locally tested files by Git blob SHA.
+# Local Linux/Python 3.13.5: beta 001 9/9 tests; beta 002 14/14 tests, including
+# two mock backend process lifecycles. No actual LLM, GPU or physical-device result.
+# Beta 001: immutable file-backed record cache, bounded payload LRU, synthetic MoE
+# route replay, exact offline n-gram replay, tiny masked-attention/delta-rule references.
+# Synthetic trace: 2,500 accesses, 1 MiB cached payload, 2,268 hits; file cache timing
+# is not SSD throughput or neural inference performance. Beta 002 adds an optional
+# CPU-only local llama-server A/B runner for supported ngram-simple vs baseline,
+# with memory preflight, local GGUF, process cleanup and paired output checks.
+# Not a module promotion, integration approval, runtime claim, lane or new priority.
+# Researcher/Curation and Runtime Core can consult evidence at normal checkpoints;
+# no reimplementation of upstream n-gram or MoE cache where already supported.
+# Actual GGUF runs, target memory/thermal/quality metrics, Engram/MTP compatibility,
+# licensing/intake and non-regression remain open. No production merge of lab code.
+#
 # RESEARCH-20261207-QWEN4 — owner-requested research advisory (2026-12-07).
 # INFORMATION ONLY / deferred: not a work item, claim, dependency, priority or next action.
 # Read alongside existing CANT-INF1 and shared runtime/platform inference policy; no change
