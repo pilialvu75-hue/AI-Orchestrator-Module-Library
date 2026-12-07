@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-07T09:18:38Z"
+      "cursor_merged_at": "2026-12-07T09:57:31Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -15232,6 +15232,91 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/154442e024d7de0b845dff9daa226c30cf39b5ac",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "53adc1142a03723e6b42",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T10:39:25Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "9d344b5436fe713570ee8a5ecdb03e9422528232",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T09:50:52Z",
+      "title": "Merge pull request #1328 from pilialvu75-hue/fix/cloud-auto-http-failure-classification",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9d344b5436fe713570ee8a5ecdb03e9422528232",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "ccc5fb427a55b2b72f93",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T10:39:25Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "76241cc70f2d8aae9822fd87675d853198816785",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T09:51:24Z",
+      "title": "Merge pull request #1269 from pilialvu75-hue/fix/h54-cloud-error-local-fallback-20261121",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/76241cc70f2d8aae9822fd87675d853198816785",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "e9e015c748e9134b667d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T10:39:25Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "ee8f79360390f31d64f47156a38539512491ed89",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T09:52:05Z",
+      "title": "Merge pull request #1365 from pilialvu75-hue/fix/cantiere-cloud-role-runtime-20261202",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ee8f79360390f31d64f47156a38539512491ed89",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "30c7402f19831807c9ae",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T10:39:25Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "3386b5abf26b63831945e4712223a9d3ec08e36a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T09:57:01Z",
+      "title": "docs(hybrid): reconcile approved cognitive continuity roadmap with integrated H54 and H55 gates",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3386b5abf26b63831945e4712223a9d3ec08e36a",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "23385c44dcda42d85914",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T10:39:25Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "68a7db908e2644072a95ad855d72c802a1f27818",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T09:57:31Z",
+      "title": "Merge HYBRID cognitive continuity roadmap reconciliation",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/68a7db908e2644072a95ad855d72c802a1f27818",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -15242,35 +15327,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-07T09:40:06Z",
+  "last_scan_at": "2026-12-07T10:39:25Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-07T09:40:06Z",
+      "last_success_at": "2026-12-07T10:39:25Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-07T09:40:06Z",
+      "last_success_at": "2026-12-07T10:39:25Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-07T09:40:06Z",
+      "last_success_at": "2026-12-07T10:39:25Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-07T09:40:06Z",
+      "last_success_at": "2026-12-07T10:39:25Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-07T09:40:06Z",
+      "last_success_at": "2026-12-07T10:39:25Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
