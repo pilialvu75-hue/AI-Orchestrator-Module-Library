@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-07T20:49:44Z"
+      "cursor_merged_at": "2026-12-07T23:18:31Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -15470,6 +15470,125 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/db5089bc1e04fa48187488ad2066c43de74886f5",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "d1fd1ab732c537269af7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T23:39:00Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "546f3f1b10cdbfb0f6b19f6ade84a9c5e50cec95",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T23:03:40Z",
+      "title": "fix(web): localize Image Studio UI and commands (#1419)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/546f3f1b10cdbfb0f6b19f6ade84a9c5e50cec95",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "6ec76206816bf31d2dd4",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T23:39:00Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "87fafa87daa20a71ffe659618c30c35eab686dc3",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T23:04:02Z",
+      "title": "feat(web): projects-first desktop navigation rail (#1420)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/87fafa87daa20a71ffe659618c30c35eab686dc3",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "57d98704b2561180cf6b",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T23:39:00Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "b115b3163bd915039c467349ebf8f4e843f64c0a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T23:09:33Z",
+      "title": "fix(web): complete Web Counter multilingual labels (#1422)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/b115b3163bd915039c467349ebf8f4e843f64c0a",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "b559adaa0022b299a323",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T23:39:00Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "2c716eee2758c1608c9cb4f38278a48d48913477",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T23:13:25Z",
+      "title": "fix(web): clarify service status and desktop-only capabilities (#1423)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/2c716eee2758c1608c9cb4f38278a48d48913477",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "f7f6ddb064a73fbeb50d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T23:39:00Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "de22c31605eb73b7041c2a294afc7f8639eb6925",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T23:14:15Z",
+      "title": "ops(web): protected private UX and i18n deployment request (#1424)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/de22c31605eb73b7041c2a294afc7f8639eb6925",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "63b4fa3a485af83f41c5",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T23:39:00Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "04ae78c0dded2e713a407c6c25b5386b8f089f60",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T23:15:14Z",
+      "title": "ops(web): create one-time UX/i18n provenance tag (#1425)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/04ae78c0dded2e713a407c6c25b5386b8f089f60",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "4cc1f5a5a3e85558c26e",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T23:39:00Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "2abc3bcfdabb0234b7954f2c206b368b83a9bfd0",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T23:18:31Z",
+      "title": "ops(web): remove temporary UX/i18n tag writer after protected release (#1426)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/2abc3bcfdabb0234b7954f2c206b368b83a9bfd0",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -15480,35 +15599,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-07T22:39:20Z",
+  "last_scan_at": "2026-12-07T23:39:00Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-07T22:39:20Z",
+      "last_success_at": "2026-12-07T23:39:00Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-07T22:39:20Z",
+      "last_success_at": "2026-12-07T23:39:00Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-07T22:39:20Z",
+      "last_success_at": "2026-12-07T23:39:00Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-07T22:39:20Z",
+      "last_success_at": "2026-12-07T23:39:00Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-07T22:39:20Z",
+      "last_success_at": "2026-12-07T23:39:00Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
