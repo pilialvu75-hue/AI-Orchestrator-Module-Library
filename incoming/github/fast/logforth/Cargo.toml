@@ -1,0 +1,88 @@
+# Copyright 2024 FastLabs Developers
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+[workspace]
+members = [
+  "appenders/*",
+  "bridges/*",
+  "core",
+  "diagnostics/*",
+  "examples",
+  "filters/*",
+  "layouts/*",
+  "libs/*",
+  "logforth",
+  "tests-integration",
+  "xtask",
+]
+resolver = "3"
+
+[workspace.package]
+categories = ["development-tools::debugging"]
+edition = "2024"
+license = "Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/fast/logforth"
+rust-version = "1.91.0"
+
+[workspace.dependencies]
+# Workspace dependencies
+logforth = { version = "0.31.0", path = "logforth" }
+logforth-append-async = { version = "0.5.0", path = "appenders/async" }
+logforth-append-fastrace = { version = "0.5.0", path = "appenders/fastrace" }
+logforth-append-file = { version = "0.5.0", path = "appenders/file" }
+logforth-append-journald = { version = "0.5.0", path = "appenders/journald" }
+logforth-append-opentelemetry = { version = "0.5.0", path = "appenders/opentelemetry" }
+logforth-append-syslog = { version = "0.5.0", path = "appenders/syslog" }
+logforth-bridge-log = { version = "0.5.0", path = "bridges/log" }
+logforth-core = { version = "0.5.0", path = "core" }
+logforth-diagnostic-fastrace = { version = "0.5.0", path = "diagnostics/fastrace" }
+logforth-diagnostic-task-local = { version = "0.5.0", path = "diagnostics/task-local" }
+logforth-filter-rustlog = { version = "0.5.0", path = "filters/rustlog" }
+logforth-layout-google-cloud-logging = { version = "0.5.0", path = "layouts/google-cloud-logging" }
+logforth-layout-json = { version = "0.5.0", path = "layouts/json" }
+logforth-layout-logfmt = { version = "0.5.0", path = "layouts/logfmt" }
+logforth-layout-text = { version = "0.5.0", path = "layouts/text" }
+logforth-logfmt = { version = "0.1.0", path = "libs/logfmt" }
+logforth-syslog = { version = "0.1.0", path = "libs/syslog" }
+
+# Crates.io dependencies
+anstyle = { version = "1.0.14" }
+cargo_metadata = { version = "0.23.1" }
+clap = { version = "4.5.49", features = ["derive"] }
+fastrace = { version = "0.7" }
+jiff = { version = "1.0" }
+libc = { version = "0.2.162" }
+log = { version = "0.4.31", default-features = false }
+opentelemetry = { version = "0.33.1", default-features = false }
+opentelemetry-otlp = { version = "0.33.1", default-features = false }
+opentelemetry_sdk = { version = "0.33.1", default-features = false }
+semver = { version = "1.0", features = ["serde"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = { version = "1.0" }
+tempfile = { version = "3.16" }
+tokio = { version = "1.53.1", default-features = false }
+toml = { version = "1.0" }
+which = { version = "8.0.0" }
+
+[workspace.lints.rust]
+unknown_lints = "deny"
+unsafe_code = "deny"
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
+
+[workspace.lints.clippy]
+allow_attributes = "deny"
+dbg_macro = "deny"
+missing_safety_doc = "deny"

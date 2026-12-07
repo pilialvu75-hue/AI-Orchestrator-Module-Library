@@ -1,0 +1,24 @@
+{
+  "source": "https://github.com/gulrak/filesystem",
+  "commit": "3812f8a6f31ed67d32272ac33fe2b85c6b2c947e",
+  "package": "filesystem",
+  "status": "SOURCE_REFERENCE_ONLY",
+  "license": "MIT",
+  "license_path": "LICENSE",
+  "static_security": {
+    "verdict": "CLEAR",
+    "scanned_files": 7,
+    "executed_untrusted_code": false
+  },
+  "security": "selected source static screening only; not full repository or antivirus clearance",
+  "files": {
+    "CMakeLists.txt": "5623ed0538bce560ac5c9bed160622f6834ed9898906d7099f3bbfef675f61b2",
+    "LICENSE": "1b265537c97cfb422ffb52492c96979943f54fab8746a6dd38d8329953d487cc",
+    "include/ghc/filesystem.hpp": "dcf4bad9677835db74185ec6c330c3e37a6671795baf0475903ff059df87d8fb",
+    "include/ghc/fs_fwd.hpp": "0dd5b290e07b87996d7039346b807202306c516b40dd1370d466df5a98a9c03a",
+    "include/ghc/fs_impl.hpp": "da3891560b53d46c485dddcbecd073d9dc43528a394befa45a5cd7b0e06978b0",
+    "include/ghc/fs_std.hpp": "9bea94db04176ec37416d32055e77ec27d119671a94562ce7325262cbde15464",
+    "include/ghc/fs_std_fwd.hpp": "48f90e3dcef690190a36b46ce62756a710da3f61223a44d44777fb634138217e",
+    "include/ghc/fs_std_impl.hpp": "ba854afaa596d42970bdfa0ba87342be045111594400a9a61c1d4765d80867d4"
+  }
+}
