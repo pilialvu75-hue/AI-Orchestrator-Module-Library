@@ -1,3 +1,12 @@
+## Shared informational handoff — RESEARCH-20261207-QWEN4 (7 December 2026)
+
+Owner request: distribute deferred inference research to **every registered lane** through this existing mandatory handoff, without changing ongoing priorities or interrupting work. See the advisory at the top of [the private Riserva roadmap](public-repositories/Ai-orchestrator-riserva/roadmap.yaml).
+
+- **Information only.** At the next normal repository read/checkpoint, consult the advisory if relevant. Continue your current task and existing next action; no new claim, dependency, lock, deadline, implementation, escalation, or reviewer relay is created by this notice. No acknowledgement is required to continue.
+- Runtime Core, Library Researcher/Curation and affected platform lanes may assess the proposals later within existing responsibilities, after checking main, open PRs, upstream support, licensing and duplicate work. Diagnostics may evaluate measurements within its existing scope. Voice/Live, Cantiere, Web, AIrLab, 3D, Games and all other registered lanes are informed for awareness only; their scope and priorities remain unchanged.
+- The operational conversations known as “Integrazione tecnologia esterna”, “Migliorare Motore”, “Chiudi cantieri HYBRID”, “Audit strutturale motore” and other engine chats must use their existing canonical lane/claim rather than start parallel implementation. No new lane or runtime is created. Qwen4-35B-A3B is not a required model; preserve LOCAL, HYBRID, CLOUD and both Live paths.
+- Publication makes the notice available to all lanes through the existing read protocol. It does not assert that a running ChatGPT conversation has received or read a message.
+
 ## Requested operating mode (15 October 2026)
 
 The project owner has requested removal of Main/Reviewer as an operational dependency for every worker lane. The reviewer automation has been disabled. **This is a migration instruction, not an assertion that the existing canonical state machine has changed.** Until an implemented and tested transition policy is merged, the existing `REVIEW_REQUIRED` and G6 rules remain enforced. Implement the replacement as a coherent migration of the control-plane manager, transactional inbox handlers, gates, worker bootstraps and tests; never forge approval or mark untested physical gates PASS. Preserve CI, provenance, security certification, claims, resource locks and runtime-device evidence. Do not send further manual Main/Reviewer relays while this migration is in progress.
