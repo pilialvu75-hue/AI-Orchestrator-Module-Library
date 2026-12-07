@@ -1,0 +1,70 @@
+{
+  "version": "0.1.0-beta.1",
+  "scope": "synthetic local file + offline replay, no LLM/GPU",
+  "file_bytes": 8388608,
+  "requests": 2500,
+  "store": [
+    {
+      "hits": 0,
+      "misses": 2500,
+      "evictions": 0,
+      "cached_payload_bytes": 0,
+      "budget_bytes": 0,
+      "seconds": 0.10324
+    },
+    {
+      "hits": 1017,
+      "misses": 1483,
+      "evictions": 1479,
+      "cached_payload_bytes": 262144,
+      "budget_bytes": 262144,
+      "seconds": 0.0632
+    },
+    {
+      "hits": 2268,
+      "misses": 232,
+      "evictions": 216,
+      "cached_payload_bytes": 1048576,
+      "budget_bytes": 1048576,
+      "seconds": 0.010985
+    }
+  ],
+  "moe": [
+    {
+      "capacity": 0,
+      "hits": 0,
+      "misses": 2500,
+      "evictions": 0
+    },
+    {
+      "capacity": 4,
+      "hits": 1017,
+      "misses": 1483,
+      "evictions": 1479
+    },
+    {
+      "capacity": 16,
+      "hits": 2268,
+      "misses": 232,
+      "evictions": 216
+    }
+  ],
+  "ngram": {
+    "repetitive": {
+      "tokens": 1100,
+      "proposed": 966,
+      "accepted": 966,
+      "replay_rounds": 135,
+      "baseline_rounds": 1100,
+      "exact": true
+    },
+    "unique": {
+      "tokens": 500,
+      "proposed": 0,
+      "accepted": 0,
+      "replay_rounds": 500,
+      "baseline_rounds": 500,
+      "exact": true
+    }
+  }
+}
