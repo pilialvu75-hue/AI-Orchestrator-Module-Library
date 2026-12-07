@@ -1,3 +1,18 @@
+# RESEARCH-20261207-RD-BETA-003 — research evidence only; no priority or claim changes.
+# Beta 002 real ASUS Windows CPU test (Qwen2.5 3B Q4_K_M): 6/6 paired text,
+# token ID and count matches; median throughput ratio 1.0028531373303449.
+# Significant acceleration NOT demonstrated. No speculative counters or RAM/VRAM
+# measurements in that run; no production promotion.
+# Beta 003 source: https://github.com/pilialvu75-hue/AI-Orchestrator-Module-Library/tree/8c3f36a10c0e8e4a813e836d8ea714dc4fc70281/.airlab/research-prototypes/rd-beta-001
+# Evidence: EVIDENCE_002.json (summary with original receipt SHA-256), TEST_003.txt.
+# 22/22 local Linux tests passed, including mocked SSE process lifecycle.
+# Windows download branch: download-rd003 (distribution only, DO NOT MERGE).
+# Alternating A/B, 128/256/512 output caps, supported n-gram variants,
+# streamed first-token event latency, sampled system RAM and NVIDIA device VRAM
+# and temperature; explicit device/memory preflight. Unknown counters stay null.
+# CPU/CUDA/Vulkan physical Beta 003 results and confirmed GPU offload remain open.
+# No production code, runtime contract, lane, priority, claim, dependency or gate change.
+#
 # RESEARCH-20261207-RD-BETA-002 — isolated prototype evidence, INFORMATION ONLY.
 # Source: https://github.com/pilialvu75-hue/AI-Orchestrator-Module-Library/tree/2ac1b54944c27ae83f27139dabd453cdcb1c8623/.airlab/research-prototypes/rd-beta-001
 # 13 source/evidence files match the locally tested files by Git blob SHA.
