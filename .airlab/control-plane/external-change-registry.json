@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-07T09:57:31Z"
+      "cursor_merged_at": "2026-12-07T18:25:20Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -15317,6 +15317,142 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/68a7db908e2644072a95ad855d72c802a1f27818",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "deb3239d3880a6055d8a",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T18:40:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "4010f665340724ad46c27153f2fceb3a3f11e0bc",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T10:04:00Z",
+      "title": "test(hybrid): assert duplicate dispatch rejection without waiting for blocked inference",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/4010f665340724ad46c27153f2fceb3a3f11e0bc",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "9dbdb2f8ddfdff57c018",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T18:40:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "efba8cfcaf84d3da0462b672aa6d81e406a98f27",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T10:06:05Z",
+      "title": "fix(hybrid): verify protected progress and plan-key writes before acknowledging checkpoint",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/efba8cfcaf84d3da0462b672aa6d81e406a98f27",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "f33caf0e46330f20d3ab",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T18:40:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "9a1073dabeab5d75f74c3e31a15947d24437236c",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T10:11:29Z",
+      "title": "fix(hybrid): authorize checkpoints against real Chat incarnation and protected device identity",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9a1073dabeab5d75f74c3e31a15947d24437236c",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "cb9840303c8bb7cc7461",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T18:40:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "323fde88b2186008fd56dd022a1125215d928e53",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T17:39:18Z",
+      "title": "Merge HYBRID H55 verified checkpoint safeguards (#1409)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/323fde88b2186008fd56dd022a1125215d928e53",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "fb4ffa283b974ccc9a01",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T18:40:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "c12b0b7f931e5ee02c7f301e622aae93080ca6c8",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T17:39:34Z",
+      "title": "Merge HYBRID H56 verified checkpoint safeguards (#1410)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/c12b0b7f931e5ee02c7f301e622aae93080ca6c8",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "6f53f8607c4589e50e40",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T18:40:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "9c90fa2dccc7fd7348735f265ee6dbe78ba0e898",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T17:39:48Z",
+      "title": "Merge HYBRID H57 real Chat checkpoint authorization (#1411)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9c90fa2dccc7fd7348735f265ee6dbe78ba0e898",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "8b34d5a94f9c89e1952c",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T18:40:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "77353092fa14f9e144d5aa89c61343f319615ca6",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T18:20:34Z",
+      "title": "fix(web): localize Account and propagate Web language to all Studio routes (#1413)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/77353092fa14f9e144d5aa89c61343f319615ca6",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "b4f58b4d303e9ca16d7a",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T18:40:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "22966637f2405ddb9e8b3eebb391f57c3fc246bd",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T18:25:20Z",
+      "title": "fix(web): localize Comic Studio IT FR EN ES (#1416)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/22966637f2405ddb9e8b3eebb391f57c3fc246bd",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -15327,35 +15463,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-07T17:39:07Z",
+  "last_scan_at": "2026-12-07T18:40:16Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-07T17:39:07Z",
+      "last_success_at": "2026-12-07T18:40:16Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-07T17:39:07Z",
+      "last_success_at": "2026-12-07T18:40:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-07T17:39:07Z",
+      "last_success_at": "2026-12-07T18:40:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-07T17:39:07Z",
+      "last_success_at": "2026-12-07T18:40:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-07T17:39:07Z",
+      "last_success_at": "2026-12-07T18:40:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
