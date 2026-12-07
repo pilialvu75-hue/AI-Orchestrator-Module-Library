@@ -227,9 +227,171 @@
       "lane": "runtime-core",
       "status": "DELETE_CANDIDATE",
       "reason": "Spark-X2.5 4B requirement is migrated and PR #744 is the live implementation record."
+    },
+    {
+      "title": "Integrazione tecnologia esterna",
+      "lane": "library-researcher",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Keep as external technology intake/qualification surface; recent chat explicitly requests PR #1397 completion (merged); #1396 merged and #1408 open (related research series, ownership of #1408 not independently bound to chat). Any shared engine edits require runtime-core claim."
+    },
+    {
+      "title": "Migliorare Motore",
+      "lane": "runtime-core",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Preferred ongoing core engine surface (proposal, not a lane assignment). Preserve S24/ASUS telemetry, RAM/cache, local inference, model/runtime benchmark and device test history."
+    },
+    {
+      "title": "Chiudi cantieri HYBRID",
+      "lane": "runtime-core",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Distinct HYBRID closure mandate; overlap with runtime-core and Beta HYBRID multipiattaforma. #1269 and #1328 now merged; #975 open; cannot equate merge with physical acceptance. Preserve unresolved work and exact active claim/branch before consolidation."
+    },
+    {
+      "title": "Beta HYBRID multipiattaforma",
+      "lane": "runtime-core",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Distinct release/validation and scheduled watch surface; consolidate implementation only after transferring beta/device acceptance and verifying automation continuity. No automation changes."
+    },
+    {
+      "title": "Audit strutturale motore",
+      "lane": "runtime-core",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Preferred structural audit surface; preserve file-by-file audit, verified resident runtime shutdown issue and unresolved findings; implementation must coordinate with runtime-core."
+    },
+    {
+      "title": "Antigravity 3",
+      "lane": "runtime-core",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Candidate consolidation into Audit strutturale motore, not deletion-safe yet: external audit text/attachments, P0-A LOCAL AUTO coverage and dual Live routes need explicit migration and verification."
+    },
+    {
+      "title": "kiusa Antigravity2",
+      "lane": "runtime-core",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Closed-title chat but not deletion-safe yet. Preserve fixed resident multimodal HYBRID constraint, LOCAL/CLOUD behavior and #1367 (open, branch feat/s24-qwen3-vl-reference-20261202; PR explicitly cites Antigravity2 mandate)."
+    },
+    {
+      "title": "Analisi diagnostica Android",
+      "lane": "diagnostics",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Candidate consolidate diagnostic logs/receipts into Diagnostics and affected Android/runtime lanes after preserving unique attachments and findings."
+    },
+    {
+      "title": "Analisi errore AIVEXUS",
+      "lane": "diagnostics",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Candidate consolidate runtime failure log and previously observed defect into Diagnostics/runtime-core; unique log evidence not fully recovered."
+    },
+    {
+      "title": "Confronto Q4 Q8",
+      "lane": "runtime-core",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Candidate consolidate model quantization tests and device-specific log evidence into Migliorare Motore; do not infer fix from model change."
+    },
+    {
+      "title": "Richiesta collaborazione tecnica",
+      "lane": "library-researcher",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Auditor independent report and certification/intake proposals; keep until unique report and scope have durable home; Auditor is not just engine audit."
+    },
+    {
+      "title": "Nuova funzione immagini AI",
+      "lane": "runtime-core",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Independent image generation/editing capability and runtime integration; preserve failed engine download, chat integration and target acceptance; do not treat as duplicate of general motor work."
+    },
+    {
+      "title": "Configurare token GitHub runner",
+      "lane": "cantiere",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Distinct runner/Cantiere and comic project testing; includes user-generated story/project evidence; do not delete as engine duplicate."
+    },
+    {
+      "title": "Verificare tecnologia video",
+      "lane": "library-researcher",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Candidate research intake consolidation after recovering actual video/model source and extracting useful ideas; prior chat title is evidence, not proof of migration."
+    },
+    {
+      "title": "Analisi guida IA",
+      "lane": "library-researcher",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Candidate research intake consolidation after checking linked source and unique conclusions."
+    },
+    {
+      "title": "Valutare iLoveIMG AIVEXUS",
+      "lane": "library-researcher",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Candidate research intake consolidation after preserving image-tool evaluation and source."
+    },
+    {
+      "title": "Qwen4-35B-A3B : IA locale sur 24 Go de VRAM, limites",
+      "lane": "library-researcher",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Current research thread (title subject, exact sidebar title not verified); research advisory merged Library #423. Keep until reconciliation work completes; proposals only, not a new lane."
+    },
+    {
+      "title": "Pulizia e ottimizzazione S24",
+      "lane": null,
+      "status": "KEEP_SEPARATE",
+      "reason": "Phone maintenance, explicitly not AI Orchestrator."
+    },
+    {
+      "title": "Valutare compatibilità Linux",
+      "lane": "platform-linux",
+      "status": "KEEP_SEPARATE",
+      "reason": "Physical Toshiba dual boot/hardware maintenance, independent of engine development; preserve Windows 7 pause and zero-spend constraint."
+    },
+    {
+      "title": "Prototipo Pet",
+      "lane": null,
+      "status": "KEEP_SEPARATE",
+      "reason": "Desktop Pet separate product, sprites and animation work."
+    },
+    {
+      "title": "Genera progetto Android ZIP",
+      "lane": null,
+      "status": "KEEP_SEPARATE",
+      "reason": "RAM Sentinel separate diagnostic app project; possible future integration does not make it an engine duplicate."
+    },
+    {
+      "title": "Migliori portatili AI Francia",
+      "lane": null,
+      "status": "KEEP_SEPARATE",
+      "reason": "Hardware offers and existing automation; no project branch ownership."
+    },
+    {
+      "title": "Chimera 1 pronta",
+      "lane": null,
+      "status": "KEEP_SEPARATE",
+      "reason": "Genesis/Chimera separate project and watcher; no automation changes."
+    },
+    {
+      "title": "AIVEXUS Web",
+      "lane": "platform-web",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Distinct Web-only development surface; keep independent of native motor work. Exact chat title/branch pairing not verified."
+    },
+    {
+      "title": "Analisi video YouTube",
+      "lane": "platform-web",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Recent 4 December Web-specific Codex relay (different from historical Analisi link YouTube); candidate consolidate into AIVEXUS Web after preserving sources and prompt; no unrelated engine work."
+    },
+    {
+      "title": "Valutazione architetturale progetto",
+      "lane": "runtime-core",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Candidate consolidate into Migliorare Motore only after preserving multimodal resident HYBRID selection strategy and no universal model requirement."
+    },
+    {
+      "title": "Parlami di Craft Anything",
+      "lane": "cantiere",
+      "status": "KEEP_UNTIL_REPLACED",
+      "reason": "Distinct Cantiere/agent project lifecycle and test evidence; preserve 505323 workshop role assignment and runtime error, no deletion as motor duplicate."
     }
   ],
-  "updated_at": "2026-10-01",
+  "updated_at": "2026-12-07",
   "automation_replacements": [
     {
       "legacy_chat": "Cantiere 2.6",
@@ -240,5 +402,43 @@
       "status": "ACTIVE_TEST",
       "started_at": "2026-10-01T09:32:01Z"
     }
-  ]
+  ],
+  "reconciliation_2026_12_07": {
+    "kind": "read_only_observation_not_operational_state",
+    "scope": "Accessible recent chat history and GitHub PR metadata, not complete ChatGPT sidebar inventory; lane mapping is a proposed consolidation topic, not claim ownership.",
+    "canonical_projection_observed": "2026-10-26",
+    "raw_workstreams_checked": 18,
+    "verified_prs": {
+      "riserva_merged": [
+        1396,
+        1397,
+        1363,
+        1269,
+        1328
+      ],
+      "riserva_open": [
+        1408,
+        1367,
+        1388,
+        852,
+        858,
+        840,
+        833,
+        975,
+        867,
+        1069,
+        1061
+      ],
+      "researcher_merged": [
+        98
+      ],
+      "library_merged": [
+        423
+      ]
+    },
+    "branch_collisions": "Checked overlapping PRs have distinct head branches; overlapping files and historical nonmergeable PRs remain. Actual chat-to-branch mapping is incomplete.",
+    "stale_claim": "Researcher #98 merged; historical REVIEW_REQUIRED claim still present. Reconcile only with existing exact-packet protocol and verified owner-directed provenance; no forced release. Android #852 remains open.",
+    "deletion_rule": "No recent chat newly marked DELETE_CANDIDATE. Historic candidates are unchanged and conditional on no subsequent unique work. Confirm migration of attachments/logs/checkpoint, actual current PR/branch and automation continuity before deleting.",
+    "priorities": "unchanged"
+  }
 }
