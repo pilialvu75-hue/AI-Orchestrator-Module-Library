@@ -1,3 +1,36 @@
+# RESEARCH-20261207-QWEN4 — owner-requested research advisory (2026-12-07).
+# INFORMATION ONLY / deferred: not a work item, claim, dependency, priority or next action.
+# Read alongside existing CANT-INF1 and shared runtime/platform inference policy; no change
+# to their status, order, scope, owners, gates, locks, leases, or current implementation.
+# Qwen4-35B-A3B is NOT a target/default/download requirement; do not install it for this research.
+# Candidate technologies (not confirmed absent, implemented, compatible or beneficial):
+# - Memory: shared budget/preflight, optional component lazy load/unload, KV quantization,
+#   prefix/context reuse with isolation, mmap/CPU-GPU offload and adaptive profile selection.
+#   Route to runtime-core; diagnostics measures peak RAM/PSS, VRAM, TTFT, tok/s, reloads,
+#   thermal limits, failures, context correctness; platform owners qualify their own targets.
+# - External technology: n-gram speculative decoding without a second neural model,
+#   MTP/model-specific speculative decoding, MoE expert caching/placement, selective
+#   SSD-backed lookup/Engram, sparse attention and Gated DeltaNet.
+#   Route to library-researcher / library-curation for provenance, license, deduplication
+#   and static evaluation; runtime-core owns any later shared implementation.
+# - Quantization: model/KV quality versus resources, on-demand multimodal projector,
+#   backend-specific tuning. Keep existing resident HYBRID and both Live routes intact;
+#   voice-live and cantiere are informed, not assigned new work.
+# - Evidence: check current upstream revision and installed engine support first.
+#   Research leads (not certification): https://github.com/ggml-org/llama.cpp
+#   https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md
+#   https://github.com/unslothai/unsloth
+#   Qwen4-specific claims/Engram paths must be independently verified before adoption.
+# - S24 FE has shared physical memory; SSD is not a replacement for RAM; no mandatory
+#   model, backend or quantization across platforms. MTP/Engram/attention mechanisms
+#   can be architecture-dependent. No new app mode, no parallel runtime, no forced reload.
+# - At the next NORMAL checkpoint, compare current main/open PRs and existing work
+#   with these proposals; reuse existing IDs and scope if appropriate. Only after current
+#   priorities and a valid non-overlapping claim may a lane pursue a candidate.
+#   Otherwise defer, without interruption, promotion, new dependency or resource lock.
+#   Require baseline/after measurements, correctness, fallbacks and target device receipts.
+# - Distribution: all lanes via .airlab/handoff.md; receipt/read by each chat is not implied.
+#
 schema_version: 1
 repository: pilialvu75-hue/Ai-orchestrator-riserva
 visibility: public
