@@ -1,0 +1,12 @@
+# AIVEXUS R&D — Beta 002
+
+Include integralmente Beta 001, con il nuovo runner `backend_ab.py` per un confronto reale e facoltativo di llama-server, su CPU Windows/Linux, baseline contro `ngram-simple`.
+
+1. Estrarre lo ZIP in una nuova cartella. Occorre Python 3.9 o successivo. Avviare `AVVIA_BETA.bat` per i test e il benchmark sintetico, senza modello.
+2. Per il test reale chiudere AI Orchestrator e altre app pesanti. Occorrono un **llama-server locale fidato** che esponga tutte le opzioni richieste e un GGUF singolo esistente fino a 4 GiB. Il runner non scarica modelli o motori. Fare doppio clic su `TEST_LLM_REALE.bat` e incollare i due percorsi. In alternativa: `python backend_ab.py --server /path/llama-server --model /path/model.gguf`.
+3. Il runner verifica le opzioni, il magic GGUF, rifiuta i nomi standard dei GGUF suddivisi, usa un controllo preventivo conservativo (dimensione file + 2 GiB disponibili), CPU con 0 layer GPU, contesto 1024, una sola richiesta alla volta, tre prompt e due ripetizioni per variante. Avvia i due processi in sequenza su loopback con chiave effimera, senza proxy o redirect. Elimina i log temporanei e termina solo il processo avviato; l'output JSON non sovrascrive un file esistente. Il controllo RAM non è garanzia assoluta contro un OOM; le dipendenze condivise del binario e le eventuali peculiarità del backend non sono coperte dall'hash dell'eseguibile.
+4. Leggere il JSON generato: token/s dichiarati dal backend, tempo totale, conteggi, hash output, uguaglianza dei token quando disponibili, rapporto mediano. Non misura TTFT, VRAM, temperatura o qualità semantica. Non certifica un miglioramento: occorre interpretare i risultati, controllare stabilità, correttezza e ripetere su hardware reale. Il runner non attiva MTP, Engram o MoE Cache in produzione.
+
+Validazione: 14/14 test su Linux/Python 3.13.5, incluso avvio/chiusura di due processi server **mock**, autenticazione e richieste loopback. Il server mock non produce inferenza vera. Il test di processo è saltato su Windows perché il mock usa uno shebang POSIX. Nessun GGUF/llama-server reale disponibile nell'ambiente di sviluppo; test fisico da effettuare separatamente. La beta non modifica l'app, il suo modello, le configurazioni o le priorità della roadmap. I dati `benchmark.json` restano quelli sintetici della Beta 001.
+
+Fonti API: https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md e https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md
