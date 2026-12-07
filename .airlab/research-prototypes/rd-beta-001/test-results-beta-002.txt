@@ -1,0 +1,19 @@
+test_delta_update (test_architecture.ArchitectureTests.test_delta_update) ... ok
+test_mask (test_architecture.ArchitectureTests.test_mask) ... ok
+test_command_is_cpu_loopback (test_backend_ab.BackendABTests.test_command_is_cpu_loopback) ... ok
+test_options (test_backend_ab.BackendABTests.test_options) ... ok
+test_pairing_and_evidence (test_backend_ab.BackendABTests.test_pairing_and_evidence) ... ok
+test_preflight (test_backend_ab.BackendABTests.test_preflight) ... ok
+test_process_lifecycle_with_mock_backend (test_backend_ab.BackendABTests.test_process_lifecycle_with_mock_backend) ... ok
+test_cache_integrity_and_lru (test_lab.LabTests.test_cache_integrity_and_lru) ... ok
+test_corruption_and_truncation (test_lab.LabTests.test_corruption_and_truncation) ... ok
+test_help_probe (test_lab.LabTests.test_help_probe) ... ok
+test_mismatch_and_invalid (test_lab.LabTests.test_mismatch_and_invalid) ... ok
+test_moe_replay (test_lab.LabTests.test_moe_replay) ... ok
+test_repeated_and_unique (test_lab.LabTests.test_repeated_and_unique) ... ok
+test_zero_budget (test_lab.LabTests.test_zero_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.443s
+
+OK
