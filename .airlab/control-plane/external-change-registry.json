@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-06T22:02:28Z"
+      "cursor_merged_at": "2026-12-07T09:18:38Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -15130,6 +15130,108 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3caf7a412845a594f8e907b61f2908a9c22c5232",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "46a21d0793a492ac6349",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T09:40:06Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1715c2ad1a292328b2d4955873812432a72a2bfc",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T08:34:40Z",
+      "title": "Merge current main into benchmark research branch without replacing concurrent work",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1715c2ad1a292328b2d4955873812432a72a2bfc",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "92921c11cceffb8dc573",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T09:40:06Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "78005560f3d10162b0fc91ce86dca73b07ec1b50",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T08:35:37Z",
+      "title": "feat(debug): distinguish Windows engine RSS and commit headroom in benchmark",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/78005560f3d10162b0fc91ce86dca73b07ec1b50",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "3f9768adb1835a55a240",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T09:40:06Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "48ffd98be53f534acd363153112e377b6dee626f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T08:36:19Z",
+      "title": "fix(debug): retain transient pressure and reject exhausted Windows commit budget",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/48ffd98be53f534acd363153112e377b6dee626f",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "0844d499df6ef331bb2a",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T09:40:06Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "fbc0c042c57eee0037ddc3183757626c1c149e9a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T08:42:17Z",
+      "title": "ci: run focused benchmark and resource privacy regressions before beta",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/fbc0c042c57eee0037ddc3183757626c1c149e9a",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "bf50625670fee3d9aa23",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T09:40:06Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "bcbf67fc2d82907a95ae62dfe819b9d5bb148064",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T08:42:40Z",
+      "title": "test: verify sampled memory report and intermediate pressure aggregation",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/bcbf67fc2d82907a95ae62dfe819b9d5bb148064",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "5015219e97053116b036",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-07T09:40:06Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "154442e024d7de0b845dff9daa226c30cf39b5ac",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-07T09:18:38Z",
+      "title": "Merge pull request #1397 from pilialvu75-hue/research/litert-inspired-benchmark-memory",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/154442e024d7de0b845dff9daa226c30cf39b5ac",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -15140,35 +15242,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-07T08:40:43Z",
+  "last_scan_at": "2026-12-07T09:40:06Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-07T08:40:43Z",
+      "last_success_at": "2026-12-07T09:40:06Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-07T08:40:43Z",
+      "last_success_at": "2026-12-07T09:40:06Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-07T08:40:43Z",
+      "last_success_at": "2026-12-07T09:40:06Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-07T08:40:43Z",
+      "last_success_at": "2026-12-07T09:40:06Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-07T08:40:43Z",
+      "last_success_at": "2026-12-07T09:40:06Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
