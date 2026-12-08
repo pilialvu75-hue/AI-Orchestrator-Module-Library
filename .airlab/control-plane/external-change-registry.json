@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-08T01:15:56Z"
+      "cursor_merged_at": "2026-12-08T18:26:04Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -15725,6 +15725,108 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/74871655cffa32cde4781c9b4c5cb68bb97dee05",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "ade479e2ab8ce10569d7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-08T18:39:08Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "0a5218ecf22a698aea5fc771bf3120caffd89697",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-08T17:27:25Z",
+      "title": "feat(web): add individually approved Studio tester profiles",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/0a5218ecf22a698aea5fc771bf3120caffd89697",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "283ad54f8e288d70a606",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-08T18:39:08Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "5e700e8911c48ac4fb1ab78375ae996869cf5aae",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-08T18:15:30Z",
+      "title": "ops(web): guard isolated production Tester schema migration 018",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/5e700e8911c48ac4fb1ab78375ae996869cf5aae",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "3cceb1f6bc30547a473f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-08T18:39:08Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "4a650b639b1cb3919b6c2d824d054f0d1b4efe71",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-08T18:17:01Z",
+      "title": "Add decorative striped availability ribbons to AIVEXUS Web",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/4a650b639b1cb3919b6c2d824d054f0d1b4efe71",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "d3343a740d1612f268bc",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-08T18:39:08Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "120f4746b4b864cd1bae92134f6783a690177e2e",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-08T18:19:10Z",
+      "title": "Dispose ribbon accessibility handle before widget test teardown",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/120f4746b4b864cd1bae92134f6783a690177e2e",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "24737293c2e8a0997ea3",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-08T18:39:08Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "e8218bd8a25ad576f7af9ba891530eb334963c3d",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-08T18:21:41Z",
+      "title": "Enable per-tester Studio grants and protect the 018 migration",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/e8218bd8a25ad576f7af9ba891530eb334963c3d",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "e6f063b1f75c2d436b86",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-08T18:39:08Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "9694f8db478447221b8b6faa578741aebc0c5ce3",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-08T18:26:04Z",
+      "title": "Decorate AIVEXUS Web feature states without changing access",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9694f8db478447221b8b6faa578741aebc0c5ce3",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -15735,35 +15837,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-08T17:39:07Z",
+  "last_scan_at": "2026-12-08T18:39:08Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-08T17:39:07Z",
+      "last_success_at": "2026-12-08T18:39:08Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-08T17:39:07Z",
+      "last_success_at": "2026-12-08T18:39:08Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-08T17:39:07Z",
+      "last_success_at": "2026-12-08T18:39:08Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-08T17:39:07Z",
+      "last_success_at": "2026-12-08T18:39:08Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-08T17:39:07Z",
+      "last_success_at": "2026-12-08T18:39:08Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
