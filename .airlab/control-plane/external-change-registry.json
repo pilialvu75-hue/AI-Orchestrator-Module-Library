@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-08T18:26:04Z"
+      "cursor_merged_at": "2026-12-10T23:19:26Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -15827,6 +15827,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9694f8db478447221b8b6faa578741aebc0c5ce3",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "7f2d78efbd886e9246fc",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-10T23:39:42Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "f8fd661252fc1f933f3bcb2564b91f9c80a97b9d",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-10T23:19:05Z",
+      "title": "Fix Windows beta publisher ZIP extraction on cache-miss runners",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f8fd661252fc1f933f3bcb2564b91f9c80a97b9d",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "e41928cebe88e81da68e",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-10T23:39:42Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "d5ba02c02e3fdeeef68095fbfedae316e2ff60d5",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-10T23:19:26Z",
+      "title": "Merge pull request #1445 from pilialvu75-hue/fix/windows-505566-flutter-unzip",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d5ba02c02e3fdeeef68095fbfedae316e2ff60d5",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -15837,35 +15871,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-10T22:40:11Z",
+  "last_scan_at": "2026-12-10T23:39:42Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-10T22:40:11Z",
+      "last_success_at": "2026-12-10T23:39:42Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-10T22:40:11Z",
+      "last_success_at": "2026-12-10T23:39:42Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-10T22:40:11Z",
+      "last_success_at": "2026-12-10T23:39:42Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-10T22:40:11Z",
+      "last_success_at": "2026-12-10T23:39:42Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-10T22:40:11Z",
+      "last_success_at": "2026-12-10T23:39:42Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
