@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-11T00:15:23Z"
+      "cursor_merged_at": "2026-12-12T11:21:34Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16065,6 +16065,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/bc3eecae77cecf56f68f4ff2079f7cccc44cd42f",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "97e24e5141387f493728",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-12T11:39:42Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "cd246ab5651744bee7f17e699c8f8a8b4d7a4b44",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-12T11:14:07Z",
+      "title": "fix(web): localize the Studio 3D menus and photo controls in French (#1451)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/cd246ab5651744bee7f17e699c8f8a8b4d7a4b44",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "a2b182cd9a5174f90e8f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-12T11:39:42Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "b3a70e495b0bed3fb82c7e208f2020c743e227fe",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-12T11:21:34Z",
+      "title": "AIVEXUS Web: elenca, sposta nel cestino e ripristina progetti e bozze (#1452)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/b3a70e495b0bed3fb82c7e208f2020c743e227fe",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16075,35 +16109,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-12T10:39:34Z",
+  "last_scan_at": "2026-12-12T11:39:42Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-12T10:39:34Z",
+      "last_success_at": "2026-12-12T11:39:42Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-12T10:39:34Z",
+      "last_success_at": "2026-12-12T11:39:42Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-12T10:39:34Z",
+      "last_success_at": "2026-12-12T11:39:42Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-12T10:39:34Z",
+      "last_success_at": "2026-12-12T11:39:42Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-12T10:39:34Z",
+      "last_success_at": "2026-12-12T11:39:42Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
