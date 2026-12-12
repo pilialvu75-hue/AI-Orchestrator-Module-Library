@@ -1,0 +1,65 @@
+{
+  "id": "photocraft-native-engine",
+  "name": "PhotoCraft native image engine",
+  "version": "0.23.1-alpha",
+  "kind": "integration_bundle",
+  "status": "discovered",
+  "description": "Pinned upstream Rust headless editor, raster/color/geometry/automation and platform GPU candidate. Upstream declares early alpha; no automatic reuse or production distribution.",
+  "capabilities": [
+    "image.edit",
+    "image.compose"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "provenance": {
+    "origin": "open_source",
+    "source_repository": "https://github.com/storytold/photocraft",
+    "source_commit": "c5ca44cd2f13f2098b7895283343472702b03b2a",
+    "license": "MIT",
+    "license_file": "payload/LICENSE-MIT"
+  },
+  "validation": {
+    "score": 0,
+    "tests_passed": false,
+    "validated_on": []
+  },
+  "security": {
+    "reviewed": false,
+    "notes": "No malware scan or dependency audit completed; Android tablet branch is not imported."
+  },
+  "integration": {
+    "estimated_effort": "high",
+    "adaptation_allowed": true,
+    "known_constraints": [
+      "Rust 1.95 workspace",
+      "Upstream early alpha",
+      "Android support not verified",
+      "wgpu DX12/Vulkan/Metal rather than CUDA"
+    ]
+  },
+  "connector": {
+    "standard": "ai-orchestrator-lego",
+    "standard_version": "1.0.0",
+    "provides": [
+      {
+        "capability_id": "image.edit",
+        "contract_id": "image.edit.v1"
+      },
+      {
+        "capability_id": "image.compose",
+        "contract_id": "image.compose.v1"
+      }
+    ],
+    "requires": [],
+    "integration_mode": "source_bundle"
+  },
+  "payload": {
+    "type": "upstream_reference",
+    "upstream_repository": "https://github.com/storytold/photocraft",
+    "upstream_commit": "c5ca44cd2f13f2098b7895283343472702b03b2a"
+  }
+}
