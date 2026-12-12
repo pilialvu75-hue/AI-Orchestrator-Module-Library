@@ -1,0 +1,31 @@
+{
+  "source": "https://github.com/rwbutler/Connectivity",
+  "commit": "30956aa751170afee0feb340714829dff159b265",
+  "package": "Connectivity",
+  "status": "SOURCE_REFERENCE_ONLY",
+  "license": "MIT",
+  "license_path": "LICENSE",
+  "static_security": {
+    "verdict": "CLEAR",
+    "scanned_files": 13,
+    "executed_untrusted_code": false
+  },
+  "security": "selected source static screening only; not full repository or antivirus clearance",
+  "files": {
+    "Connectivity/Classes/Combine/ConnectivityPublisher.swift": "8b14325e031d98af586c4e1be758d7686b2e3aef6f297d3d126d93b2e0fac910",
+    "Connectivity/Classes/Combine/ConnectivitySubscription.swift": "f3cc3f99470acf3bf1512f59bf20f130ad601e76bc7dc24ba180132e141c46ac",
+    "Connectivity/Classes/Connectivity.swift": "b35e6f027436ef310fb6798e40dd5fdac67eb998c5830a72b11459cd5b73f93c",
+    "Connectivity/Classes/Extensions/NotificationNameAdditions.swift": "78e1a35a5066b52acc386488aeb56fa1186751713b9f9da0a748324b39a85bfb",
+    "Connectivity/Classes/Extensions/PublishersAdditions.swift": "caffdd4a033e374f0185de34cdc1643f00a026d327621b30bbd8df394c7516be",
+    "Connectivity/Classes/Model/ConnectivityConfiguration.swift": "e1903af3cd4c66b454731b5f1eaf25573f55af0ea5c66e8ddba8a1f082b5b6f6",
+    "Connectivity/Classes/Model/ConnectivityFramework.swift": "2cff788faf457d12b518e86139244b542a2ea8eb7eea726c736c4c705c76da74",
+    "Connectivity/Classes/Model/ConnectivityInterface.swift": "e1a7df651376ec02038ed002ea0dd5e069a06759c3865792d3e67dbe997cd069",
+    "Connectivity/Classes/Model/ConnectivityPercentage.swift": "db47d703f28143468a4ca1b12d97d8363113d363cfa2d471f4a78431b308197b",
+    "Connectivity/Classes/Model/ConnectivityStatus.swift": "6cb350ceb0da5a7d284223cb073f9093d0675c104673d8e1688726281945615a",
+    "Connectivity/Classes/Reachability/LICENSE.txt": "5a64221c51da6546c364b41c8d8ff24d2f954f870d399dd8b5bfdbf61af20437",
+    "Connectivity/Classes/Reachability/Reachability.h": "52b17a76a12f123e78a751e3d4aa4e5fee2cb751774df0a5987cdcf621e88617",
+    "LICENSE": "ff9d71888daa2c27e19445109e7c6f6656fe0ee267ed5b8a304e1c2bfcfb0c1f",
+    "Package.swift": "99176125f17ca90f156ae8408a8fc5c429591968b6f958ba03b8721da1e92b89",
+    "tools/linting/Package.swift": "91d9b4ea6c16487ff57f4ac0d9163e94ed82f8f13b26dbb99e39e34ed36bf966"
+  }
+}
