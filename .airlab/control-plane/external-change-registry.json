@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-13T14:09:27Z"
+      "cursor_merged_at": "2026-12-14T18:13:58Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16116,6 +16116,23 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/596b75c178e593baa90e1929ee5107b27114243d",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "c2c04525641bc6cdbeb8",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-14T18:44:17Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "45ae8719be40d238d42919f75d41217084358ff3",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-14T18:13:58Z",
+      "title": "Fix Windows Solo CPU rejection before the modern engine starts (#1456)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/45ae8719be40d238d42919f75d41217084358ff3",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16126,35 +16143,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-14T17:40:51Z",
+  "last_scan_at": "2026-12-14T18:44:17Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-14T17:40:51Z",
+      "last_success_at": "2026-12-14T18:44:17Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-14T17:40:51Z",
+      "last_success_at": "2026-12-14T18:44:17Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-14T17:40:51Z",
+      "last_success_at": "2026-12-14T18:44:17Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-14T17:40:51Z",
+      "last_success_at": "2026-12-14T18:44:17Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-14T17:40:51Z",
+      "last_success_at": "2026-12-14T18:44:17Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
