@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-16T23:42:11Z"
+      "cursor_merged_at": "2026-12-17T01:00:43Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16218,6 +16218,125 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ff820b5c46ee43e5cb879621420eb0ef5f4dd6ee",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "c2220edd7281f161c363",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-17T01:40:54Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "59576aff5e562019f5aa24c878708343dd9f47b9",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-17T00:52:35Z",
+      "title": "Open full-screen photo comparison in Web Image Studio",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/59576aff5e562019f5aa24c878708343dd9f47b9",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "26f4b8c06b628525ef2e",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-17T01:40:54Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "adcc0ec798ca5fc53d5ca301caf6b7caf7165715",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-17T00:52:36Z",
+      "title": "Translate Web Image Studio preview controls",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/adcc0ec798ca5fc53d5ca301caf6b7caf7165715",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "29b0f9a425048938b710",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-17T01:40:54Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "bb26e947b2819dda6bc8f9431688930ebcbef61b",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-17T00:52:38Z",
+      "title": "Reuse fullscreen photo viewer with local comparison",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/bb26e947b2819dda6bc8f9431688930ebcbef61b",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "df83ae0f9ebaf0e6777f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-17T01:40:54Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "c5c0c9396688d6f68747e34a01104881dec582b3",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-17T00:52:39Z",
+      "title": "Cover mobile preview, pinch zoom and photo comparison",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/c5c0c9396688d6f68747e34a01104881dec582b3",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "69112db87361b3b5b4f4",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-17T01:40:54Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "573dbc0b1d676735ebd7fcf371029f351211b978",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-17T00:55:06Z",
+      "title": "Wait for real Chrome photo bytes in mobile preview test",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/573dbc0b1d676735ebd7fcf371029f351211b978",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "ba2f1ea1230ac974f094",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-17T01:40:54Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "8bbad93276f4725c785408c409032910b156f5dc",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-17T01:00:29Z",
+      "title": "Merge pull request #1466 from pilialvu75-hue/feat/studio-immagini-zoom-comparison",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8bbad93276f4725c785408c409032910b156f5dc",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "39433d01928533cb0ae7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-17T01:40:54Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "d951fe2ab71e7df6b14fc3bae8f88d837c94044c",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-17T01:00:43Z",
+      "title": "Studio Immagini Web: confronta e accetta o scarta il ritocco generativo (#1467)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d951fe2ab71e7df6b14fc3bae8f88d837c94044c",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16228,35 +16347,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-17T00:46:35Z",
+  "last_scan_at": "2026-12-17T01:40:54Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-17T00:46:35Z",
+      "last_success_at": "2026-12-17T01:40:54Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-17T00:46:35Z",
+      "last_success_at": "2026-12-17T01:40:54Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-17T00:46:35Z",
+      "last_success_at": "2026-12-17T01:40:54Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-17T00:46:35Z",
+      "last_success_at": "2026-12-17T01:40:54Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-17T00:46:35Z",
+      "last_success_at": "2026-12-17T01:40:54Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
