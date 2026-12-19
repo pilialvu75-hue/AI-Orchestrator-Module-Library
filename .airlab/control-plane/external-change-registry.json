@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-19T11:37:39Z"
+      "cursor_merged_at": "2026-12-19T19:55:20Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16388,6 +16388,142 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7d8d81368237e01656365f42cc514a59fbed1881",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "385c9b15d40d2d118ab4",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T20:38:57Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "72139dc5b03807531d10ddfcb6439c0571576653",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-19T19:30:10Z",
+      "title": "Include chat selector and safe Copilot diagnostics regression coverage",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/72139dc5b03807531d10ddfcb6439c0571576653",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "a2f890c69ede9d264752",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T20:38:57Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "31ff68471dac7564d05cc2b2d7a27a311945a1c0",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-19T19:30:26Z",
+      "title": "Combine verified chat selector and safe Copilot diagnostics",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/31ff68471dac7564d05cc2b2d7a27a311945a1c0",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "b08cc4d2e300fef34fb1",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T20:38:57Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "3a740ba611d04e89cc80236a4665b198345aae96",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-19T19:30:27Z",
+      "title": "Combine verified chat selector and safe Copilot diagnostics",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3a740ba611d04e89cc80236a4665b198345aae96",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "808d28764b0bf4300233",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T20:38:57Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "ffc56c3abcfa3e66cc899d1850b6ba52e01b01b8",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-19T19:30:29Z",
+      "title": "Include chat selector and safe Copilot diagnostics regression coverage",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ffc56c3abcfa3e66cc899d1850b6ba52e01b01b8",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "66a373d8a948f36454de",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T20:38:57Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "9659a584e53a3fdb1d9ffa455dbb27a7aa8aa31b",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-19T19:30:30Z",
+      "title": "Include chat selector and safe Copilot diagnostics regression coverage",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9659a584e53a3fdb1d9ffa455dbb27a7aa8aa31b",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "b146ffec09f738a94cc4",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T20:38:57Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "64854e2f448cfaf1393e4f40c14922b102bad9cc",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-19T19:30:32Z",
+      "title": "Combine verified chat selector and safe Copilot diagnostics",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/64854e2f448cfaf1393e4f40c14922b102bad9cc",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "97174851431621cbcdd9",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T20:38:57Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "064809bba85a8e2fbe35fdb13a3bf631aa600c29",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-19T19:30:34Z",
+      "title": "Combine verified chat selector and safe Copilot diagnostics",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/064809bba85a8e2fbe35fdb13a3bf631aa600c29",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "eb66f6f25f5affecb8c7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T20:38:57Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1df296b0557808d88dda0c6f7f98d177d66d035a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-19T19:55:20Z",
+      "title": "Merge pull request #1478 from pilialvu75-hue/codex/android-beta-chat-and-copilot-diagnostics",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1df296b0557808d88dda0c6f7f98d177d66d035a",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16398,35 +16534,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-19T19:39:06Z",
+  "last_scan_at": "2026-12-19T20:38:57Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-19T19:39:06Z",
+      "last_success_at": "2026-12-19T20:38:57Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-19T19:39:06Z",
+      "last_success_at": "2026-12-19T20:38:57Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-19T19:39:06Z",
+      "last_success_at": "2026-12-19T20:38:57Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-19T19:39:06Z",
+      "last_success_at": "2026-12-19T20:38:57Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-19T19:39:06Z",
+      "last_success_at": "2026-12-19T20:38:57Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
