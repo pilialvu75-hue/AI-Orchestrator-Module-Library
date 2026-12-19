@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-19T19:55:20Z"
+      "cursor_merged_at": "2026-12-19T23:36:52Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16524,6 +16524,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1df296b0557808d88dda0c6f7f98d177d66d035a",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "97aab0fc833d600658db",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T23:39:10Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "a522522664d07bc69e50523030003eca776e94df",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-19T22:53:04Z",
+      "title": "Merge pull request #1472 from pilialvu75-hue/aivexus-web/fix-cad-migration",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/a522522664d07bc69e50523030003eca776e94df",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "01a638d782f4e90ac644",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T23:39:10Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "ae7822cd37dcb2a334dd58a8189ce636779038ac",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-19T23:19:13Z",
+      "title": "Deliver approved natural CAD plans through the private runner",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ae7822cd37dcb2a334dd58a8189ce636779038ac",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "887a5995baa3e0ba4a7a",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T23:39:10Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "59ef8aafba481f9372adf5333c2994207e480d5e",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-19T23:36:52Z",
+      "title": "Merge pull request #1482 from pilialvu75-hue/aivexus-web/cad-natural-delivery",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/59ef8aafba481f9372adf5333c2994207e480d5e",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16534,35 +16585,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-19T22:39:19Z",
+  "last_scan_at": "2026-12-19T23:39:10Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-19T22:39:19Z",
+      "last_success_at": "2026-12-19T23:39:10Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-19T22:39:19Z",
+      "last_success_at": "2026-12-19T23:39:10Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-19T22:39:19Z",
+      "last_success_at": "2026-12-19T23:39:10Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-19T22:39:19Z",
+      "last_success_at": "2026-12-19T23:39:10Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-19T22:39:19Z",
+      "last_success_at": "2026-12-19T23:39:10Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
