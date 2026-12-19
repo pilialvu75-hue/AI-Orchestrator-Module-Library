@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-17T01:00:43Z"
+      "cursor_merged_at": "2026-12-19T11:37:39Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16337,6 +16337,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d951fe2ab71e7df6b14fc3bae8f88d837c94044c",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "7752fc9ad4752d02ab22",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T11:39:04Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "4d67a6f0265a2984d86facdbd38f37ad5630d229",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-18T13:51:33Z",
+      "title": "Reconcile CAD draft with current Web main",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/4d67a6f0265a2984d86facdbd38f37ad5630d229",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "84c6f82dfa0a254c08d5",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T11:39:04Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "035bfbd5bf20322dfb66762e4bb0c766de937a55",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-18T13:52:06Z",
+      "title": "Prepare protected CAD owner budget migration",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/035bfbd5bf20322dfb66762e4bb0c766de937a55",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "51b64b8d76f3bc258ea9",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-19T11:39:04Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "7d8d81368237e01656365f42cc514a59fbed1881",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-19T11:37:39Z",
+      "title": "Merge pull request #1471 from pilialvu75-hue/aivexus-web/verify-cad-draft",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7d8d81368237e01656365f42cc514a59fbed1881",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16347,35 +16398,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-19T10:39:09Z",
+  "last_scan_at": "2026-12-19T11:39:04Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-19T10:39:09Z",
+      "last_success_at": "2026-12-19T11:39:04Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-19T10:39:09Z",
+      "last_success_at": "2026-12-19T11:39:04Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-19T10:39:09Z",
+      "last_success_at": "2026-12-19T11:39:04Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-19T10:39:09Z",
+      "last_success_at": "2026-12-19T11:39:04Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-19T10:39:09Z",
+      "last_success_at": "2026-12-19T11:39:04Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
