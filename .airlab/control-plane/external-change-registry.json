@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-19T23:36:52Z"
+      "cursor_merged_at": "2026-12-20T07:38:20Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16575,6 +16575,23 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/59ef8aafba481f9372adf5333c2994207e480d5e",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "8af0c941c695f305cb8f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-20T07:39:06Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1b2824c397914e79c3d8e2d4c948d37adc124411",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-20T07:38:20Z",
+      "title": "Merge pull request #1480 from pilialvu75-hue/codex/chat-runtime-picker-inline-label",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1b2824c397914e79c3d8e2d4c948d37adc124411",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16585,35 +16602,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-20T06:40:33Z",
+  "last_scan_at": "2026-12-20T07:39:06Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-20T06:40:33Z",
+      "last_success_at": "2026-12-20T07:39:06Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-20T06:40:33Z",
+      "last_success_at": "2026-12-20T07:39:06Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-20T06:40:33Z",
+      "last_success_at": "2026-12-20T07:39:06Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-20T06:40:33Z",
+      "last_success_at": "2026-12-20T07:39:06Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-20T06:40:33Z",
+      "last_success_at": "2026-12-20T07:39:06Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
