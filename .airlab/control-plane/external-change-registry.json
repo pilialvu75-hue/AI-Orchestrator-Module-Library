@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-20T11:13:56Z"
+      "cursor_merged_at": "2026-12-20T15:05:51Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16626,6 +16626,74 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/78c667999d8426ad30dd1d8ef45c4472cc41435c",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "2c4f47d2a2ebcbaeeb59",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-20T15:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "d117ba864a6d8cd50bf23f4bdeb804863c843d9f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-20T13:24:58Z",
+      "title": "Honor explicit Studio 3D follow-up dimensions before measured compilation",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d117ba864a6d8cd50bf23f4bdeb804863c843d9f",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "6c6daf8edb7ba334ae4f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-20T15:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "262276158d6aa96d86e7ab3ce68d13651da2d792",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-20T14:48:08Z",
+      "title": "Mock authenticated revision history in CAD browser tests",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/262276158d6aa96d86e7ab3ce68d13651da2d792",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "9857bf14f9e4ee8a369c",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-20T15:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "a15a6d42f74598cdbbab7eaf6c6cd8384b57172e",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-20T14:48:24Z",
+      "title": "Merge pull request #1486 from pilialvu75-hue/aivexus-web/free-app-proposal",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/a15a6d42f74598cdbbab7eaf6c6cd8384b57172e",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "8896fe3b28499fa251c6",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-20T15:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "8023c8c03e25a2a6c3fb656f39dd146725417f18",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-20T15:05:51Z",
+      "title": "Merge pull request #1485 from pilialvu75-hue/aivexus-web/cad-measured-fit",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8023c8c03e25a2a6c3fb656f39dd146725417f18",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16636,35 +16704,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-20T14:39:32Z",
+  "last_scan_at": "2026-12-20T15:39:03Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-20T14:39:32Z",
+      "last_success_at": "2026-12-20T15:39:03Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-20T14:39:32Z",
+      "last_success_at": "2026-12-20T15:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-20T14:39:32Z",
+      "last_success_at": "2026-12-20T15:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-20T14:39:32Z",
+      "last_success_at": "2026-12-20T15:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-20T14:39:32Z",
+      "last_success_at": "2026-12-20T15:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
