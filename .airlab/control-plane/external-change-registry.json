@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-20T07:38:20Z"
+      "cursor_merged_at": "2026-12-20T11:13:56Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16592,6 +16592,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1b2824c397914e79c3d8e2d4c948d37adc124411",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "1ec2b8e00866bfb110da",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-20T11:39:00Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "f1b2b672d405ee5bb1dbbc5d704a43c92a3d68b5",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-20T10:24:21Z",
+      "title": "Combine qualified compact toolbar and Android launch visuals",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f1b2b672d405ee5bb1dbbc5d704a43c92a3d68b5",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "27347da35419d715a108",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-20T11:39:00Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "78c667999d8426ad30dd1d8ef45c4472cc41435c",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-20T11:13:56Z",
+      "title": "Merge pull request #1490 from pilialvu75-hue/work/android-toolbar-startup-combined",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/78c667999d8426ad30dd1d8ef45c4472cc41435c",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16602,35 +16636,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-20T10:39:05Z",
+  "last_scan_at": "2026-12-20T11:39:00Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-20T10:39:05Z",
+      "last_success_at": "2026-12-20T11:39:00Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-20T10:39:05Z",
+      "last_success_at": "2026-12-20T11:39:00Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-20T10:39:05Z",
+      "last_success_at": "2026-12-20T11:39:00Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-20T10:39:05Z",
+      "last_success_at": "2026-12-20T11:39:00Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-20T10:39:05Z",
+      "last_success_at": "2026-12-20T11:39:00Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
