@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-20T15:05:51Z"
+      "cursor_merged_at": "2026-12-20T17:35:57Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16694,6 +16694,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8023c8c03e25a2a6c3fb656f39dd146725417f18",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "43fb78cd69605823bd75",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-20T17:41:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "504976665ed86b32c9aa4cce6e26941bbcdc1038",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-20T15:36:12Z",
+      "title": "Restore static Android startup logo on current main",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/504976665ed86b32c9aa4cce6e26941bbcdc1038",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "d8bc1e5bccdd8ed764f7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-20T17:41:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "7c310207cc45d349acd35162707e6c5b10fa70f0",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-20T17:35:57Z",
+      "title": "Merge pull request #1491 from pilialvu75-hue/fix/android-static-startup-logo",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7c310207cc45d349acd35162707e6c5b10fa70f0",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16704,35 +16738,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-20T16:41:11Z",
+  "last_scan_at": "2026-12-20T17:41:47Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-20T16:41:11Z",
+      "last_success_at": "2026-12-20T17:41:47Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-20T16:41:11Z",
+      "last_success_at": "2026-12-20T17:41:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-20T16:41:11Z",
+      "last_success_at": "2026-12-20T17:41:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-20T16:41:11Z",
+      "last_success_at": "2026-12-20T17:41:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-20T16:41:11Z",
+      "last_success_at": "2026-12-20T17:41:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
