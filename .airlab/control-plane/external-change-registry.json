@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-20T17:35:57Z"
+      "cursor_merged_at": "2026-12-21T01:44:39Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16728,6 +16728,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7c310207cc45d349acd35162707e6c5b10fa70f0",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "345bc2243e9572e84e1c",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T01:45:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "d523de4e30d4c84c9f45b0915c2c650de477ff2f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-20T21:44:55Z",
+      "title": "Reconstruct local binary STL from two or three calibrated silhouettes",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d523de4e30d4c84c9f45b0915c2c650de477ff2f",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "a5c6bb9808045bf2c860",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T01:45:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "ffd7d8ee89bcf3b94dcb875f86e747060d20baf6",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-20T21:51:48Z",
+      "title": "Find missing Getty-style catalog views and scale, segment local photographs and build STL automatically",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ffd7d8ee89bcf3b94dcb875f86e747060d20baf6",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "40e62b9506c853b4e895",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T01:45:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "3e7b56bee6420438fcd92a10ddbef430744aab96",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T01:44:39Z",
+      "title": "Merge pull request #1492 from pilialvu75-hue/aivexus-web/roma-recovery",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3e7b56bee6420438fcd92a10ddbef430744aab96",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16738,35 +16789,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-21T00:56:41Z",
+  "last_scan_at": "2026-12-21T01:45:02Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-21T00:56:41Z",
+      "last_success_at": "2026-12-21T01:45:02Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-21T00:56:41Z",
+      "last_success_at": "2026-12-21T01:45:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-21T00:56:41Z",
+      "last_success_at": "2026-12-21T01:45:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-21T00:56:41Z",
+      "last_success_at": "2026-12-21T01:45:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-21T00:56:41Z",
+      "last_success_at": "2026-12-21T01:45:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
