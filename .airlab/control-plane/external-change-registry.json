@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-21T02:01:21Z"
+      "cursor_merged_at": "2026-12-21T10:11:55Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16830,6 +16830,159 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8614e0d7d5b008d0e2ff5f4872c43871d325cca9",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "aa77bcf6a46d44df2196",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T10:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "93f6317a4b20ce826e7f9da5954dfffb834e53d4",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T09:31:18Z",
+      "title": "Keep optional Android telemetry setup off the startup critical path",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/93f6317a4b20ce826e7f9da5954dfffb834e53d4",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "2d7b3daeff69c79f337c",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T10:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "543ca43a475a59d79518f51640b0f6c3f3354553",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T09:31:19Z",
+      "title": "Keep optional Android telemetry setup off the startup critical path",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/543ca43a475a59d79518f51640b0f6c3f3354553",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "8d0ad36eea271c37e44d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T10:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "7a479953ef00ba9fce866316fc3eeba7525885ce",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T09:31:26Z",
+      "title": "Verify Android startup can proceed while telemetry is unavailable",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7a479953ef00ba9fce866316fc3eeba7525885ce",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "3af264403560b1dd307e",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T10:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "d3a6dda10c2a6621dbd326b9b7db3d82680b9a2a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T09:31:38Z",
+      "title": "Assert telemetry-off setup is never invoked",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d3a6dda10c2a6621dbd326b9b7db3d82680b9a2a",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "d70edd274f0d00654fd8",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T10:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1fd2b3661a39ff0538256da77a4e312a256a447b",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T09:31:57Z",
+      "title": "Run the delayed-telemetry Android startup regression in CI",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1fd2b3661a39ff0538256da77a4e312a256a447b",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "c7ac2e9dce32a5046836",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T10:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1358f79585b7ae7b2cc40d6918ed2519d1985a9a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T09:40:27Z",
+      "title": "Automate uncatalogued photo sets, calibrate from one dimension and refine sculpture surfaces",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1358f79585b7ae7b2cc40d6918ed2519d1985a9a",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "53953f13fffff37a2f53",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T10:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "3266d3391c0cb82aa4f9e34ea35e21e7dca23a7e",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T09:45:41Z",
+      "title": "Merge pull request #1495 from pilialvu75-hue/aivexus-web/photo-detail-local",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3266d3391c0cb82aa4f9e34ea35e21e7dca23a7e",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "4f70e4f299b3f162dd55",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T10:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "7a46adae6677f6dfb9394349feefeadac11e0c2f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T09:52:25Z",
+      "title": "Align the Android startup draft with the Studio 3D main update",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7a46adae6677f6dfb9394349feefeadac11e0c2f",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "bdadbd2825dbb838e495",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T10:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "b19a6c38bc7674176f4acc7c3be5b3063b23ba63",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T10:11:55Z",
+      "title": "Merge pull request #1494 from pilialvu75-hue/perf/android-boot-nonblocking-telemetry",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/b19a6c38bc7674176f4acc7c3be5b3063b23ba63",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16840,35 +16993,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-21T09:38:58Z",
+  "last_scan_at": "2026-12-21T10:39:09Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-21T09:38:58Z",
+      "last_success_at": "2026-12-21T10:39:09Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-21T09:38:58Z",
+      "last_success_at": "2026-12-21T10:39:09Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-21T09:38:58Z",
+      "last_success_at": "2026-12-21T10:39:09Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-21T09:38:58Z",
+      "last_success_at": "2026-12-21T10:39:09Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-21T09:38:58Z",
+      "last_success_at": "2026-12-21T10:39:09Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
