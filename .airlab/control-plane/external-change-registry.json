@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-21T10:11:55Z"
+      "cursor_merged_at": "2026-12-21T13:06:05Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16983,6 +16983,142 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/b19a6c38bc7674176f4acc7c3be5b3063b23ba63",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "0f694bfe1b2520d35522",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T13:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "c7feeb7b44ad40a02692418c589fc3b17dec7100",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T12:23:10Z",
+      "title": "Separate the startup visual handoff by platform",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/c7feeb7b44ad40a02692418c589fc3b17dec7100",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "1770109feb98e37b90d0",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T13:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "4860936589c11c476dd32455353bce625039b69e",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T12:23:12Z",
+      "title": "Show Android chat at its first ready frame",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/4860936589c11c476dd32455353bce625039b69e",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "18a190e4fb454b26f0a0",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T13:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1ad37b38670ad496a2186565e5676d7434a982af",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T12:23:14Z",
+      "title": "Cover Android first-ready tap and desktop animation",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1ad37b38670ad496a2186565e5676d7434a982af",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "2fc6739aa373ddd96e68",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T13:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "d10f15f226d6ff0e9c4d5696f464533e69f0f716",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T12:23:21Z",
+      "title": "Run first-ready-frame tests in startup CI",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d10f15f226d6ff0e9c4d5696f464533e69f0f716",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "7396fa1ca03879ec8df0",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T13:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "f0adba564846490135dc80b570f134576ed291b4",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T12:24:05Z",
+      "title": "Remove the second artificial Android startup hold, not the EULA gate",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f0adba564846490135dc80b570f134576ed291b4",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "16556bda609ddb2615fd",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T13:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "31648417c655e1c83755be3d66e22992777fe980",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T12:24:18Z",
+      "title": "Test actual Android consent gate without an intro timer",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/31648417c655e1c83755be3d66e22992777fe980",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "610b08f83369a637520c",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T13:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "208f2021f869e26755835fb9517ff9e1504c2007",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T12:24:29Z",
+      "title": "Run startup CI for legal-gate changes",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/208f2021f869e26755835fb9517ff9e1504c2007",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "c942d1e191312748facf",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T13:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "691950cf2ed57517cf0a012d5996f8ed50d50adc",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T13:06:05Z",
+      "title": "Shorten Android startup display without changing consent (#1496)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/691950cf2ed57517cf0a012d5996f8ed50d50adc",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16993,35 +17129,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-21T12:40:49Z",
+  "last_scan_at": "2026-12-21T13:39:02Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-21T12:40:49Z",
+      "last_success_at": "2026-12-21T13:39:02Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-21T12:40:49Z",
+      "last_success_at": "2026-12-21T13:39:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-21T12:40:49Z",
+      "last_success_at": "2026-12-21T13:39:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-21T12:40:49Z",
+      "last_success_at": "2026-12-21T13:39:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-21T12:40:49Z",
+      "last_success_at": "2026-12-21T13:39:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
