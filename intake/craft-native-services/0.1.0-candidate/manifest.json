@@ -1,0 +1,69 @@
+{
+  "id": "craft-native-services",
+  "name": "Craft shared native services",
+  "version": "0.1.0-candidate",
+  "kind": "integration_bundle",
+  "status": "discovered",
+  "description": "Shared native platform, GPU selection, codecs and AI contracts. Pinned upstream dependency of PhotoCraft; audit before integration.",
+  "capabilities": [
+    "platform.native",
+    "graphics.gpu",
+    "image.codec"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "provenance": {
+    "origin": "open_source",
+    "source_repository": "https://github.com/storytold/craft-libs",
+    "source_commit": "873b8fd2a798c6a3f27daf842a82c0655abecf5b",
+    "license": "MIT",
+    "license_file": "payload/LICENSE-MIT"
+  },
+  "validation": {
+    "score": 0,
+    "tests_passed": false,
+    "validated_on": []
+  },
+  "security": {
+    "reviewed": false,
+    "notes": "No native binary built; Win32/AppKit unsafe code requires review. Android compatibility not validated."
+  },
+  "integration": {
+    "estimated_effort": "high",
+    "adaptation_allowed": true,
+    "known_constraints": [
+      "Rust 1.95",
+      "Some crates are platform-specific",
+      "No automatic reuse"
+    ]
+  },
+  "connector": {
+    "standard": "ai-orchestrator-lego",
+    "standard_version": "1.0.0",
+    "provides": [
+      {
+        "capability_id": "platform.native",
+        "contract_id": "platform.native.v1"
+      },
+      {
+        "capability_id": "graphics.gpu",
+        "contract_id": "graphics.gpu.v1"
+      },
+      {
+        "capability_id": "image.codec",
+        "contract_id": "image.codec.v1"
+      }
+    ],
+    "requires": [],
+    "integration_mode": "source_bundle"
+  },
+  "payload": {
+    "type": "upstream_reference",
+    "upstream_repository": "https://github.com/storytold/craft-libs",
+    "upstream_commit": "873b8fd2a798c6a3f27daf842a82c0655abecf5b"
+  }
+}
