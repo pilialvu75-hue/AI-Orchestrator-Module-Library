@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-21T01:44:39Z"
+      "cursor_merged_at": "2026-12-21T02:01:21Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -16779,6 +16779,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3e7b56bee6420438fcd92a10ddbef430744aab96",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "e2ff2f1ad3d59bd4ec12",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T02:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "a92ed96e99b0cb5e749069a164a7a73b3b079308",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T01:52:04Z",
+      "title": "Start museum photo drafts automatically, cross-check opposite views and fit STL to the print bed",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/a92ed96e99b0cb5e749069a164a7a73b3b079308",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "a8fa6564a00e4f55df46",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T02:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "193ea11f83d7db82a86ee5be461ff5b585a617f4",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T01:55:49Z",
+      "title": "Route photo drafts locally and generate an integrated printable base variant",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/193ea11f83d7db82a86ee5be461ff5b585a617f4",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "12c4b0394cb0afef0046",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-21T02:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "8614e0d7d5b008d0e2ff5f4872c43871d325cca9",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-21T02:01:21Z",
+      "title": "Merge pull request #1493 from pilialvu75-hue/aivexus-web/automatic-photo-project",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8614e0d7d5b008d0e2ff5f4872c43871d325cca9",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -16789,35 +16840,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-21T01:45:02Z",
+  "last_scan_at": "2026-12-21T02:39:03Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-21T01:45:02Z",
+      "last_success_at": "2026-12-21T02:39:03Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-21T01:45:02Z",
+      "last_success_at": "2026-12-21T02:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-21T01:45:02Z",
+      "last_success_at": "2026-12-21T02:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-21T01:45:02Z",
+      "last_success_at": "2026-12-21T02:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-21T01:45:02Z",
+      "last_success_at": "2026-12-21T02:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
