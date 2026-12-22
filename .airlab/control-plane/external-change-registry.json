@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-22T11:00:55Z"
+      "cursor_merged_at": "2026-12-22T14:30:55Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -17187,6 +17187,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8b4916fc06be405e7acd77a3670f4bb3fdbcba0b",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "e49adb7fa47a47a685f3",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-22T14:38:54Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "34598f316ed77a78882514b77860bf4701674f87",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-22T13:50:09Z",
+      "title": "Keep Italian width and depth adjectives out of photo height fallback",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/34598f316ed77a78882514b77860bf4701674f87",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "5d3b7368c0c4d9955a46",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-22T14:38:54Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1188bf26747bec32078b2e6c2ff4e6d5859afcc5",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-22T14:30:55Z",
+      "title": "Merge pull request #1500 from pilialvu75-hue/fix/studio3d-italian-single-axis-labels",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1188bf26747bec32078b2e6c2ff4e6d5859afcc5",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -17197,35 +17231,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-22T13:39:10Z",
+  "last_scan_at": "2026-12-22T14:38:54Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-22T13:39:10Z",
+      "last_success_at": "2026-12-22T14:38:54Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-22T13:39:10Z",
+      "last_success_at": "2026-12-22T14:38:54Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-22T13:39:10Z",
+      "last_success_at": "2026-12-22T14:38:54Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-22T13:39:10Z",
+      "last_success_at": "2026-12-22T14:38:54Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-22T13:39:10Z",
+      "last_success_at": "2026-12-22T14:38:54Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
