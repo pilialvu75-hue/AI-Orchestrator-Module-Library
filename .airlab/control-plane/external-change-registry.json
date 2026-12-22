@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-22T09:27:53Z"
+      "cursor_merged_at": "2026-12-22T11:00:55Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -17153,6 +17153,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/02822ec8dbc81e84db99d90147900780079cd9cd",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "268582ff748dc72841d8",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-22T11:39:11Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "13d9c4fc9768f15cfdc2838e96e2561b282b9101",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-22T10:00:46Z",
+      "title": "Merge current main startup instrumentation into Studio 3D candidate for combined verification",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/13d9c4fc9768f15cfdc2838e96e2561b282b9101",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "9645d66786469c0aaa3d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-22T11:39:11Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "8b4916fc06be405e7acd77a3670f4bb3fdbcba0b",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-22T11:00:55Z",
+      "title": "Studio 3D: correct French measurement axis handling (#1497)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8b4916fc06be405e7acd77a3670f4bb3fdbcba0b",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -17163,35 +17197,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-22T10:39:08Z",
+  "last_scan_at": "2026-12-22T11:39:11Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-22T10:39:08Z",
+      "last_success_at": "2026-12-22T11:39:11Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-22T10:39:08Z",
+      "last_success_at": "2026-12-22T11:39:11Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-22T10:39:08Z",
+      "last_success_at": "2026-12-22T11:39:11Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-22T10:39:08Z",
+      "last_success_at": "2026-12-22T11:39:11Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-22T10:39:08Z",
+      "last_success_at": "2026-12-22T11:39:11Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
