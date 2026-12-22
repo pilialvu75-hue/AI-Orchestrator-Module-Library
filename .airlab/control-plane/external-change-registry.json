@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-22T14:30:55Z"
+      "cursor_merged_at": "2026-12-22T21:06:01Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -17221,6 +17221,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1188bf26747bec32078b2e6c2ff4e6d5859afcc5",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "1e6e2909994f8e1b3216",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-22T21:39:12Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "8cbb856f5dfd065d2ee638d5ed40f046c6891af4",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-22T17:33:07Z",
+      "title": "fix(assistant): clean Qwen reasoning at the Local runtime boundary",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8cbb856f5dfd065d2ee638d5ed40f046c6891af4",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "ae85669db1a7c40c7f1f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-22T21:39:12Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "7ec3bb2473d932e4cbcb7be425003bf9e1682c09",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-22T20:30:52Z",
+      "title": "Preserve canonical Qwen snapshots and terminal failure states",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7ec3bb2473d932e4cbcb7be425003bf9e1682c09",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "a4fe1336a6bb7b3b44ca",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-22T21:39:12Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "7b4f49bf18984b53bc339147dac4d5a42e23a327",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-22T21:06:01Z",
+      "title": "Merge pull request #1501: preserve Qwen local assistant output and terminal state",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7b4f49bf18984b53bc339147dac4d5a42e23a327",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -17231,35 +17282,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-22T20:39:14Z",
+  "last_scan_at": "2026-12-22T21:39:12Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-22T20:39:14Z",
+      "last_success_at": "2026-12-22T21:39:12Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-22T20:39:14Z",
+      "last_success_at": "2026-12-22T21:39:12Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-22T20:39:14Z",
+      "last_success_at": "2026-12-22T21:39:12Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-22T20:39:14Z",
+      "last_success_at": "2026-12-22T21:39:12Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-22T20:39:14Z",
+      "last_success_at": "2026-12-22T21:39:12Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
