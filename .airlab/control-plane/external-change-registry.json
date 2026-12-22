@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-21T13:06:05Z"
+      "cursor_merged_at": "2026-12-22T09:27:53Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -17119,6 +17119,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/691950cf2ed57517cf0a012d5996f8ed50d50adc",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "6ce950ed9be702dd19d6",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-22T09:39:15Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "763fb94c216465bca27d39623743aa4c20f1ca77",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-22T09:04:30Z",
+      "title": "Android: measure bootstrap phases without changing readiness",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/763fb94c216465bca27d39623743aa4c20f1ca77",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "f1daad1ba933b6d8d8db",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-22T09:39:15Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "02822ec8dbc81e84db99d90147900780079cd9cd",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-22T09:27:53Z",
+      "title": "Measure startup phases without altering readiness (#1499)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/02822ec8dbc81e84db99d90147900780079cd9cd",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -17129,35 +17163,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-22T08:39:07Z",
+  "last_scan_at": "2026-12-22T09:39:15Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-22T08:39:07Z",
+      "last_success_at": "2026-12-22T09:39:15Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-22T08:39:07Z",
+      "last_success_at": "2026-12-22T09:39:15Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-22T08:39:07Z",
+      "last_success_at": "2026-12-22T09:39:15Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-22T08:39:07Z",
+      "last_success_at": "2026-12-22T09:39:15Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-22T08:39:07Z",
+      "last_success_at": "2026-12-22T09:39:15Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
