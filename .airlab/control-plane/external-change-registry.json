@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-22T21:06:01Z"
+      "cursor_merged_at": "2026-12-23T09:50:28Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -17272,6 +17272,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7b4f49bf18984b53bc339147dac4d5a42e23a327",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "45b436d2fc9a2baf83de",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T10:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "f40b9c9ded995f4f8cbf70bb6cda9ecc071082c2",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T08:14:51Z",
+      "title": "fix(android): retain startup phase receipts and avoid successful validation replay",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f40b9c9ded995f4f8cbf70bb6cda9ecc071082c2",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "2a381e69e0f878f212a7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T10:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "5c0d6a9d5a286b700bbb8bfb146688841f8b03ed",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T09:50:28Z",
+      "title": "Merge pull request #1502 from pilialvu75-hue/fix/android-boot-phase-receipts-dedupe",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/5c0d6a9d5a286b700bbb8bfb146688841f8b03ed",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -17282,35 +17316,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-23T09:39:03Z",
+  "last_scan_at": "2026-12-23T10:39:03Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-23T09:39:03Z",
+      "last_success_at": "2026-12-23T10:39:03Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-23T09:39:03Z",
+      "last_success_at": "2026-12-23T10:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-23T09:39:03Z",
+      "last_success_at": "2026-12-23T10:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-23T09:39:03Z",
+      "last_success_at": "2026-12-23T10:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-23T09:39:03Z",
+      "last_success_at": "2026-12-23T10:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
