@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-23T17:46:40Z"
+      "cursor_merged_at": "2026-12-23T19:28:23Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -17697,6 +17697,159 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/94f61351a8281853372ee9462e3d39f4c973c627",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "46aa9d8d9aa7ece64dc5",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T19:38:53Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "aec494951298b617673f07d0cc018d93418d7ec8",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T18:16:35Z",
+      "title": "feat(dev): prepare unbound owner-loopback Copilot SDK host interface",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/aec494951298b617673f07d0cc018d93418d7ec8",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "c01dcf0cb533b9ebc158",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T19:38:53Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "81bf96d0b73e8494e7f3930f561875ad146d2e0f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T18:45:49Z",
+      "title": "Merge pull request #1514 from pilialvu75-hue/dev/copilot-owner-loopback-host-dec23",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/81bf96d0b73e8494e7f3930f561875ad146d2e0f",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "27d5ddea8ac261a841c7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T19:38:53Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "e929086ce22985550157c542d45a9b548cb7587e",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T18:50:44Z",
+      "title": "test(copilot): qualify native Windows x64 SDK host with isolated owner ACLs",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/e929086ce22985550157c542d45a9b548cb7587e",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "77ac9ef651d65be94d3b",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T19:38:53Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "b0f5a1c5324a256a264bb45c76d11d3de1805596",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T18:53:29Z",
+      "title": "fix(dev): avoid PowerShell module initialization in Windows ACL helper",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/b0f5a1c5324a256a264bb45c76d11d3de1805596",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "596b04e1635ac22e49ae",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T19:38:53Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "96e90a2264ea3b098faca514ac1d5d0b4aa41d40",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T18:54:27Z",
+      "title": "fix(dev): preserve encoded ACL helper literal without replacement interpolation",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/96e90a2264ea3b098faca514ac1d5d0b4aa41d40",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "d30b3b953f3960d2e34e",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T19:38:53Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "5a7f8c24982a85a9baef003e8aaba377aae78f74",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T18:55:56Z",
+      "title": "fix(dev): use native console output for ACL success receipt",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/5a7f8c24982a85a9baef003e8aaba377aae78f74",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "d90a96a659f2817c921b",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T19:38:53Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "f436947197cd757258624a20a897c1e669f0dd37",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T19:03:34Z",
+      "title": "feat(web): prepare isolated owner-only cooldown qualification worker offline",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f436947197cd757258624a20a897c1e669f0dd37",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "64ec86cc05fd38a25ac5",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T19:38:53Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "4c3df4e318df3672145e845a5acb3fe448b163de",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T19:28:01Z",
+      "title": "Merge pull request #1515 from pilialvu75-hue/dev/copilot-native-windows-owner-acl-dec23",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/4c3df4e318df3672145e845a5acb3fe448b163de",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "85f5e63ed6a4335f7b5f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T19:38:53Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "89f935b7d760bca229450a6359ad7972152f7a00",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T19:28:23Z",
+      "title": "Merge pull request #1516 from pilialvu75-hue/feat/ai-coder-isolated-worker-qualification-dec23",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/89f935b7d760bca229450a6359ad7972152f7a00",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -17707,35 +17860,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-23T18:39:15Z",
+  "last_scan_at": "2026-12-23T19:38:53Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-23T18:39:15Z",
+      "last_success_at": "2026-12-23T19:38:53Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-23T18:39:15Z",
+      "last_success_at": "2026-12-23T19:38:53Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-23T18:39:15Z",
+      "last_success_at": "2026-12-23T19:38:53Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-23T18:39:15Z",
+      "last_success_at": "2026-12-23T19:38:53Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-23T18:39:15Z",
+      "last_success_at": "2026-12-23T19:38:53Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
