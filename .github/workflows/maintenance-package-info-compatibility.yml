@@ -1,0 +1,82 @@
+name: Original maintenance package info compatibility
+on:
+  pull_request:
+    paths:
+      - 'packages/aivexus_original_updater/pubspec.yaml'
+      - 'packages/aivexus_original_diagnostics/pubspec.yaml'
+      - '.github/workflows/maintenance-package-info-compatibility.yml'
+permissions:
+  contents: read
+jobs:
+  qualify:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - flutter: '3.35.7'
+            expected: '8.'
+            modern: false
+          - flutter: '3.47.5'
+            expected: '10.2.2'
+            modern: true
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2
+        with:
+          flutter-version: ${{ matrix.flutter }}
+          cache: false
+      - name: Test original packages on exact legacy/modern SDK
+        env:
+          EXPECTED_PACKAGE_INFO: ${{ matrix.expected }}
+        run: |
+          for package in aivexus_original_updater aivexus_original_diagnostics; do
+            (
+              cd "packages/$package"
+              flutter pub get
+              python - <<'PY'
+          import os,re
+          from pathlib import Path
+          lock=Path('pubspec.lock').read_text()
+          m=re.search(r'^  package_info_plus:\n(?:^    .*\n)*?    version: "([^"]+)"',lock,re.M)
+          assert m, 'package info version missing'
+          actual=m[1]; expected=os.environ['EXPECTED_PACKAGE_INFO']
+          assert actual.startswith(expected) if expected.endswith('.') else actual == expected, actual
+          print('Resolved package_info_plus:',actual)
+          PY
+              flutter analyze --no-fatal-infos --no-fatal-warnings
+              flutter test
+            )
+          done
+      - name: Verify modern native consumer with existing security dependencies
+        if: matrix.modern
+        run: |
+          flutter create --platforms android,windows --org dev.aivexus --project-name maintenance_compat --no-pub --empty maintenance_compat
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('maintenance_compat/pubspec.yaml')
+          text=p.read_text()
+          text=text.replace('dev_dependencies:',"""  aivexus_original_updater:
+              path: ../packages/aivexus_original_updater
+            aivexus_original_diagnostics:
+              path: ../packages/aivexus_original_diagnostics
+            flutter_secure_storage: 10.3.1
+            package_info_plus: 10.2.2
+          dev_dependencies:""")
+          p.write_text(text)
+          PY
+          cd maintenance_compat
+          flutter pub get
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          lock=Path('pubspec.lock').read_text()
+          for name,expected in [('package_info_plus','10.2.2'),('flutter_secure_storage_windows','4.2.2'),('win32','6.4.0')]:
+              m=re.search(r'^  '+name+r':\n(?:^    .*\n)*?    version: "([^"]+)"',lock,re.M)
+              assert m and m[1]==expected,(name,m[1] if m else None)
+              print(name,m[1])
+          PY
+          flutter build apk --debug

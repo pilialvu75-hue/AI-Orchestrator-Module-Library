@@ -8,7 +8,8 @@ dependencies:
   flutter:
     sdk: flutter
   path_provider: ^2.1.5
-  package_info_plus: ^8.0.0
+  # Preserve legacy 8.x, qualify only the modern release needed by win32 6.
+  package_info_plus: '>=8.0.0 <9.0.0 || 10.2.2'
   http: ^1.2.1
   crypto: ^3.0.3
 dev_dependencies:
