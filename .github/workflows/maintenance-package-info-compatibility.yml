@@ -14,7 +14,7 @@ jobs:
       matrix:
         include:
           - flutter: '3.35.7'
-            expected: '8.'
+            expected: 'legacy'
             modern: false
           - flutter: '3.47.5'
             expected: '10.2.2'
@@ -44,11 +44,22 @@ jobs:
           m=re.search(r'^  package_info_plus:\n(?:^    .*\n)*?    version: "([^"]+)"',lock,re.M)
           assert m, 'package info version missing'
           actual=m[1]; expected=os.environ['EXPECTED_PACKAGE_INFO']
-          assert actual.startswith(expected) if expected.endswith('.') else actual == expected, actual
+          assert actual.startswith(('8.','9.')) if expected == 'legacy' else actual == expected, actual
           print('Resolved package_info_plus:',actual)
           PY
               flutter analyze --no-fatal-infos --no-fatal-warnings
               flutter test
+              if [ "$EXPECTED_PACKAGE_INFO" = "legacy" ]; then
+                # A temporary direct dependency constraint tests the actual old
+                # 8.3.1 release, without a dependency_overrides section.
+                cp pubspec.yaml pubspec.compat-original.yaml
+                sed -i "s/package_info_plus: '>=8.0.0 <=10.2.2'/package_info_plus: 8.3.1/" pubspec.yaml
+                flutter pub get
+                grep -A8 '^  package_info_plus:' pubspec.lock | grep -q 'version: "8.3.1"'
+                flutter analyze --no-fatal-infos --no-fatal-warnings
+                flutter test
+                mv pubspec.compat-original.yaml pubspec.yaml
+              fi
             )
           done
       - name: Verify modern native consumer with existing security dependencies
