@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-23T16:15:19Z"
+      "cursor_merged_at": "2026-12-23T17:19:33Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -17578,6 +17578,108 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/97875c1ff11feb343078aa1f65f14262e9bed4a9",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "4b8ab5c44b5964fdadc8",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T17:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "d9ae8c0e7e8e43b59ce06701eee8c22332de4cb1",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T16:42:49Z",
+      "title": "fix(cloud): preserve typed Copilot direct HTTP 400 without false outage",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d9ae8c0e7e8e43b59ce06701eee8c22332de4cb1",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "4ba4b3bfb2e9f3c4a610",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T17:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "38dc65f0c77db6eb87410ed4ac70459c645240b9",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T16:51:19Z",
+      "title": "feat(dev): offline owner-scoped official Copilot SDK backend contract",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/38dc65f0c77db6eb87410ed4ac70459c645240b9",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "d7cf741bb54180e8bcb4",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T17:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "de20e716b1a61460225db9764454354219265e7d",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T16:56:32Z",
+      "title": "test(copilot): lock and import official SDK for isolated backend host",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/de20e716b1a61460225db9764454354219265e7d",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "39371ff85ae4d3fca3cd",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T17:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "ee4e8f5070d0dbdc94a9722940b1c0287b19c8d3",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T17:17:25Z",
+      "title": "Merge pull request #1510 from pilialvu75-hue/fix/copilot-typed-400-no-false-outage-dec23",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ee4e8f5070d0dbdc94a9722940b1c0287b19c8d3",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "4bc428140e14d2f35016",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T17:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "9fa68afc2357c3e2b4c134995efda700dcdc2d20",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T17:17:45Z",
+      "title": "Merge pull request #1511 from pilialvu75-hue/dev/copilot-sdk-backend-offline-contract-dec23",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9fa68afc2357c3e2b4c134995efda700dcdc2d20",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "312b7f730d72138c3960",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T17:39:02Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "fa0b12917f970b122592f82bcbae66c3ee519664",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T17:19:33Z",
+      "title": "Merge pull request #1513 from pilialvu75-hue/dev/copilot-sdk-node-host-pin-dec23",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/fa0b12917f970b122592f82bcbae66c3ee519664",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -17588,35 +17690,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-23T16:38:49Z",
+  "last_scan_at": "2026-12-23T17:39:02Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-23T16:38:49Z",
+      "last_success_at": "2026-12-23T17:39:02Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-23T16:38:49Z",
+      "last_success_at": "2026-12-23T17:39:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-23T16:38:49Z",
+      "last_success_at": "2026-12-23T17:39:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-23T16:38:49Z",
+      "last_success_at": "2026-12-23T17:39:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-23T16:38:49Z",
+      "last_success_at": "2026-12-23T17:39:02Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
