@@ -13,7 +13,12 @@ class AivexusDiagnostics {
   AivexusDiagnostics._();
   static final instance = AivexusDiagnostics._();
   final _log = RuntimeEventLog.instance;
-  Future<void> initialize() => _log.initPersistence();
+  /// New hosts opt into their own Application Support namespace. Existing
+  /// hosts that omit it retain the original legacy persistence location.
+  /// Supply only a fixed, app-specific compile-time identifier.
+  Future<void> initialize({String? applicationNamespace}) =>
+      _log.initPersistence(applicationNamespace: applicationNamespace);
+  bool get persistenceReady => _log.persistenceReady;
   List<RuntimeEventEntry> get entries => List.unmodifiable(_log.entries.where(isSafeEntry));
   Stream<RuntimeEventEntry> get events => _log.stream.where(isSafeEntry);
   Future<String> readLocalHistory() async {

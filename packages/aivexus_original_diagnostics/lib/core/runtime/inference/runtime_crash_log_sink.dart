@@ -43,19 +43,71 @@ class RuntimeCrashLogSink {
 
   bool _initFailed = false;
 
+  // Once selected, the process must not switch between legacy and a scoped
+  // store, or between two application scopes.
+  String? _scope;
+  bool get persistenceReady {
+    final file = _file;
+    return _ready && file != null && _safeScopedFile(file);
+  }
+
+  bool get _isScoped => _scope?.startsWith('app:') ?? false;
+
+  bool _safeScopedFile(File file) {
+    if (!_isScoped) return true;
+    try {
+      return FileSystemEntity.typeSync(file.path, followLinks: false) ==
+          FileSystemEntityType.file &&
+          FileSystemEntity.typeSync(file.parent.path, followLinks: false) ==
+          FileSystemEntityType.directory &&
+          FileSystemEntity.typeSync(file.parent.parent.path, followLinks: false) ==
+          FileSystemEntityType.directory;
+    } catch (_) {
+      return false;
+    }
+  }
+
   /// Prepares the on-disk log file.
   ///
   /// This should be awaited once, as early as possible in main(),
   /// before runtime/inference/voice activity starts.
-  Future<void> init() async {
+  Future<void> init({String? applicationNamespace}) async {
+    if (applicationNamespace != null &&
+        RegExp(r'^[a-z0-9][a-z0-9-]{0,63}$').firstMatch(applicationNamespace)?.end != applicationNamespace.length) {
+      throw ArgumentError('Invalid diagnostic application namespace');
+    }
+    final scope = applicationNamespace == null ? 'legacy' : 'app:$applicationNamespace';
+    if (_scope != null && _scope != scope) {
+      throw StateError('Diagnostic storage namespace cannot change in this process');
+    }
+    _scope = scope;
+    if (applicationNamespace != null) {
+      // A failed scoped reinitialization must not leave a stale file handle.
+      _ready = false;
+      _file = null;
+    }
     try {
-      final directory =
-          await getApplicationDocumentsDirectory();
+      final Directory directory;
+      if (applicationNamespace == null) {
+        // Preserve the existing legacy Documents path for existing producers.
+        directory = await getApplicationDocumentsDirectory();
+      } else {
+        // Explicit new host: never read/clear the shared legacy Documents log.
+        final support = await getApplicationSupportDirectory();
+        final root = _scopedDirectory(support, 'diagnostics');
+        directory = _scopedDirectory(root, applicationNamespace);
+      }
 
       final file = File(
         '${directory.path}/$_fileName',
       );
 
+      if (applicationNamespace != null) {
+        final type = FileSystemEntity.typeSync(file.path, followLinks: false);
+        if (type != FileSystemEntityType.notFound && type != FileSystemEntityType.file) {
+          throw StateError('Scoped diagnostic log must be a regular file');
+        }
+      }
       if (!file.existsSync()) {
         file.createSync(
           recursive: true,
@@ -82,6 +134,19 @@ class RuntimeCrashLogSink {
     }
   }
 
+  // Scope is a fixed host identifier, not a path. Reject existing links
+  // or non-directories in the namespace rather than following them.
+  static Directory _scopedDirectory(Directory parent, String name) {
+    final directory = Directory('${parent.path}${Platform.pathSeparator}$name');
+    final type = FileSystemEntity.typeSync(directory.path, followLinks: false);
+    if (type == FileSystemEntityType.notFound) {
+      directory.createSync(recursive: true);
+    } else if (type != FileSystemEntityType.directory) {
+      throw StateError('Scoped diagnostic directory unavailable');
+    }
+    return directory;
+  }
+
   /// Appends [line] synchronously and flushes it immediately.
   ///
   /// Persistence happens before dangerous native calls so the last
@@ -93,7 +158,7 @@ class RuntimeCrashLogSink {
     final file = _file;
 
     if (!_ready ||
-        file == null) {
+        file == null || !_safeScopedFile(file)) {
       return;
     }
 
@@ -176,7 +241,8 @@ class RuntimeCrashLogSink {
     final file = _file;
 
     if (!_ready ||
-        file == null) {
+        file == null || !_safeScopedFile(file)) {
+      if (_isScoped) throw StateError('Scoped diagnostic storage unavailable');
       if (_initFailed) {
         return '(log su disco non disponibile: '
             'inizializzazione fallita)';
@@ -187,6 +253,7 @@ class RuntimeCrashLogSink {
 
     try {
       if (!await file.exists()) {
+        if (_isScoped) throw StateError('Scoped diagnostic storage unavailable');
         return '(nessun log salvato finora)';
       }
 
@@ -197,6 +264,7 @@ class RuntimeCrashLogSink {
           ? '(file di log presente ma vuoto)'
           : content;
     } catch (error) {
+      if (_isScoped) throw StateError('Scoped diagnostic read unavailable');
       return '(errore durante la lettura del log: '
           '$error)';
     }
@@ -209,7 +277,8 @@ class RuntimeCrashLogSink {
   Future<void> clear() async {
     final file = _file;
 
-    if (file == null) {
+    if (file == null || !_ready && _isScoped || !_safeScopedFile(file)) {
+      if (_isScoped) throw StateError('Scoped diagnostic storage unavailable');
       return;
     }
 
@@ -221,9 +290,12 @@ class RuntimeCrashLogSink {
               FileMode.write,
           flush: true,
         );
+      } else if (_isScoped) {
+        throw StateError('Scoped diagnostic storage unavailable');
       }
     } catch (_) {
-      // Clearing diagnostics must never crash the app.
+      if (_isScoped) throw StateError('Scoped diagnostic clear unavailable');
+      // Legacy clearing remains best-effort and must never crash the app.
     }
   }
 
