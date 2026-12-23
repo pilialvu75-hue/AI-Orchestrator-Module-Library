@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-23T13:17:25Z"
+      "cursor_merged_at": "2026-12-23T14:16:32Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -17357,6 +17357,91 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/5563846db5a0ce33f57961343cb84c0911dc158e",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "496103ca7aa3c998f3df",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T14:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "9df1389877af1b644f829be938d39e933d2c4768",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T13:17:52Z",
+      "title": "Normalize Web entry contract source line endings in Windows tests",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9df1389877af1b644f829be938d39e933d2c4768",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "975ab7be4b06a7fcc7b0",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T14:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "58666db74c91460792ee93380edd289f27afa832",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T13:41:59Z",
+      "title": "Fix Android startup by avoiding redundant catalogue prefetch and selecting only the requested model",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/58666db74c91460792ee93380edd289f27afa832",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "8fe9eb707943d3e884f3",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T14:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1a2bf4dedf2b8334df4aee226e3e001e6d096c7a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T13:48:05Z",
+      "title": "Test immutable draft modes with explicit viewport navigation",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1a2bf4dedf2b8334df4aee226e3e001e6d096c7a",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "a339b5c7aaf860b59293",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T14:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "c9d26834f6c793bdc42751f8da4978de0dc2d405",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T14:06:03Z",
+      "title": "Merge pull request #1505 from pilialvu75-hue/fix/android-startup-selected-model-lookup-dec23",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/c9d26834f6c793bdc42751f8da4978de0dc2d405",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "71a59592824374a1ea0a",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T14:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "8ee2b64fea3f0d9e21bd0fd024357a1bad4b664e",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T14:16:32Z",
+      "title": "Merge pull request #1504 from pilialvu75-hue/feat/web-ai-coder-owner-preview-dec23",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8ee2b64fea3f0d9e21bd0fd024357a1bad4b664e",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -17367,35 +17452,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-23T13:38:51Z",
+  "last_scan_at": "2026-12-23T14:39:09Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-23T13:38:51Z",
+      "last_success_at": "2026-12-23T14:39:09Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-23T13:38:51Z",
+      "last_success_at": "2026-12-23T14:39:09Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-23T13:38:51Z",
+      "last_success_at": "2026-12-23T14:39:09Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-23T13:38:51Z",
+      "last_success_at": "2026-12-23T14:39:09Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-23T13:38:51Z",
+      "last_success_at": "2026-12-23T14:39:09Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
