@@ -24,6 +24,9 @@ jobs:
       run:
         working-directory: packages/aivexus_original_updater
     steps:
+      - name: Enable Windows Git long paths on the ephemeral runner
+        if: runner.os == 'Windows'
+        run: git config --global core.longpaths true
       - uses: actions/checkout@v4
       - uses: subosito/flutter-action@v2
         with:
