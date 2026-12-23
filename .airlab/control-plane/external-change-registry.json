@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-23T09:50:28Z"
+      "cursor_merged_at": "2026-12-23T13:17:25Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -17306,6 +17306,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/5c0d6a9d5a286b700bbb8bfb146688841f8b03ed",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "849db008f8e62a0ecc63",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T13:38:51Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "fb886c20482ec159ad680a4aa534113113a4b590",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T11:17:10Z",
+      "title": "Add gated free Web model routes and synthetic NVIDIA probes",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/fb886c20482ec159ad680a4aa534113113a4b590",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "2cb89987afaa2c62d0ec",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T13:38:51Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "69a8bf33d52fc989e72650961c40201aae87bb2c",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T12:25:11Z",
+      "title": "Isolate Web prototype self-tests and bound pending polling",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/69a8bf33d52fc989e72650961c40201aae87bb2c",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "f801b3269aee80102608",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T13:38:51Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "5563846db5a0ce33f57961343cb84c0911dc158e",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T13:17:25Z",
+      "title": "Merge pull request #1503 from pilialvu75-hue/feat/web-gated-free-model-catalog-dec23",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/5563846db5a0ce33f57961343cb84c0911dc158e",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -17316,35 +17367,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-23T12:40:52Z",
+  "last_scan_at": "2026-12-23T13:38:51Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-23T12:40:52Z",
+      "last_success_at": "2026-12-23T13:38:51Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-23T12:40:52Z",
+      "last_success_at": "2026-12-23T13:38:51Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-23T12:40:52Z",
+      "last_success_at": "2026-12-23T13:38:51Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-23T12:40:52Z",
+      "last_success_at": "2026-12-23T13:38:51Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-23T12:40:52Z",
+      "last_success_at": "2026-12-23T13:38:51Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
