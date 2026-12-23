@@ -57,7 +57,8 @@ void main() {
       await Directory(file.path).create();
       expect(diagnostics.persistenceReady, isFalse);
       diagnostics.record(DiagnosticComponent.application, DiagnosticEvent.failed);
-      await diagnostics.clear();
+      await expectLater(diagnostics.readSafeHistory(), throwsStateError);
+      await expectLater(diagnostics.clear(), throwsStateError);
       expect(Directory(file.path).existsSync(), isTrue);
       await diagnostics.initialize(applicationNamespace: 'aivexus-ai-coder');
       expect(diagnostics.persistenceReady, isFalse);

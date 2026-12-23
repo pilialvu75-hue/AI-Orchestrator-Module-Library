@@ -51,8 +51,10 @@ class RuntimeCrashLogSink {
     return _ready && file != null && _safeScopedFile(file);
   }
 
+  bool get _isScoped => _scope?.startsWith('app:') ?? false;
+
   bool _safeScopedFile(File file) {
-    if (!(_scope?.startsWith('app:') ?? false)) return true;
+    if (!_isScoped) return true;
     try {
       return FileSystemEntity.typeSync(file.path, followLinks: false) ==
           FileSystemEntityType.file &&
@@ -240,6 +242,7 @@ class RuntimeCrashLogSink {
 
     if (!_ready ||
         file == null || !_safeScopedFile(file)) {
+      if (_isScoped) throw StateError('Scoped diagnostic storage unavailable');
       if (_initFailed) {
         return '(log su disco non disponibile: '
             'inizializzazione fallita)';
@@ -250,6 +253,7 @@ class RuntimeCrashLogSink {
 
     try {
       if (!await file.exists()) {
+        if (_isScoped) throw StateError('Scoped diagnostic storage unavailable');
         return '(nessun log salvato finora)';
       }
 
@@ -260,6 +264,7 @@ class RuntimeCrashLogSink {
           ? '(file di log presente ma vuoto)'
           : content;
     } catch (error) {
+      if (_isScoped) throw StateError('Scoped diagnostic read unavailable');
       return '(errore durante la lettura del log: '
           '$error)';
     }
@@ -272,7 +277,8 @@ class RuntimeCrashLogSink {
   Future<void> clear() async {
     final file = _file;
 
-    if (file == null || !_safeScopedFile(file)) {
+    if (file == null || !_ready && _isScoped || !_safeScopedFile(file)) {
+      if (_isScoped) throw StateError('Scoped diagnostic storage unavailable');
       return;
     }
 
@@ -284,9 +290,12 @@ class RuntimeCrashLogSink {
               FileMode.write,
           flush: true,
         );
+      } else if (_isScoped) {
+        throw StateError('Scoped diagnostic storage unavailable');
       }
     } catch (_) {
-      // Clearing diagnostics must never crash the app.
+      if (_isScoped) throw StateError('Scoped diagnostic clear unavailable');
+      // Legacy clearing remains best-effort and must never crash the app.
     }
   }
 
