@@ -87,9 +87,11 @@ class RuntimeEventLog {
   ///
   /// Safe to skip: if never called, [emit] simply keeps working as an
   /// in-memory-only log, exactly as before persistence was added.
-  Future<void> initPersistence() {
-    return RuntimeCrashLogSink.instance.init();
+  Future<void> initPersistence({String? applicationNamespace}) {
+    return RuntimeCrashLogSink.instance.init(applicationNamespace: applicationNamespace);
   }
+
+  bool get persistenceReady => RuntimeCrashLogSink.instance.persistenceReady;
 
   /// Adds [message] to the log buffer, broadcasts it to all listeners,
   /// and persists it to disk.
