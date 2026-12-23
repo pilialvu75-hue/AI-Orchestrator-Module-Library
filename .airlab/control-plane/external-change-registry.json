@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-23T14:54:48Z"
+      "cursor_merged_at": "2026-12-23T16:15:19Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -17510,6 +17510,74 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/96d75c70c38b10ca08f02c327b7ddb03e1d6950b",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "8b4556e915c1f4c8ad90",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T16:38:49Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "8aae081672002051fcd5b416de13b6a4d87440b1",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T15:41:26Z",
+      "title": "Merge pull request #1508 from pilialvu75-hue/feat/web-ai-coder-pilot-bridge-dec23",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8aae081672002051fcd5b416de13b6a4d87440b1",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "95dd55bc1bf7571da750",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T16:38:49Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "daf5df4a2d074c7f28ac055cd2f6ac04e10f6471",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T15:52:08Z",
+      "title": "feat(web): connect owner pilot preview to verified same-origin bridge",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/daf5df4a2d074c7f28ac055cd2f6ac04e10f6471",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "be31b2f7b6ea808ebbbd",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T16:38:49Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "f7baf3114878bcdf53dc13f9a0116ca9a8e596fb",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T15:55:36Z",
+      "title": "test(web): exercise visible pilot preview, owner revocation and concurrent receipt gate",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f7baf3114878bcdf53dc13f9a0116ca9a8e596fb",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "a0604dd29d698d459893",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-23T16:38:49Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "97875c1ff11feb343078aa1f65f14262e9bed4a9",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T16:15:19Z",
+      "title": "Merge pull request #1509 from pilialvu75-hue/feat/web-ai-coder-pilot-dispatch-dec23",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/97875c1ff11feb343078aa1f65f14262e9bed4a9",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -17520,35 +17588,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-23T15:39:11Z",
+  "last_scan_at": "2026-12-23T16:38:49Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-23T15:39:11Z",
+      "last_success_at": "2026-12-23T16:38:49Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-23T15:39:11Z",
+      "last_success_at": "2026-12-23T16:38:49Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-23T15:39:11Z",
+      "last_success_at": "2026-12-23T16:38:49Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-23T15:39:11Z",
+      "last_success_at": "2026-12-23T16:38:49Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-23T15:39:11Z",
+      "last_success_at": "2026-12-23T16:38:49Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
