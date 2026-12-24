@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-24T18:38:20Z"
+      "cursor_merged_at": "2026-12-24T19:04:02Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -18598,6 +18598,74 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/78a6d6d29f16e9203d3027f80dc0482ac48992d5",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "db6c23e2728cae305eae",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T19:39:01Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "436a0d79d1f07d50ff1f4ff625cc58d3a7e90287",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T18:38:53Z",
+      "title": "Merge verified main #1548 into desktop workspace; preserve scoped Cantiere draft lifecycle",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/436a0d79d1f07d50ff1f4ff625cc58d3a7e90287",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "f70568c81c7ad87126fb",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T19:39:01Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "af1ed74e15b0e4f6849afb16b61aeac11026087b",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T18:41:58Z",
+      "title": "fix(workspace): schedule existing update dialog when idle",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/af1ed74e15b0e4f6849afb16b61aeac11026087b",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "9e68de35d5873c9a1f92",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T19:39:01Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "341871baf2722f536aa734b08cf62581a717022a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T18:42:00Z",
+      "title": "test(workspace): use platform variant and pump update dialog explicitly",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/341871baf2722f536aa734b08cf62581a717022a",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "cc8fcd8c15fcd48db259",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T19:39:01Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "c868fe459a7fc4c19198af295bc99855b9ca63f9",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T19:04:02Z",
+      "title": "Merge pull request #1549 from pilialvu75-hue/feat/windows-lazy-workspace-launcher",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/c868fe459a7fc4c19198af295bc99855b9ca63f9",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -18608,35 +18676,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-24T18:38:55Z",
+  "last_scan_at": "2026-12-24T19:39:01Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-24T18:38:55Z",
+      "last_success_at": "2026-12-24T19:39:01Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-24T18:38:55Z",
+      "last_success_at": "2026-12-24T19:39:01Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-24T18:38:55Z",
+      "last_success_at": "2026-12-24T19:39:01Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-24T18:38:55Z",
+      "last_success_at": "2026-12-24T19:39:01Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-24T18:38:55Z",
+      "last_success_at": "2026-12-24T19:39:01Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
