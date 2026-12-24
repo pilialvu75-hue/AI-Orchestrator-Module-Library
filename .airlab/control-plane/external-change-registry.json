@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-23T23:23:33Z"
+      "cursor_merged_at": "2026-12-24T00:15:32Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -18071,6 +18071,142 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/e5b02dc8d8f5cfc652708e5889bbf2eb713bd151",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "5ad93b8fe06f8e68a278",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T00:47:34Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "bd6a032394bd9f0d7735584216b6c3f5f642e47c",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T23:25:08Z",
+      "title": "Keep model catalogue verification off the UI isolate and show honest popup loading state",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/bd6a032394bd9f0d7735584216b6c3f5f642e47c",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "6b1d5350d3d559a1ac3b",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T00:47:34Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "a1443eabc86ddd31737f9a114f25420a3081afb1",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T23:37:17Z",
+      "title": "Wait for localization before opening the real model popup in tests",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/a1443eabc86ddd31737f9a114f25420a3081afb1",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "c8e43a0bd2080e25fc73",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T00:47:34Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "62f40a6398518af15bb88c7f83643eb71058f382",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T23:46:24Z",
+      "title": "Propose temporary owner-authorized Windows TEST beta with attested provenance; preserve normal OS security and signed release paths",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/62f40a6398518af15bb88c7f83643eb71058f382",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "59e0671ebfec3bd67a63",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T00:47:34Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "a55639615e021a529076d0c1f093ef768659f3cb",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T23:46:27Z",
+      "title": "Test temporary beta scope, independent provenance, and least-privilege release contract",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/a55639615e021a529076d0c1f093ef768659f3cb",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "97611f384c3c8e355c47",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T00:47:34Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "a73098dff5f279b114053cb611c6fd51abd089fe",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T23:48:24Z",
+      "title": "Verify public TEST beta HTTPS assets after publication and parse all workflow scripts in pull request CI",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/a73098dff5f279b114053cb611c6fd51abd089fe",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "8b443dfaf4f1fe288fb7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T00:47:34Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "8e19cdc2c4246dc7e6ee3ed97238dc652c67a74e",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T23:48:27Z",
+      "title": "Enforce unauthenticated read-only public readback and syntax parse checks",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8e19cdc2c4246dc7e6ee3ed97238dc652c67a74e",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "4d7ec446a80e5e6dd213",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T00:47:34Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "6260902613efb1405efc324f4068be631dad9bd0",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-23T23:59:56Z",
+      "title": "Merge pull request #1523 from pilialvu75-hue/fix/android-model-menu-worker-verification-dec24",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/6260902613efb1405efc324f4068be631dad9bd0",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "4cef3dc4317166d78a3b",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T00:47:34Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "0f5c04bf15395476923ca2f2542b4b712682bada",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T00:15:32Z",
+      "title": "Merge pull request #1524 from pilialvu75-hue/proposal/windows-temporary-test-beta-provenance",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/0f5c04bf15395476923ca2f2542b4b712682bada",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -18081,35 +18217,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-23T23:39:02Z",
+  "last_scan_at": "2026-12-24T00:47:34Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-23T23:39:02Z",
+      "last_success_at": "2026-12-24T00:47:34Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-23T23:39:02Z",
+      "last_success_at": "2026-12-24T00:47:34Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-23T23:39:02Z",
+      "last_success_at": "2026-12-24T00:47:34Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-23T23:39:02Z",
+      "last_success_at": "2026-12-24T00:47:34Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-23T23:39:02Z",
+      "last_success_at": "2026-12-24T00:47:34Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
