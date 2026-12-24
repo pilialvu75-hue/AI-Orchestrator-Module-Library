@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-24T11:14:28Z"
+      "cursor_merged_at": "2026-12-24T12:20:46Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -18292,6 +18292,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ebe449809d1d307a1ce1e46db402a6852be0a162",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "be8cc6377e71bc45096c",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T12:40:08Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "6905fcee08e1b70bf1e6476a456de7acb1e20ae6",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T11:44:17Z",
+      "title": "Merge pull request #1533 from pilialvu75-hue/feature/web-constructor-menu",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/6905fcee08e1b70bf1e6476a456de7acb1e20ae6",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "6ab1ff24ee1e82c2d200",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T12:40:08Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "d893d2c3815dfc23a2b9dc9278e65a70dfd2db20",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T12:20:46Z",
+      "title": "Merge pull request #1541 from pilialvu75-hue/fix/web-discovery-access-restrictions",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d893d2c3815dfc23a2b9dc9278e65a70dfd2db20",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -18302,35 +18336,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-24T11:38:55Z",
+  "last_scan_at": "2026-12-24T12:40:08Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-24T11:38:55Z",
+      "last_success_at": "2026-12-24T12:40:08Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-24T11:38:55Z",
+      "last_success_at": "2026-12-24T12:40:08Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-24T11:38:55Z",
+      "last_success_at": "2026-12-24T12:40:08Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-24T11:38:55Z",
+      "last_success_at": "2026-12-24T12:40:08Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-24T11:38:55Z",
+      "last_success_at": "2026-12-24T12:40:08Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
