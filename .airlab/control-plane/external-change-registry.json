@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-24T12:20:46Z"
+      "cursor_merged_at": "2026-12-24T13:14:21Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -18326,6 +18326,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d893d2c3815dfc23a2b9dc9278e65a70dfd2db20",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "34c4376a482f8e4443c4",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T13:39:18Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "22aad6bff8225099128f2f3360edbe10c755178c",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T12:41:33Z",
+      "title": "Merge pull request #1537 from pilialvu75-hue/fix/nim-nemotron-hosted-json-contract",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/22aad6bff8225099128f2f3360edbe10c755178c",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "de73f0c2a34a0434434b",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T13:39:18Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "c0c59be59d418e7cb3db653f01af84aabaae6582",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T13:14:21Z",
+      "title": "Merge pull request #1532 from pilialvu75-hue/fix/windows-cpu-memory-admission",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/c0c59be59d418e7cb3db653f01af84aabaae6582",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -18336,35 +18370,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-24T12:40:08Z",
+  "last_scan_at": "2026-12-24T13:39:18Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-24T12:40:08Z",
+      "last_success_at": "2026-12-24T13:39:18Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-24T12:40:08Z",
+      "last_success_at": "2026-12-24T13:39:18Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-24T12:40:08Z",
+      "last_success_at": "2026-12-24T13:39:18Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-24T12:40:08Z",
+      "last_success_at": "2026-12-24T13:39:18Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-24T12:40:08Z",
+      "last_success_at": "2026-12-24T13:39:18Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
