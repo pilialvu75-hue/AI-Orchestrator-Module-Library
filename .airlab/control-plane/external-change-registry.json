@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-24T15:38:02Z"
+      "cursor_merged_at": "2026-12-24T16:07:28Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -18411,6 +18411,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7252da4c94f5895ee0de9b11ac5c066e87464b32",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "36ed02494cbecdb77457",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T16:38:45Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "14202927857279807a69f80f2d4d9ce87f9e88fa",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T15:47:12Z",
+      "title": "fix(chat): treat explicit loopback connect cancellation as Stop",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/14202927857279807a69f80f2d4d9ce87f9e88fa",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "fc190bf5ae890a68abb7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T16:38:45Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "2de10277d6a9fd68fbbd00225373b63f00dbcf78",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T16:07:28Z",
+      "title": "Merge pull request #1544 from pilialvu75-hue/fix/windows-stop-loopback-cancel-ui",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/2de10277d6a9fd68fbbd00225373b63f00dbcf78",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -18421,35 +18455,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-24T15:38:49Z",
+  "last_scan_at": "2026-12-24T16:38:45Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-24T15:38:49Z",
+      "last_success_at": "2026-12-24T16:38:45Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-24T15:38:49Z",
+      "last_success_at": "2026-12-24T16:38:45Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-24T15:38:49Z",
+      "last_success_at": "2026-12-24T16:38:45Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-24T15:38:49Z",
+      "last_success_at": "2026-12-24T16:38:45Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-24T15:38:49Z",
+      "last_success_at": "2026-12-24T16:38:45Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
