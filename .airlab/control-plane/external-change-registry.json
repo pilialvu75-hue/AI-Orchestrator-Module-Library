@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-24T16:07:28Z"
+      "cursor_merged_at": "2026-12-24T17:09:13Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -18445,6 +18445,125 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/2de10277d6a9fd68fbbd00225373b63f00dbcf78",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "161b5130d9a6d5742656",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T17:38:56Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "6f4cef73584decf0c1d4518b431ca5b1ad52e96f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T16:33:13Z",
+      "title": "fix(cantiere): share admitted Windows resident with isolated role routing",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/6f4cef73584decf0c1d4518b431ca5b1ad52e96f",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "808ce850be8085f774b5",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T17:38:56Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "2405ca03401aac79ba12e562afe08f54189adf31",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T16:33:14Z",
+      "title": "fix(cantiere): share admitted Windows resident with isolated role routing",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/2405ca03401aac79ba12e562afe08f54189adf31",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "4aff0b84668f845f48d3",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T17:38:56Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "9372af555444d7c95d03052215f99c63da3db2ec",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T16:33:15Z",
+      "title": "fix(cantiere): share admitted Windows resident with isolated role routing",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9372af555444d7c95d03052215f99c63da3db2ec",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "d4c1a61221920fb67494",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T17:38:56Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "b08a358356a79140ff44635472bea959fb160f73",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T16:33:16Z",
+      "title": "fix(cantiere): share admitted Windows resident with isolated role routing",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/b08a358356a79140ff44635472bea959fb160f73",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "f1406287bd5f2389dc18",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T17:38:56Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "294703af18f21329d66cc6fc7ccea10d48aecbc2",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T16:33:18Z",
+      "title": "fix(cantiere): share admitted Windows resident with isolated role routing",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/294703af18f21329d66cc6fc7ccea10d48aecbc2",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "63d348d6b1d4584ab105",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T17:38:56Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "cdc06d0b45e9eca17a35ae9458442737441698e4",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T16:47:22Z",
+      "title": "test(cantiere): initialize Flutter lifecycle binding for resident route fixture",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/cdc06d0b45e9eca17a35ae9458442737441698e4",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "d61f341be9e1b785f507",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-24T17:38:56Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "b327c088dcd9a65e676c85ae780cca54b176d627",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-24T17:09:13Z",
+      "title": "Merge pull request #1545 from pilialvu75-hue/fix/cantiere-shared-windows-resident-route",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/b327c088dcd9a65e676c85ae780cca54b176d627",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -18455,35 +18574,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-24T16:38:45Z",
+  "last_scan_at": "2026-12-24T17:38:56Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-24T16:38:45Z",
+      "last_success_at": "2026-12-24T17:38:56Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-24T16:38:45Z",
+      "last_success_at": "2026-12-24T17:38:56Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-24T16:38:45Z",
+      "last_success_at": "2026-12-24T17:38:56Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-24T16:38:45Z",
+      "last_success_at": "2026-12-24T17:38:56Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-24T16:38:45Z",
+      "last_success_at": "2026-12-24T17:38:56Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
