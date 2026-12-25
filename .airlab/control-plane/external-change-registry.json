@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-25T13:08:00Z"
+      "cursor_merged_at": "2026-12-25T14:30:35Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -19057,6 +19057,108 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/16094ce64d9a94e0dd68127d7541c065f4bd0baa",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "5c4887649929c0b607af",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-25T14:38:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "16feb8f92ef876dc1c7f7e77fc4dfb3df15a13a2",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-25T13:15:20Z",
+      "title": "Merge current main with STT repair into Live output error qualification",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/16feb8f92ef876dc1c7f7e77fc4dfb3df15a13a2",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "b437c17ce543a8bcc495",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-25T14:38:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "00313a9cb2400950cb893110ce7d4866947eed81",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-25T13:22:09Z",
+      "title": "Merge current main for exact #1538 requalification",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/00313a9cb2400950cb893110ce7d4866947eed81",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "7f51f97c159c515bf4c8",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-25T14:38:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "e65ac1bd23b062308fa5ef9ef8d5baeed66496e5",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-25T13:22:12Z",
+      "title": "Merge current main for exact #1560 requalification",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/e65ac1bd23b062308fa5ef9ef8d5baeed66496e5",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "e7a254783fb86ad6a0be",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-25T14:38:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "d1307ee479caea7de7e1d8694be670e062575f58",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-25T13:50:54Z",
+      "title": "Merge pull request #1561 from pilialvu75-hue/fix/live-tts-explicit-output-failure",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d1307ee479caea7de7e1d8694be670e062575f58",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "2bec0de30892fe5c5b4f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-25T14:38:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "c53931f4fe91a62fc800d1fc39d916802924ef04",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-25T13:52:26Z",
+      "title": "Integrate reviewed workshop capture and exact arithmetic rubric on current main",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/c53931f4fe91a62fc800d1fc39d916802924ef04",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "1e65dea4bbed90f87c1c",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-25T14:38:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "94726fae36e6f085831426a300d243117b7cf669",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-25T14:30:35Z",
+      "title": "Merge pull request #1563 from pilialvu75-hue/integration/workshop-capture-benchmark-exact-v2",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/94726fae36e6f085831426a300d243117b7cf669",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -19067,35 +19169,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-25T13:39:11Z",
+  "last_scan_at": "2026-12-25T14:38:47Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-25T13:39:11Z",
+      "last_success_at": "2026-12-25T14:38:47Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-25T13:39:11Z",
+      "last_success_at": "2026-12-25T14:38:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-25T13:39:11Z",
+      "last_success_at": "2026-12-25T14:38:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-25T13:39:11Z",
+      "last_success_at": "2026-12-25T14:38:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-25T13:39:11Z",
+      "last_success_at": "2026-12-25T14:38:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
