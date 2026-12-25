@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-25T14:30:35Z"
+      "cursor_merged_at": "2026-12-25T15:22:33Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -19159,6 +19159,74 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/94726fae36e6f085831426a300d243117b7cf669",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "6cb0a9d4ac18e0e0f9c0",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-25T15:38:52Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "7cb8d565a8ee93b137577eabd3b9924fdd8c2e83",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-25T14:30:57Z",
+      "title": "Requalify Comics fixes against current main without changes",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7cb8d565a8ee93b137577eabd3b9924fdd8c2e83",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "e6255d8e0d85dac58a8c",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-25T15:38:52Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "4b53c5f75440f8182d40a4d5a52d3b5ac01e978f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-25T14:31:44Z",
+      "title": "Merge current main with bounded toolchain capture for exact Cantiere context requalification",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/4b53c5f75440f8182d40a4d5a52d3b5ac01e978f",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "6e7d1213830d30f165ce",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-25T15:38:52Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "3f4b6eae0b15f6bb50694d11abed26b4011e13bc",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-25T14:58:59Z",
+      "title": "Integrate qualified Workshop context and comic storyboard v2 changes",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3f4b6eae0b15f6bb50694d11abed26b4011e13bc",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "1cabd2c700a7406214a7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-25T15:38:52Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1758308e7e8b9219b30152fa4abfd94a20a80401",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-25T15:22:33Z",
+      "title": "Merge pull request #1564 from pilialvu75-hue/integration/workshop-context-comic-v2",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1758308e7e8b9219b30152fa4abfd94a20a80401",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -19169,35 +19237,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-25T14:38:47Z",
+  "last_scan_at": "2026-12-25T15:38:52Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-25T14:38:47Z",
+      "last_success_at": "2026-12-25T15:38:52Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-25T14:38:47Z",
+      "last_success_at": "2026-12-25T15:38:52Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-25T14:38:47Z",
+      "last_success_at": "2026-12-25T15:38:52Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-25T14:38:47Z",
+      "last_success_at": "2026-12-25T15:38:52Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-25T14:38:47Z",
+      "last_success_at": "2026-12-25T15:38:52Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
