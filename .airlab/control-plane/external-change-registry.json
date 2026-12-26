@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-26T11:44:49Z"
+      "cursor_merged_at": "2026-12-26T13:44:07Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -19448,6 +19448,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d7e3fa7020574b10d2cb888345fa8adb66ea356c",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "fdcac058326e5f385c2c",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-26T14:39:13Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "b66575ec7b6b91e5985d387ac528ffd650cd7981",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-26T13:08:17Z",
+      "title": "fix(live): report recognition loss and close input on every exit",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/b66575ec7b6b91e5985d387ac528ffd650cd7981",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "6d69965528f48cceb092",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-26T14:39:13Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "4bc902afa2f84196e58f9abf6d367984342c689d",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-26T13:12:24Z",
+      "title": "fix(live): preserve manual next-turn gate after silence",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/4bc902afa2f84196e58f9abf6d367984342c689d",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "c02c7cf9db5ef7b6ae2b",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-26T14:39:13Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "f14e6477a0b95b5f370d781f1693527b11029764",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-26T13:44:07Z",
+      "title": "Merge pull request #1573 from pilialvu75-hue/fix/live-stt-termination",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f14e6477a0b95b5f370d781f1693527b11029764",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -19458,35 +19509,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-26T13:39:10Z",
+  "last_scan_at": "2026-12-26T14:39:13Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-26T13:39:10Z",
+      "last_success_at": "2026-12-26T14:39:13Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-26T13:39:10Z",
+      "last_success_at": "2026-12-26T14:39:13Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-26T13:39:10Z",
+      "last_success_at": "2026-12-26T14:39:13Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-26T13:39:10Z",
+      "last_success_at": "2026-12-26T14:39:13Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-26T13:39:10Z",
+      "last_success_at": "2026-12-26T14:39:13Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
