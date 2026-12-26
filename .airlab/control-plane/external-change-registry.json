@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-26T08:06:44Z"
+      "cursor_merged_at": "2026-12-26T09:17:13Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -19312,6 +19312,74 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/cde9ec1dd4017cfd357bc81be25cce770521ff62",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "9729a9a8f05b3c70726f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-26T09:38:59Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "5d47e11dfe83dce21ef3935b77b4cfc027d2418b",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-26T08:08:29Z",
+      "title": "fix(workshop): preserve named multi-file CREATE gate feedback",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/5d47e11dfe83dce21ef3935b77b4cfc027d2418b",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "6cbd22a6e0fc22f7ddf7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-26T09:38:59Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "0ac249fe505a02216748ed113bb35407eb33efd8",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-26T08:10:40Z",
+      "title": "fix(workshop): prioritize named gate feedback over specialist advice",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/0ac249fe505a02216748ed113bb35407eb33efd8",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "4a696c65a8c1a362855d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-26T09:38:59Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "9374c9553c23452ac45d29b4d985140a2c5f10cd",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-26T08:35:18Z",
+      "title": "fix(workshop): retain prompt bound and exercise complete multi-file gate batches",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9374c9553c23452ac45d29b4d985140a2c5f10cd",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "88d67d9d31ce24272b84",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-26T09:38:59Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "70717dcec4307771018dc66dcf4e6dde9571e61f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-26T09:17:13Z",
+      "title": "Merge pull request #1570 from pilialvu75-hue/fix/workshop-multifile-create-gate-feedback",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/70717dcec4307771018dc66dcf4e6dde9571e61f",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -19322,35 +19390,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-26T08:38:55Z",
+  "last_scan_at": "2026-12-26T09:38:59Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-26T08:38:55Z",
+      "last_success_at": "2026-12-26T09:38:59Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-26T08:38:55Z",
+      "last_success_at": "2026-12-26T09:38:59Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-26T08:38:55Z",
+      "last_success_at": "2026-12-26T09:38:59Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-26T08:38:55Z",
+      "last_success_at": "2026-12-26T09:38:59Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-26T08:38:55Z",
+      "last_success_at": "2026-12-26T09:38:59Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
