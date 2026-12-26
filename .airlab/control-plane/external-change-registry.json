@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-26T01:49:03Z"
+      "cursor_merged_at": "2026-12-26T08:06:44Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -19295,6 +19295,23 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/580db7e95273722b0761c5537182fbfea8138ad8",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "03e350294075ff07e574",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-26T08:38:55Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "cde9ec1dd4017cfd357bc81be25cce770521ff62",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-26T08:06:44Z",
+      "title": "Validate actual comic panel images and preserve export proportions (#1569)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/cde9ec1dd4017cfd357bc81be25cce770521ff62",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -19305,35 +19322,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-26T07:38:55Z",
+  "last_scan_at": "2026-12-26T08:38:55Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-26T07:38:55Z",
+      "last_success_at": "2026-12-26T08:38:55Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-26T07:38:55Z",
+      "last_success_at": "2026-12-26T08:38:55Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-26T07:38:55Z",
+      "last_success_at": "2026-12-26T08:38:55Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-26T07:38:55Z",
+      "last_success_at": "2026-12-26T08:38:55Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-26T07:38:55Z",
+      "last_success_at": "2026-12-26T08:38:55Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
