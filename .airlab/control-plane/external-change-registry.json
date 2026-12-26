@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-26T09:17:13Z"
+      "cursor_merged_at": "2026-12-26T10:39:37Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -19380,6 +19380,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/70717dcec4307771018dc66dcf4e6dde9571e61f",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "f948a6c691645a7986a0",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-26T11:38:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "ddef69145bd3dc2416ff6af184c7fe3d1b3cb86a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-26T10:10:18Z",
+      "title": "fix(live): surface desktop PCM submission failures",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ddef69145bd3dc2416ff6af184c7fe3d1b3cb86a",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "00891f3cab9f4fb7ea32",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-26T11:38:47Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "2eb529b5437eedb4c6bec7815d5da02166e0d5c1",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-26T10:39:37Z",
+      "title": "Merge pull request #1572 from pilialvu75-hue/fix/live-desktop-pcm-submission-failures",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/2eb529b5437eedb4c6bec7815d5da02166e0d5c1",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -19390,35 +19424,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-26T10:39:05Z",
+  "last_scan_at": "2026-12-26T11:38:47Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-26T10:39:05Z",
+      "last_success_at": "2026-12-26T11:38:47Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-26T10:39:05Z",
+      "last_success_at": "2026-12-26T11:38:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-26T10:39:05Z",
+      "last_success_at": "2026-12-26T11:38:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-26T10:39:05Z",
+      "last_success_at": "2026-12-26T11:38:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-26T10:39:05Z",
+      "last_success_at": "2026-12-26T11:38:47Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
