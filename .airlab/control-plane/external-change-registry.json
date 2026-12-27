@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-27T16:23:00Z"
+      "cursor_merged_at": "2026-12-27T17:07:26Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -19856,6 +19856,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/bee8fff8aa5b3a59489582902a5cc464a87b57e1",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "1c0aa27dc8de05c5320b",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T17:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "386809b598bf0d3dbeb6f9dd8a70d9584f0a3637",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T16:26:49Z",
+      "title": "test(windows): classify bounded smoke diagnostic dispositions",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/386809b598bf0d3dbeb6f9dd8a70d9584f0a3637",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "ee588d359381a10c248f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T17:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "c5f276e840cc1758c67de290b62480da394869fe",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T17:07:26Z",
+      "title": "Merge pull request #1587 from pilialvu75-hue/test/windows-smoke-diagnostic-disposition",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/c5f276e840cc1758c67de290b62480da394869fe",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -19866,35 +19900,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-27T16:38:50Z",
+  "last_scan_at": "2026-12-27T17:39:03Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-27T16:38:50Z",
+      "last_success_at": "2026-12-27T17:39:03Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-27T16:38:50Z",
+      "last_success_at": "2026-12-27T17:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-27T16:38:50Z",
+      "last_success_at": "2026-12-27T17:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-27T16:38:50Z",
+      "last_success_at": "2026-12-27T17:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-27T16:38:50Z",
+      "last_success_at": "2026-12-27T17:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
