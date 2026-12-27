@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-27T04:15:13Z"
+      "cursor_merged_at": "2026-12-27T05:09:07Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -19618,6 +19618,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/46404ec1e75bd44eadfe43369355d373eb6e23bf",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "1446d27ac767c1d3dbf4",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T05:38:51Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "7ede917ee9388e16c7f5d6cbba30782ba4c3600d",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T04:33:26Z",
+      "title": "Merge main and add chat-first Costruttore draft flow",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7ede917ee9388e16c7f5d6cbba30782ba4c3600d",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "c6b50b422d897bbf09a4",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T05:38:51Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "968a7258dd389afe685e70c6f9e7c063daa68be2",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T05:09:07Z",
+      "title": "Merge pull request #1577 from pilialvu75-hue/aivexus-web/constructor-photo-app",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/968a7258dd389afe685e70c6f9e7c063daa68be2",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -19628,35 +19662,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-27T04:39:09Z",
+  "last_scan_at": "2026-12-27T05:38:51Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-27T04:39:09Z",
+      "last_success_at": "2026-12-27T05:38:51Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-27T04:39:09Z",
+      "last_success_at": "2026-12-27T05:38:51Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-27T04:39:09Z",
+      "last_success_at": "2026-12-27T05:38:51Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-27T04:39:09Z",
+      "last_success_at": "2026-12-27T05:38:51Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-27T04:39:09Z",
+      "last_success_at": "2026-12-27T05:38:51Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
