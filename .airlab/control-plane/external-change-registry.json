@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-26T13:44:07Z"
+      "cursor_merged_at": "2026-12-27T04:15:13Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -19499,6 +19499,125 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f14e6477a0b95b5f370d781f1693527b11029764",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "dc49e8841423bf60ac25",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T04:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "7b6a4de405338cc859f71d5e45f7c14450955fb9",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-26T23:10:50Z",
+      "title": "Keep existing Studio 3D views when adding a missing photograph",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7b6a4de405338cc859f71d5e45f7c14450955fb9",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "0ffc07b7915a4a9d1e50",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T04:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "c12ede108618ca514399efe2358f13b28122405d",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T03:12:17Z",
+      "title": "Recover Web proposals blocked by HTTP 410 without bypassing explicit approval",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/c12ede108618ca514399efe2358f13b28122405d",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "de873c3e28b3c1ddd767",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T04:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "b4f8f5b45d1d0923c44b68b86e15304bd350ec46",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T03:13:23Z",
+      "title": "Use the Windows Python executable by default when verifying Web ZIP delivery",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/b4f8f5b45d1d0923c44b68b86e15304bd350ec46",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "875ddf5ab2e3031dd26d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T04:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "a139ea9e34b8173fdec43df160518b9ddabc0578",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T03:17:42Z",
+      "title": "Constrain ambiguous paired silhouette depths in figure mode and respect top views",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/a139ea9e34b8173fdec43df160518b9ddabc0578",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "63a6a5e4b7bac15045b9",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T04:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "05b60d1d0b9b07fb6492ecb520da25f5f3f4bc62",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T03:41:20Z",
+      "title": "fix(studio3d): invalidate pending photo analysis when local views are cleared",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/05b60d1d0b9b07fb6492ecb520da25f5f3f4bc62",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "5dfd852bc79adcf99a7a",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T04:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "4f16c662045ea716801516074cfb7578e515625b",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T03:59:20Z",
+      "title": "Merge pull request #1575 from pilialvu75-hue/aivexus-web/volume-recheck",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/4f16c662045ea716801516074cfb7578e515625b",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "363a2eb89b8263f2c8e9",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T04:39:09Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "46404ec1e75bd44eadfe43369355d373eb6e23bf",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T04:15:13Z",
+      "title": "Merge pull request #1576 from pilialvu75-hue/aivexus-web/app-gone-recovery",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/46404ec1e75bd44eadfe43369355d373eb6e23bf",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -19509,35 +19628,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-27T03:39:18Z",
+  "last_scan_at": "2026-12-27T04:39:09Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-27T03:39:18Z",
+      "last_success_at": "2026-12-27T04:39:09Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-27T03:39:18Z",
+      "last_success_at": "2026-12-27T04:39:09Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-27T03:39:18Z",
+      "last_success_at": "2026-12-27T04:39:09Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-27T03:39:18Z",
+      "last_success_at": "2026-12-27T04:39:09Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-27T03:39:18Z",
+      "last_success_at": "2026-12-27T04:39:09Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
