@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-27T22:29:11Z"
+      "cursor_merged_at": "2026-12-27T23:11:12Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20213,6 +20213,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/2c09530eb216b9c7cbd1e167c532e1b6896d5bb5",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "491ebeb666e72545fce9",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T23:39:00Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "7d1e30f6436c635a066e8b3f3efb5d07a67276f1",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T22:44:08Z",
+      "title": "Merge qualified Studio 3D main into Windows settings priority draft",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7d1e30f6436c635a066e8b3f3efb5d07a67276f1",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "218b58f93e34f7b6ceb9",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T23:39:00Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "bba6c992fe874b3e2267eca1c819c0587c188307",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T23:11:12Z",
+      "title": "Merge pull request #1594 from pilialvu75-hue/fix/windows-settings-priority-order",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/bba6c992fe874b3e2267eca1c819c0587c188307",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20223,35 +20257,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-27T22:38:56Z",
+  "last_scan_at": "2026-12-27T23:39:00Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-27T22:38:56Z",
+      "last_success_at": "2026-12-27T23:39:00Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-27T22:38:56Z",
+      "last_success_at": "2026-12-27T23:39:00Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-27T22:38:56Z",
+      "last_success_at": "2026-12-27T23:39:00Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-27T22:38:56Z",
+      "last_success_at": "2026-12-27T23:39:00Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-27T22:38:56Z",
+      "last_success_at": "2026-12-27T23:39:00Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
