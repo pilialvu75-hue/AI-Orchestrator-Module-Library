@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-27T18:54:49Z"
+      "cursor_merged_at": "2026-12-27T19:57:00Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -19958,6 +19958,74 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/06edab565b467387dc729f275a03cbc8620421bc",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "9ac7f47ac62f9a903517",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T20:39:01Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "99d040d380e269f4e6bb8a55163a2c6e8cb0d3ae",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T18:59:33Z",
+      "title": "fix(android): prioritize Updates, Models and AI Mode in Settings",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/99d040d380e269f4e6bb8a55163a2c6e8cb0d3ae",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "b5b40bbf3842537e307f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T20:39:01Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "beeb0f81b299c75cec8bb83a04dc24773357201a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T19:10:50Z",
+      "title": "feat(android): offer explicit single Vulkan memory experiment",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/beeb0f81b299c75cec8bb83a04dc24773357201a",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "4e347a2aa5b193f0c5d7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T20:39:01Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "cbd22444cca6f29f6debd07a19a5c6ec50df7d33",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T19:20:22Z",
+      "title": "fix(android): resolve analyzer-only Vulkan experiment lint findings",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/cbd22444cca6f29f6debd07a19a5c6ec50df7d33",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "f71a4e2346389a900477",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T20:39:01Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "3524fc4809f975ae970e0112953159904b94b54f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T19:57:00Z",
+      "title": "Merge pull request #1590 from pilialvu75-hue/fix/android-settings-priority-vulkan-trial",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3524fc4809f975ae970e0112953159904b94b54f",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -19968,35 +20036,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-27T19:42:32Z",
+  "last_scan_at": "2026-12-27T20:39:01Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-27T19:42:32Z",
+      "last_success_at": "2026-12-27T20:39:01Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-27T19:42:32Z",
+      "last_success_at": "2026-12-27T20:39:01Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-27T19:42:32Z",
+      "last_success_at": "2026-12-27T20:39:01Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-27T19:42:32Z",
+      "last_success_at": "2026-12-27T20:39:01Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-27T19:42:32Z",
+      "last_success_at": "2026-12-27T20:39:01Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
