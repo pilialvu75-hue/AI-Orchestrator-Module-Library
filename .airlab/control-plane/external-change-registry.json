@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-27T19:57:00Z"
+      "cursor_merged_at": "2026-12-27T20:57:36Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20026,6 +20026,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3524fc4809f975ae970e0112953159904b94b54f",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "a36335844577b408b5c3",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T21:39:13Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "0a5a6363c4443a4081c7d66015dcf70c1dda051d",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T20:24:23Z",
+      "title": "Merge current Android trial and Settings main into guarded Stella QA draft",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/0a5a6363c4443a4081c7d66015dcf70c1dda051d",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "4b348fcad6df42c1ac15",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T21:39:13Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "9083570e5ba842760261099eca5c38625350d84b",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T20:57:36Z",
+      "title": "Merge pull request #1592 from pilialvu75-hue/test/cantiere-stella-guarded-visual",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9083570e5ba842760261099eca5c38625350d84b",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20036,35 +20070,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-27T20:39:01Z",
+  "last_scan_at": "2026-12-27T21:39:13Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-27T20:39:01Z",
+      "last_success_at": "2026-12-27T21:39:13Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-27T20:39:01Z",
+      "last_success_at": "2026-12-27T21:39:13Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-27T20:39:01Z",
+      "last_success_at": "2026-12-27T21:39:13Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-27T20:39:01Z",
+      "last_success_at": "2026-12-27T21:39:13Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-27T20:39:01Z",
+      "last_success_at": "2026-12-27T21:39:13Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
