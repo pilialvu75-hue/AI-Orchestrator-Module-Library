@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-27T12:12:31Z"
+      "cursor_merged_at": "2026-12-27T14:31:44Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -19686,6 +19686,74 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/72dac4bb612c0e3e69a505c7d7d219a6d81ba883",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "b545c1d887e57d9765f0",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T14:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "46bbf66f75a8548e1e389018a8215722431dedcc",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T12:14:03Z",
+      "title": "fix(live): qualify strict local backend, scoped resident reuse and endpoint profile",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/46bbf66f75a8548e1e389018a8215722431dedcc",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "d4da39563eb0b3f20771",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T14:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "f143b6b19bfaa9d8288e21ba25fa58b5b39a71ed",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T13:05:10Z",
+      "title": "fix(live): isolate transient GPU fallback quarantine from shared resident",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f143b6b19bfaa9d8288e21ba25fa58b5b39a71ed",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "377e181924047da929f7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T14:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "470129f2302e42bc96f051c447fe6a6edfe801f5",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T14:06:32Z",
+      "title": "test(windows): capture bounded native smoke failure diagnostics",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/470129f2302e42bc96f051c447fe6a6edfe801f5",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "4853bd12893c5d1c5d93",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-27T14:39:03Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "e7a560d4895f37bed9f86652620724ae9e2eaa3d",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T14:31:44Z",
+      "title": "Merge pull request #1579 from pilialvu75-hue/fix/live-terminal-completion-stop",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/e7a560d4895f37bed9f86652620724ae9e2eaa3d",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -19696,35 +19764,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-27T13:38:54Z",
+  "last_scan_at": "2026-12-27T14:39:03Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-27T13:38:54Z",
+      "last_success_at": "2026-12-27T14:39:03Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-27T13:38:54Z",
+      "last_success_at": "2026-12-27T14:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-27T13:38:54Z",
+      "last_success_at": "2026-12-27T14:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-27T13:38:54Z",
+      "last_success_at": "2026-12-27T14:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-27T13:38:54Z",
+      "last_success_at": "2026-12-27T14:39:03Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
