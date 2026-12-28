@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-27T23:41:55Z"
+      "cursor_merged_at": "2026-12-28T01:14:49Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20281,6 +20281,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8644e7cb9901475897c0af512a8265eecbaaa56b",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "43a31b14857f331463c7",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T01:40:38Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "64d5395b878e39186e3daee1592b45ff8fbed35b",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-28T00:57:11Z",
+      "title": "feat(comics): retry one approved panel; verify runtime serial queue and Windows provenance",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/64d5395b878e39186e3daee1592b45ff8fbed35b",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "f84113ff8874eba84572",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T01:40:38Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "f940b1bd224d1fb1e41ccba4f50dafc867e70c9a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-28T01:14:49Z",
+      "title": "Merge pull request #1597 from pilialvu75-hue/feat/comic-panel-retry-provenance",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f940b1bd224d1fb1e41ccba4f50dafc867e70c9a",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20291,35 +20325,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-28T00:50:45Z",
+  "last_scan_at": "2026-12-28T01:40:38Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-28T00:50:45Z",
+      "last_success_at": "2026-12-28T01:40:38Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-28T00:50:45Z",
+      "last_success_at": "2026-12-28T01:40:38Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-28T00:50:45Z",
+      "last_success_at": "2026-12-28T01:40:38Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-28T00:50:45Z",
+      "last_success_at": "2026-12-28T01:40:38Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-28T00:50:45Z",
+      "last_success_at": "2026-12-28T01:40:38Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
