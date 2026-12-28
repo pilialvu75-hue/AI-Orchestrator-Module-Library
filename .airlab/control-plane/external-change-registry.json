@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-27T23:11:12Z"
+      "cursor_merged_at": "2026-12-27T23:41:55Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20247,6 +20247,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/bba6c992fe874b3e2267eca1c819c0587c188307",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "17ad1ba1caa45bd0a7f6",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T00:50:45Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "d17faae204ed2f9b65265587b9ce6ae1a7031d75",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T23:14:47Z",
+      "title": "Merge current Android menu and reviewed Live fixes into Studio 3D candidate",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d17faae204ed2f9b65265587b9ce6ae1a7031d75",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "7db60663369698a2c307",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T00:50:45Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "8644e7cb9901475897c0af512a8265eecbaaa56b",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-27T23:41:55Z",
+      "title": "Merge pull request #1596 from pilialvu75-hue/fix/web-studio3d-reinforcement-fallback",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8644e7cb9901475897c0af512a8265eecbaaa56b",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20257,35 +20291,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-27T23:39:00Z",
+  "last_scan_at": "2026-12-28T00:50:45Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-27T23:39:00Z",
+      "last_success_at": "2026-12-28T00:50:45Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-27T23:39:00Z",
+      "last_success_at": "2026-12-28T00:50:45Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-27T23:39:00Z",
+      "last_success_at": "2026-12-28T00:50:45Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-27T23:39:00Z",
+      "last_success_at": "2026-12-28T00:50:45Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-27T23:39:00Z",
+      "last_success_at": "2026-12-28T00:50:45Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
