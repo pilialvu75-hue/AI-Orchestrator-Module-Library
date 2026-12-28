@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-28T15:36:59Z"
+      "cursor_merged_at": "2026-12-28T17:47:55Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20604,6 +20604,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1dce2d3918693bec8176cb1b589f26f374d183a5",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "9ce5d33d37039c920973",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T18:39:07Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "953e8d245ccd9100b17bf0a193f675b78b7556e2",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-28T17:25:17Z",
+      "title": "fix(fumetti): rimuove una foto del luogo senza sostituire i riferimenti",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/953e8d245ccd9100b17bf0a193f675b78b7556e2",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "3cb276830beebfc91885",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T18:39:07Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "6c0f8189e63ff39396ab7bb2fae35a1ae024ef2f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-28T17:47:55Z",
+      "title": "Fumetti: rimuove singole foto del luogo senza perdere gli altri riferimenti (#1608)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/6c0f8189e63ff39396ab7bb2fae35a1ae024ef2f",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20614,35 +20648,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-28T17:39:02Z",
+  "last_scan_at": "2026-12-28T18:39:07Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-28T17:39:02Z",
+      "last_success_at": "2026-12-28T18:39:07Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-28T17:39:02Z",
+      "last_success_at": "2026-12-28T18:39:07Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-28T17:39:02Z",
+      "last_success_at": "2026-12-28T18:39:07Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-28T17:39:02Z",
+      "last_success_at": "2026-12-28T18:39:07Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-28T17:39:02Z",
+      "last_success_at": "2026-12-28T18:39:07Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
