@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-28T01:55:33Z"
+      "cursor_merged_at": "2026-12-28T06:24:32Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20349,6 +20349,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3f50e0515e434c650e74da69ae08dce902d26e36",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "3a84383f19053ef230f5",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T06:53:08Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "88b5996fb414bb8880d0486f13ab4ddf9c3758a9",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-28T05:27:40Z",
+      "title": "Studio 3D: normalize multiview sampling across browsers and verify reinforcement fallback",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/88b5996fb414bb8880d0486f13ab4ddf9c3758a9",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "74c023e2994e5fefe4a3",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T06:53:08Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "94f26625b8942f7c73644f29afb43c31a622e85a",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-28T06:24:32Z",
+      "title": "Merge pull request #1601 from pilialvu75-hue/aivexus-web/cad-sampling-only",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/94f26625b8942f7c73644f29afb43c31a622e85a",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20359,35 +20393,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-28T05:39:20Z",
+  "last_scan_at": "2026-12-28T06:53:08Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-28T05:39:20Z",
+      "last_success_at": "2026-12-28T06:53:08Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-28T05:39:20Z",
+      "last_success_at": "2026-12-28T06:53:08Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-28T05:39:20Z",
+      "last_success_at": "2026-12-28T06:53:08Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-28T05:39:20Z",
+      "last_success_at": "2026-12-28T06:53:08Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-28T05:39:20Z",
+      "last_success_at": "2026-12-28T06:53:08Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
