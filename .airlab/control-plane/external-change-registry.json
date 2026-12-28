@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-28T13:23:43Z"
+      "cursor_merged_at": "2026-12-28T13:51:08Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20536,6 +20536,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ee9eac233cac6710bfdf448f900821e6418bc8c1",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "95a633684f54c39aebc0",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T14:39:31Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "9321b7286a87fa8b207324242db138940ccd6e78",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-28T13:25:13Z",
+      "title": "Merge current main into verified multilingual STT draft",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9321b7286a87fa8b207324242db138940ccd6e78",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "b82254579c198ae9d7fa",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T14:39:31Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "09def55c8654f69437c7b152e512db439a771de8",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-28T13:51:08Z",
+      "title": "Live: respect multilingual Nemotron recognition and microphone cancellation (#1605)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/09def55c8654f69437c7b152e512db439a771de8",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20546,35 +20580,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-28T13:39:12Z",
+  "last_scan_at": "2026-12-28T14:39:31Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-28T13:39:12Z",
+      "last_success_at": "2026-12-28T14:39:31Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-28T13:39:12Z",
+      "last_success_at": "2026-12-28T14:39:31Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-28T13:39:12Z",
+      "last_success_at": "2026-12-28T14:39:31Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-28T13:39:12Z",
+      "last_success_at": "2026-12-28T14:39:31Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-28T13:39:12Z",
+      "last_success_at": "2026-12-28T14:39:31Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
