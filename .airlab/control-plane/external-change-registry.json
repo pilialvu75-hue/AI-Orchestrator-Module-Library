@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-28T01:14:49Z"
+      "cursor_merged_at": "2026-12-28T01:55:33Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20315,6 +20315,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f940b1bd224d1fb1e41ccba4f50dafc867e70c9a",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "629361f099e8be5778f6",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T02:39:49Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "66f58cf7e3d8cb30c3e562e7b6ecf50dc9b365c6",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-28T01:16:15Z",
+      "title": "fix(workshop): carry exact rejected gate feedback into explicit retry",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/66f58cf7e3d8cb30c3e562e7b6ecf50dc9b365c6",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "b4eef49bead5d8a08ae0",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T02:39:49Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "3f50e0515e434c650e74da69ae08dce902d26e36",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-28T01:55:33Z",
+      "title": "Merge pull request #1598 from pilialvu75-hue/fix/workshop-explicit-gate-retry",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3f50e0515e434c650e74da69ae08dce902d26e36",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20325,35 +20359,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-28T01:40:38Z",
+  "last_scan_at": "2026-12-28T02:39:49Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-28T01:40:38Z",
+      "last_success_at": "2026-12-28T02:39:49Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-28T01:40:38Z",
+      "last_success_at": "2026-12-28T02:39:49Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-28T01:40:38Z",
+      "last_success_at": "2026-12-28T02:39:49Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-28T01:40:38Z",
+      "last_success_at": "2026-12-28T02:39:49Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-28T01:40:38Z",
+      "last_success_at": "2026-12-28T02:39:49Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
