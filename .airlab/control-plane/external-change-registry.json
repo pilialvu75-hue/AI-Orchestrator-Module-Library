@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-28T22:35:05Z"
+      "cursor_merged_at": "2026-12-28T23:14:39Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20655,6 +20655,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7cc8dca165bf838ae2315e67d94b495ab0f36876",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "3c9f7b36404d7748c0b1",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T23:39:29Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "5dda6ad32b680e71a8af081bdb21548ea1feee5e",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-28T22:53:28Z",
+      "title": "Merge main into comic diagnostics, preserving Studio 3D changes",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/5dda6ad32b680e71a8af081bdb21548ea1feee5e",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "9b9a508e8e9c754e58b0",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T23:39:29Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "0b0d6e618ed29b0788ad7fe011bc440c942cc7c9",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-28T22:53:44Z",
+      "title": "fix(web): clarify storyboard schema, language and safe validation errors",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/0b0d6e618ed29b0788ad7fe011bc440c942cc7c9",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "d5811fcfb3c4a59da4e4",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-28T23:39:29Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "a54997e5c92ec7ce278365eb7dd4245a89885f9d",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-28T23:14:39Z",
+      "title": "Merge pull request #1610 from pilialvu75-hue/fix/web-comic-panel-diagnostics",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/a54997e5c92ec7ce278365eb7dd4245a89885f9d",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20665,35 +20716,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-28T22:40:17Z",
+  "last_scan_at": "2026-12-28T23:39:29Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-28T22:40:17Z",
+      "last_success_at": "2026-12-28T23:39:29Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-28T22:40:17Z",
+      "last_success_at": "2026-12-28T23:39:29Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-28T22:40:17Z",
+      "last_success_at": "2026-12-28T23:39:29Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-28T22:40:17Z",
+      "last_success_at": "2026-12-28T23:39:29Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-28T22:40:17Z",
+      "last_success_at": "2026-12-28T23:39:29Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
