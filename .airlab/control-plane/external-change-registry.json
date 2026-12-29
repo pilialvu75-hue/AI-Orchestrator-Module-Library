@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-29T11:35:55Z"
+      "cursor_merged_at": "2026-12-29T14:21:55Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -21029,6 +21029,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-diagnostics/pull/9",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "e261c5379f8f1b063db9",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T14:39:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "bda254898d2e49983b40310e8e48746ca3280b18",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T12:44:20Z",
+      "title": "perf(android): preserve exact stock Qwen warm conversation prefix",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/bda254898d2e49983b40310e8e48746ca3280b18",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "874440f2bfbc67eaf309",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T14:39:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "cd5222871fd4390bf455c8896c1427f9b69b1ada",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T13:01:28Z",
+      "title": "test(android): preserve native budget contract for warm-prefix and fallback paths",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/cd5222871fd4390bf455c8896c1427f9b69b1ada",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "630a1d7944778c577ce6",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T14:39:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "17bc5042a774b6612dd099d0ededc83e31debeee",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T14:21:55Z",
+      "title": "Merge pull request #1620 from pilialvu75-hue/perf/android-stock-qwen-warm-prefix-d6c40f5",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/17bc5042a774b6612dd099d0ededc83e31debeee",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -21039,35 +21090,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-29T13:39:06Z",
+  "last_scan_at": "2026-12-29T14:39:16Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-29T13:39:06Z",
+      "last_success_at": "2026-12-29T14:39:16Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-29T13:39:06Z",
+      "last_success_at": "2026-12-29T14:39:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-29T13:39:06Z",
+      "last_success_at": "2026-12-29T14:39:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-29T13:39:06Z",
+      "last_success_at": "2026-12-29T14:39:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-29T13:39:06Z",
+      "last_success_at": "2026-12-29T14:39:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
