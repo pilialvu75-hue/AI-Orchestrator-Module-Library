@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-29T22:01:47Z"
+      "cursor_merged_at": "2026-12-29T23:33:35Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -21301,6 +21301,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/bc9a90670f34aae8197dc4e0b526137c2e78536e",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "5feb5f51149340f96f58",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T23:39:11Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "d85f90ffaa2fecd546b2f7f3c5e8b669f26b10f3",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T22:27:23Z",
+      "title": "test(cantiere): inspect actual emitted Stella entrypoint and rendered view",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d85f90ffaa2fecd546b2f7f3c5e8b669f26b10f3",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "a744edd96ee5f9e752f3",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T23:39:11Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1919102c78d981957519cbe329b1c25af580533b",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T22:52:57Z",
+      "title": "test(cantiere): exclude synthetic debug banner from whole-view controls",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1919102c78d981957519cbe329b1c25af580533b",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "cc77c538a1a398de4be1",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T23:39:11Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "795e430fd529c54be9e0f69fd7c2eb591ddcc84f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T23:33:35Z",
+      "title": "Merge pull request #1627 from pilialvu75-hue/qa/cantiere-stella-entrypoint-bc9a9067",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/795e430fd529c54be9e0f69fd7c2eb591ddcc84f",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -21311,35 +21362,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-29T22:38:59Z",
+  "last_scan_at": "2026-12-29T23:39:11Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-29T22:38:59Z",
+      "last_success_at": "2026-12-29T23:39:11Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-29T22:38:59Z",
+      "last_success_at": "2026-12-29T23:39:11Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-29T22:38:59Z",
+      "last_success_at": "2026-12-29T23:39:11Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-29T22:38:59Z",
+      "last_success_at": "2026-12-29T23:39:11Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-29T22:38:59Z",
+      "last_success_at": "2026-12-29T23:39:11Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
