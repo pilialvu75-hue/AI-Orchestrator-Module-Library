@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-29T10:17:41Z"
+      "cursor_merged_at": "2026-12-29T11:35:55Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20910,6 +20910,91 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/fda31327855fa6bac1ddc7e75323ba1b74f6a2a5",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "970716ea72dc53680f3d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T11:40:18Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "5a3811191715e5ae0616046249b2974d8dafe1f4",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T10:24:45Z",
+      "title": "Merge current main into Android prefill diagnostics",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/5a3811191715e5ae0616046249b2974d8dafe1f4",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "b4e2e79c1d8de2a55f83",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T11:40:18Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "0ce134bf5581a095709185b60db03b0f4294465b",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T10:41:28Z",
+      "title": "test(android): widen logical batch only for bounded Vulkan probe",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/0ce134bf5581a095709185b60db03b0f4294465b",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "845620ace0fcf08f7f6b",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T11:40:18Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "8aaaf66b336a5f990ae97e144c0b0e4c85976eb3",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T10:46:31Z",
+      "title": "Merge #1618: report measured Android native prefill timing",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8aaaf66b336a5f990ae97e144c0b0e4c85976eb3",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "0cabf11d3931e469d36a",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T11:40:18Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "7c631ec26294434c01dd680b385a49f558e1ecad",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T11:11:48Z",
+      "title": "Merge qualified telemetry main into bounded Vulkan comparison",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7c631ec26294434c01dd680b385a49f558e1ecad",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "33676026e6f1d7bf217a",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T11:40:18Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "d6c40f5ff722e1cea6d60835ea01d4d305233163",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T11:35:55Z",
+      "title": "Merge #1619: wider logical batch for explicit bounded Vulkan comparison",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d6c40f5ff722e1cea6d60835ea01d4d305233163",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20920,35 +21005,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-29T10:40:13Z",
+  "last_scan_at": "2026-12-29T11:40:18Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-29T10:40:13Z",
+      "last_success_at": "2026-12-29T11:40:18Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-29T10:40:13Z",
+      "last_success_at": "2026-12-29T11:40:18Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-29T10:40:13Z",
+      "last_success_at": "2026-12-29T11:40:18Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-29T10:40:13Z",
+      "last_success_at": "2026-12-29T11:40:18Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-29T10:40:13Z",
+      "last_success_at": "2026-12-29T11:40:18Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
