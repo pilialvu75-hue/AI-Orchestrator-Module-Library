@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-28T23:14:39Z"
+      "cursor_merged_at": "2026-12-29T01:27:13Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20706,6 +20706,74 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/a54997e5c92ec7ce278365eb7dd4245a89885f9d",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "2dda8f9153b259831bab",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T01:47:33Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "0781480911e41058855aca5258151bf66298f80f",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T00:43:29Z",
+      "title": "fix(android): preserve native KV on successful stream EOS",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/0781480911e41058855aca5258151bf66298f80f",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "20ef79df2f2bc9c94d0f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T01:47:33Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "9ef08085a2e6323ae80080112dac3fa6c9491dda",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T01:04:38Z",
+      "title": "Merge pull request #1612 from pilialvu75-hue/fix/android-native-eos-cancellation",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/9ef08085a2e6323ae80080112dac3fa6c9491dda",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "4be43cba29d15e151ff1",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T01:47:33Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "c2b17944df978d279bdaadda9f68df1d99fd2a49",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T01:08:39Z",
+      "title": "test(android): add owner-consented bounded adaptive Vulkan probe",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/c2b17944df978d279bdaadda9f68df1d99fd2a49",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "5ba082d3125d213e0295",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T01:47:33Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "f780248fc963d30aa37105bce4eb6b912ecc94e3",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T01:27:13Z",
+      "title": "Merge pull request #1613 from pilialvu75-hue/test/android-vulkan-bounded-adaptive-probe-9ef0808",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f780248fc963d30aa37105bce4eb6b912ecc94e3",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20716,35 +20784,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-29T00:59:52Z",
+  "last_scan_at": "2026-12-29T01:47:33Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-29T00:59:52Z",
+      "last_success_at": "2026-12-29T01:47:33Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-29T00:59:52Z",
+      "last_success_at": "2026-12-29T01:47:33Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-29T00:59:52Z",
+      "last_success_at": "2026-12-29T01:47:33Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-29T00:59:52Z",
+      "last_success_at": "2026-12-29T01:47:33Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-29T00:59:52Z",
+      "last_success_at": "2026-12-29T01:47:33Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
