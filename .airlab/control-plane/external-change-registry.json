@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-29T21:03:56Z"
+      "cursor_merged_at": "2026-12-29T22:01:47Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -21267,6 +21267,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/84c70847dfb220aa21bd2f22a726e54e04dd60c0",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "e8e0a7b2ea6ca3cf1d0f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T22:38:59Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "4024ae6f52704b1b57299ac1b9e09d8c07293ab5",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T21:41:42Z",
+      "title": "fix(web-comics): keep global rendering and original clothing palette across panels",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/4024ae6f52704b1b57299ac1b9e09d8c07293ab5",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "5156b4710ed65cef6240",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T22:38:59Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "bc9a90670f34aae8197dc4e0b526137c2e78536e",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T22:01:47Z",
+      "title": "Merge pull request #1626 from pilialvu75-hue/fix/web-comics-palette-wardrobe-anatomy",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/bc9a90670f34aae8197dc4e0b526137c2e78536e",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -21277,35 +21311,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-29T21:38:58Z",
+  "last_scan_at": "2026-12-29T22:38:59Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-29T21:38:58Z",
+      "last_success_at": "2026-12-29T22:38:59Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-29T21:38:58Z",
+      "last_success_at": "2026-12-29T22:38:59Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-29T21:38:58Z",
+      "last_success_at": "2026-12-29T22:38:59Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-29T21:38:58Z",
+      "last_success_at": "2026-12-29T22:38:59Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-29T21:38:58Z",
+      "last_success_at": "2026-12-29T22:38:59Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
