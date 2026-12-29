@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-29T04:00:29Z"
+      "cursor_merged_at": "2026-12-29T10:17:41Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20876,6 +20876,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/a885bea9755a7e796883b3ca9115904e9c9c4432",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "aa12a4dc7263ac18c7f1",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T10:40:13Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "845da981aace6557742e8c5ae52186a4a34d7d16",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T09:55:50Z",
+      "title": "fix(voice): qualify canonical Nemotron language prompts with legacy aliases",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/845da981aace6557742e8c5ae52186a4a34d7d16",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "ced23ecd0e384db7cc14",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T10:40:13Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "fda31327855fa6bac1ddc7e75323ba1b74f6a2a5",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T10:17:41Z",
+      "title": "Merge pull request #1617 from pilialvu75-hue/fix/nemotron-legacy-metadata-aliases",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/fda31327855fa6bac1ddc7e75323ba1b74f6a2a5",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20886,35 +20920,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-29T09:38:53Z",
+  "last_scan_at": "2026-12-29T10:40:13Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-29T09:38:53Z",
+      "last_success_at": "2026-12-29T10:40:13Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-29T09:38:53Z",
+      "last_success_at": "2026-12-29T10:40:13Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-29T09:38:53Z",
+      "last_success_at": "2026-12-29T10:40:13Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-29T09:38:53Z",
+      "last_success_at": "2026-12-29T10:40:13Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-29T09:38:53Z",
+      "last_success_at": "2026-12-29T10:40:13Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
