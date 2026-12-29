@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-29T01:27:13Z"
+      "cursor_merged_at": "2026-12-29T02:06:02Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20774,6 +20774,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f780248fc963d30aa37105bce4eb6b912ecc94e3",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "1fbf1287f0fa149f78a6",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T02:52:28Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1c8767e95fd8d356ca92c8f07de77bd272c72e50",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T01:30:51Z",
+      "title": "fix(android): expose bounded Vulkan cold probe in manual local model menu",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1c8767e95fd8d356ca92c8f07de77bd272c72e50",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "f5614580aa322c812e69",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T02:52:28Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "745ca400109fb097bfb810c07b743a2c0cc4eea5",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T01:41:59Z",
+      "title": "fix(analyzer): declare typed bounded probe functions",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/745ca400109fb097bfb810c07b743a2c0cc4eea5",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "b889860a413ff8c34067",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T02:52:28Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "82c0a5d326a4c08dce9ecc0d20198c56d61956f2",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T02:06:02Z",
+      "title": "Merge pull request #1614 from pilialvu75-hue/test/android-vulkan-bounded-menu-f780248",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/82c0a5d326a4c08dce9ecc0d20198c56d61956f2",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20784,35 +20835,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-29T01:47:33Z",
+  "last_scan_at": "2026-12-29T02:52:28Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-29T01:47:33Z",
+      "last_success_at": "2026-12-29T02:52:28Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-29T01:47:33Z",
+      "last_success_at": "2026-12-29T02:52:28Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-29T01:47:33Z",
+      "last_success_at": "2026-12-29T02:52:28Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-29T01:47:33Z",
+      "last_success_at": "2026-12-29T02:52:28Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-29T01:47:33Z",
+      "last_success_at": "2026-12-29T02:52:28Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
