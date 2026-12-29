@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-29T14:21:55Z"
+      "cursor_merged_at": "2026-12-29T15:32:27Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -21080,6 +21080,91 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/17bc5042a774b6612dd099d0ededc83e31debeee",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "2af9b8a7d1930b86c79f",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T15:39:05Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "69922baee2a9b2017698ab53290a9fb3180a10a9",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T14:23:56Z",
+      "title": "Merge main into comic portrait validation draft",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/69922baee2a9b2017698ab53290a9fb3180a10a9",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "99ecea085713770dd973",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T15:39:05Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "387d9ea383245809ff917be9f3084fb10b2cc7d1",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T14:59:02Z",
+      "title": "Merge pull request #1621 from pilialvu75-hue/fix/web-comic-validate-portrait-before-cast",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/387d9ea383245809ff917be9f3084fb10b2cc7d1",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "8a13e5803f3550f9d7c9",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T15:39:05Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "0d4dbaca802d110d867828e30746253efbf5c356",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T15:05:30Z",
+      "title": "Merge pull request #1616 from pilialvu75-hue/aivexus-web/cad-local-slicer",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/0d4dbaca802d110d867828e30746253efbf5c356",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "c67f7d9123d1f63cec89",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T15:39:05Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "001ddeba3429637f6bcd3815e6865ac5e41dbda2",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T15:16:01Z",
+      "title": "Studio 3D: retry unresolved FDM sections at finer pitch and verify the terminal layer",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/001ddeba3429637f6bcd3815e6865ac5e41dbda2",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "fb8839faa466f27c2c43",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T15:39:05Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "f426022beebc82231569d580284d253b32a61196",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T15:32:27Z",
+      "title": "Merge pull request #1623 from pilialvu75-hue/aivexus-web/cad-fdm-layer-retry",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f426022beebc82231569d580284d253b32a61196",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -21090,35 +21175,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-29T14:39:16Z",
+  "last_scan_at": "2026-12-29T15:39:05Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-29T14:39:16Z",
+      "last_success_at": "2026-12-29T15:39:05Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-29T14:39:16Z",
+      "last_success_at": "2026-12-29T15:39:05Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-29T14:39:16Z",
+      "last_success_at": "2026-12-29T15:39:05Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-29T14:39:16Z",
+      "last_success_at": "2026-12-29T15:39:05Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-29T14:39:16Z",
+      "last_success_at": "2026-12-29T15:39:05Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
