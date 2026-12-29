@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-29T03:36:36Z"
+      "cursor_merged_at": "2026-12-29T04:00:29Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -20842,6 +20842,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/bdb955512e20367810d42f54138fd046c46000be",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "872dc495b47aed352bd3",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T04:51:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "ebce6614c1d2a69e6727d6aa8daedce5de237e81",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T03:39:02Z",
+      "title": "Studio 3D: let FDM designs target thicker walls and verify relative PrusaSlicer extrusion",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ebce6614c1d2a69e6727d6aa8daedce5de237e81",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "5fe22a180dfb3cae8476",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T04:51:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "a885bea9755a7e796883b3ca9115904e9c9c4432",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T04:00:29Z",
+      "title": "Merge pull request #1615 from pilialvu75-hue/aivexus-web/cad-fdm-print-dimensions",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/a885bea9755a7e796883b3ca9115904e9c9c4432",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -20852,35 +20886,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-29T03:50:01Z",
+  "last_scan_at": "2026-12-29T04:51:16Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-29T03:50:01Z",
+      "last_success_at": "2026-12-29T04:51:16Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-29T03:50:01Z",
+      "last_success_at": "2026-12-29T04:51:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-29T03:50:01Z",
+      "last_success_at": "2026-12-29T04:51:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-29T03:50:01Z",
+      "last_success_at": "2026-12-29T04:51:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-29T03:50:01Z",
+      "last_success_at": "2026-12-29T04:51:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
