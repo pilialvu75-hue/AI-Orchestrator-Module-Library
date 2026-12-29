@@ -21,7 +21,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-11-26T16:44:42Z"
+      "cursor_merged_at": "2026-12-29T11:42:39Z"
     },
     {
       "repository": "pilialvu75-hue/AI-Orchestrator-Module-Researcher",
@@ -20995,6 +20995,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d6c40f5ff722e1cea6d60835ea01d4d305233163",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "8038d75b70a934f01a3e",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T12:40:34Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "4e8295c009f30f39a7244e592a9d4cc87047b458",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-29T11:16:28Z",
+      "title": "docs(diagnostics): specify local-only ADS Kill report v1 contract",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-diagnostics/commit/4e8295c009f30f39a7244e592a9d4cc87047b458",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "7cf142371bbd156e7b71",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-29T12:40:34Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
+      "kind": "pull_request",
+      "pull_request": 9,
+      "merge_sha": "8c204056d43e3eacc29e2e7b6fb3d94701ff8b1c",
+      "commit_sha": null,
+      "head_branch": "docs/adskill-local-report-v1",
+      "base_branch": "main",
+      "change_at": "2026-12-29T11:42:39Z",
+      "title": "docs(diagnostics): ADS Kill local-only diagnostic report v1 contract",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-diagnostics/pull/9",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -21005,35 +21039,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-29T11:40:18Z",
+  "last_scan_at": "2026-12-29T12:40:34Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-29T11:40:18Z",
+      "last_success_at": "2026-12-29T12:40:34Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-29T11:40:18Z",
+      "last_success_at": "2026-12-29T12:40:34Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-29T11:40:18Z",
+      "last_success_at": "2026-12-29T12:40:34Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-29T11:40:18Z",
+      "last_success_at": "2026-12-29T12:40:34Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-29T11:40:18Z",
+      "last_success_at": "2026-12-29T12:40:34Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
