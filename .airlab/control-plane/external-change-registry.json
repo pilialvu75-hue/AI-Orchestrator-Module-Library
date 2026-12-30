@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-30T12:24:12Z"
+      "cursor_merged_at": "2026-12-30T13:05:19Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -21471,6 +21471,91 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ba846efe40c7e7ce09adc74df160463d8f71e3d8",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "a438f8ab0adc24190015",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-30T13:39:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "f48b9170a0b191c9ab7d527efa0e3a129f86dbfb",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-30T12:27:25Z",
+      "title": "test(android): make polling authority source contract line-ending independent",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/f48b9170a0b191c9ab7d527efa0e3a129f86dbfb",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "f8ae1fa4eb4553bb7750",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-30T13:39:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "fc9e9dab1249d398827efa85402ab98b7d3da15b",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-30T12:44:41Z",
+      "title": "fix(live): honor selected spoken language in default reply prompt",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/fc9e9dab1249d398827efa85402ab98b7d3da15b",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "18c7954a21a38fb429fe",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-30T13:39:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "011e85b0e16314da81ae814738067c4c84e998fa",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-30T12:45:31Z",
+      "title": "Merge pull request #1631 from pilialvu75-hue/perf/android-pace-empty-first-token-polls-20261230",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/011e85b0e16314da81ae814738067c4c84e998fa",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "523cdcad25914b497119",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-30T13:39:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "cbdeacb1947d61e10159d3413282d51b783a8cde",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-30T12:45:56Z",
+      "title": "Merge pull request #1632 from pilialvu75-hue/docs/asus-normal-pc-coexistence",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/cbdeacb1947d61e10159d3413282d51b783a8cde",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "ea4713fce0e9bc21a423",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-30T13:39:16Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "8cc342d7cc6747583377a0dd193ab8d2771e3eac",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-30T13:05:19Z",
+      "title": "Merge pull request #1633 from pilialvu75-hue/fix/live-selected-reply-language-20261230",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8cc342d7cc6747583377a0dd193ab8d2771e3eac",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -21481,35 +21566,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-30T12:40:36Z",
+  "last_scan_at": "2026-12-30T13:39:16Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-30T12:40:36Z",
+      "last_success_at": "2026-12-30T13:39:16Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-30T12:40:36Z",
+      "last_success_at": "2026-12-30T13:39:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-30T12:40:36Z",
+      "last_success_at": "2026-12-30T13:39:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-30T12:40:36Z",
+      "last_success_at": "2026-12-30T13:39:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-30T12:40:36Z",
+      "last_success_at": "2026-12-30T13:39:16Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
