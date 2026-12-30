@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-30T13:05:19Z"
+      "cursor_merged_at": "2026-12-30T15:23:34Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -21556,6 +21556,23 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8cc342d7cc6747583377a0dd193ab8d2771e3eac",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "414b060b94627cb5f1dd",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-30T15:38:57Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "3fb9f2da1226be297adf4e75bccd8a78e06e2261",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-30T15:23:34Z",
+      "title": "diagnostics(android): summarize successful native prefill decode latency (#1634)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3fb9f2da1226be297adf4e75bccd8a78e06e2261",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -21566,35 +21583,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-30T14:38:49Z",
+  "last_scan_at": "2026-12-30T15:38:57Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-30T14:38:49Z",
+      "last_success_at": "2026-12-30T15:38:57Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-30T14:38:49Z",
+      "last_success_at": "2026-12-30T15:38:57Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-30T14:38:49Z",
+      "last_success_at": "2026-12-30T15:38:57Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-30T14:38:49Z",
+      "last_success_at": "2026-12-30T15:38:57Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-30T14:38:49Z",
+      "last_success_at": "2026-12-30T15:38:57Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
