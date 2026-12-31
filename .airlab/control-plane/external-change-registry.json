@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-31T20:01:56Z"
+      "cursor_merged_at": "2026-12-31T22:23:41Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -21794,6 +21794,91 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/ad6d14a248bbd91fe77cf77e9cdbd85c7ba4b13a",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "737fe8dc4f5dba13c9ed",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-31T22:38:55Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "34dae085cfea006d86b43596ce5111ce3160e7a9",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-31T21:54:37Z",
+      "title": "Merge pull request #1647 from pilialvu75-hue/aivexus-web/cad-support-audit",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/34dae085cfea006d86b43596ce5111ce3160e7a9",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "a1378aabf9a917e1369e",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-31T22:38:55Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "0778e38028a7f207cb9cbd50207db9c4e97a2f02",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-31T22:00:14Z",
+      "title": "Studio 3D: report disabled supports even on reinforced meshes",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/0778e38028a7f207cb9cbd50207db9c4e97a2f02",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "e0a47cf9d44d9a0c34db",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-31T22:38:55Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "735978d9ba10a76f23eda08b0695c1b51acb6db8",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-31T22:05:24Z",
+      "title": "Studio 3D: use a local Blob for the PrusaSlicer support preset in embedded browsers",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/735978d9ba10a76f23eda08b0695c1b51acb6db8",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "95684f23956fad20b620",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-31T22:38:55Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "21ff22cf865bcf8dee2300016ca9946091cc41e1",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-31T22:10:44Z",
+      "title": "test(ios): qualify physical ARM64 Release for iPhone",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/21ff22cf865bcf8dee2300016ca9946091cc41e1",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "d712cd441dc335657685",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-31T22:38:55Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "68701574fc38cebf4b06fa3c04fd4e36cfe21433",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-31T22:23:41Z",
+      "title": "Merge pull request #1656 from pilialvu75-hue/aivexus-web/cad-support-off",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/68701574fc38cebf4b06fa3c04fd4e36cfe21433",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -21804,35 +21889,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-31T21:39:12Z",
+  "last_scan_at": "2026-12-31T22:38:55Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-31T21:39:12Z",
+      "last_success_at": "2026-12-31T22:38:55Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-31T21:39:12Z",
+      "last_success_at": "2026-12-31T22:38:55Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-31T21:39:12Z",
+      "last_success_at": "2026-12-31T22:38:55Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-31T21:39:12Z",
+      "last_success_at": "2026-12-31T22:38:55Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-31T21:39:12Z",
+      "last_success_at": "2026-12-31T22:38:55Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
