@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2026-12-31T13:53:08Z"
+      "cursor_merged_at": "2026-12-31T17:30:54Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -21675,6 +21675,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/674b3aaede3c4bd2b1cdef78177edf51e1b450d3",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "ba5e904e7962df32efa9",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-31T17:38:54Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "990164cb6a518c4870c3b115a33e17d5865aea85",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-31T16:47:44Z",
+      "title": "Merge pull request #1638 from pilialvu75-hue/aivexus-web/cad-stale-stl-tests",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/990164cb6a518c4870c3b115a33e17d5865aea85",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "76f4d4a24506e7f50a7e",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-31T17:38:54Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "b298ab6417c8d9109ba555d150a4bf1cd6535e45",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-31T17:01:55Z",
+      "title": "fix(assistant): verify previous public answer in explicit Cloud (#1643)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/b298ab6417c8d9109ba555d150a4bf1cd6535e45",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "ae0eda7706048802725d",
+      "status": "UNRECONCILED",
+      "detected_at": "2026-12-31T17:38:54Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "4299cb5a2b32f0c78553d7f8647bff5d311cd786",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2026-12-31T17:30:54Z",
+      "title": "fix(assistant): require opened evidence in generic web continuation (#1644)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/4299cb5a2b32f0c78553d7f8647bff5d311cd786",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -21685,35 +21736,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2026-12-31T16:39:06Z",
+  "last_scan_at": "2026-12-31T17:38:54Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2026-12-31T16:39:06Z",
+      "last_success_at": "2026-12-31T17:38:54Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2026-12-31T16:39:06Z",
+      "last_success_at": "2026-12-31T17:38:54Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2026-12-31T16:39:06Z",
+      "last_success_at": "2026-12-31T17:38:54Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2026-12-31T16:39:06Z",
+      "last_success_at": "2026-12-31T17:38:54Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2026-12-31T16:39:06Z",
+      "last_success_at": "2026-12-31T17:38:54Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
