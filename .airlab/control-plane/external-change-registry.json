@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2027-01-01T02:15:08Z"
+      "cursor_merged_at": "2027-01-01T02:52:38Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -21896,6 +21896,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8892674cf4da10082ff270c9ffafd281834df4c9",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "391d05fe7088ef630d54",
+      "status": "UNRECONCILED",
+      "detected_at": "2027-01-01T03:40:05Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "74ee518aa63922026704514af3b18672c80591e1",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2027-01-01T02:33:35Z",
+      "title": "Studio 3D: project removable supports, reinforce thin paths and package the PrusaSlicer INI",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/74ee518aa63922026704514af3b18672c80591e1",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "1a89cc3bdae9aa982195",
+      "status": "UNRECONCILED",
+      "detected_at": "2027-01-01T03:40:05Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "362dff38a97dbe274338036544489965c59f29d8",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2027-01-01T02:52:38Z",
+      "title": "Merge pull request #1661 from pilialvu75-hue/aivexus-web/cad-auto-supports",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/362dff38a97dbe274338036544489965c59f29d8",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -21906,35 +21940,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2027-01-01T02:39:20Z",
+  "last_scan_at": "2027-01-01T03:40:05Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2027-01-01T02:39:20Z",
+      "last_success_at": "2027-01-01T03:40:05Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2027-01-01T02:39:20Z",
+      "last_success_at": "2027-01-01T03:40:05Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2027-01-01T02:39:20Z",
+      "last_success_at": "2027-01-01T03:40:05Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2027-01-01T02:39:20Z",
+      "last_success_at": "2027-01-01T03:40:05Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2027-01-01T02:39:20Z",
+      "last_success_at": "2027-01-01T03:40:05Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
