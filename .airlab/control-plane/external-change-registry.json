@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2027-01-01T04:28:03Z"
+      "cursor_merged_at": "2027-01-01T17:35:39Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -21998,6 +21998,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/7ca6715020601c593e7f57ac80b64a18c39d9713",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "82539ac03e1eb26c9d51",
+      "status": "UNRECONCILED",
+      "detected_at": "2027-01-01T17:38:55Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "8de441986ff889896e59cc437409cf50c3f75026",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2027-01-01T17:14:27Z",
+      "title": "Studio 3D: reinforce curved walls, audit tangent contours and package large models for external slicing",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/8de441986ff889896e59cc437409cf50c3f75026",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "884cd270ee4a2737e6e5",
+      "status": "UNRECONCILED",
+      "detected_at": "2027-01-01T17:38:55Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "90d9554b56e7d7da07a123e9aa0d99851cd93162",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2027-01-01T17:35:39Z",
+      "title": "Merge pull request #1663 from pilialvu75-hue/aivexus-web/cad-web-round-walls",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/90d9554b56e7d7da07a123e9aa0d99851cd93162",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -22008,35 +22042,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2027-01-01T16:38:47Z",
+  "last_scan_at": "2027-01-01T17:38:55Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2027-01-01T16:38:47Z",
+      "last_success_at": "2027-01-01T17:38:55Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2027-01-01T16:38:47Z",
+      "last_success_at": "2027-01-01T17:38:55Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2027-01-01T16:38:47Z",
+      "last_success_at": "2027-01-01T17:38:55Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2027-01-01T16:38:47Z",
+      "last_success_at": "2027-01-01T17:38:55Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2027-01-01T16:38:47Z",
+      "last_success_at": "2027-01-01T17:38:55Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
