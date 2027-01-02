@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 3
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
@@ -75,8 +75,13 @@ jobs:
             fi
             "$apksigner" verify --verbose --print-certs "$apk" > "$app/signing-public.txt"
             grep -F 'CN=Android Debug' "$app/signing-public.txt"
-            cert="$(awk -F': ' '/^Signer #1 certificate SHA-256 digest:/ {print $2; exit}' "$app/signing-public.txt")"
-            [[ "$cert" =~ ^[0-9A-Fa-f]{64}$ ]]
+            if grep 'certificate DN:' "$app/signing-public.txt" | grep -vF 'CN=Android Debug'; then
+              echo 'Unexpected non-test signer'; exit 1
+            fi
+            # apksigner versions prefix certificate lines with either a numbered signer or a signature scheme.
+            # Normalize all reported fingerprints; the single-fingerprint check rejects mixed signers.
+            cert="$(sed -nE 's/^.*certificate SHA-256 digest:[[:space:]]*([0-9A-Fa-f:]+)[[:space:]]*$/\1/p' "$app/signing-public.txt" | tr -d ':' | tr '[:upper:]' '[:lower:]' | sort -u)"
+            [[ "$cert" =~ ^[0-9a-f]{64}$ ]]
             printf '%s\n' "$cert" > "$app/signer-sha256.txt"
             echo "RAM_QA_TEST_SIGNER_SHA256 $app $cert"
             bytes="$(stat -c%s "$apk")"
@@ -184,7 +189,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD^)" = c2412248b1c5b2acea9f1c909d7e6bf1e006853a
+          git merge-base --is-ancestor c2412248b1c5b2acea9f1c909d7e6bf1e006853a HEAD
+          test "$(git diff --name-only c2412248b1c5b2acea9f1c909d7e6bf1e006853a HEAD)" = .github/workflows/ram-snapshot-qa-bundle.yml
           mkdir -p ram-qa-download
           cp ram-clean/build/app/outputs/flutter-apk/app-release.apk ram-qa-download/Starter-Clean-TEST.apk
           cp ram-opt/build/app/outputs/flutter-apk/app-release.apk ram-qa-download/Starter-RAM-Snapshot-TEST.apk
