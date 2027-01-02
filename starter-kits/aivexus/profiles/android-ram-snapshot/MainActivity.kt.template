@@ -1,0 +1,31 @@
+package com.aivexus.__PROJECT_SLUG__
+
+import com.aivexus.ramsentinel.RamSnapshotProbe
+import io.flutter.embedding.android.FlutterActivity
+import io.flutter.embedding.engine.FlutterEngine
+import io.flutter.plugin.common.MethodChannel
+
+class MainActivity : FlutterActivity() {
+    override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
+        super.configureFlutterEngine(flutterEngine)
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.aivexus/ram_snapshot")
+            .setMethodCallHandler { call, result ->
+                if (call.method != "read") {
+                    result.notImplemented()
+                } else if (call.arguments != null) {
+                    result.error("invalid_request", "Expected no arguments", null)
+                } else {
+                    try {
+                        val reading = RamSnapshotProbe.read(applicationContext)
+                        result.success(mapOf(
+                            "availableMb" to reading.availableMb,
+                            "totalMb" to reading.totalMb,
+                            "pressure" to reading.pressure.name,
+                        ))
+                    } catch (_: Exception) {
+                        result.error("unavailable", "RAM snapshot unavailable", null)
+                    }
+                }
+            }
+    }
+}
