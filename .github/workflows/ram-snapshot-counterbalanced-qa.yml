@@ -1,0 +1,417 @@
+name: RAM snapshot counterbalanced release A-B-C QA
+on:
+  push:
+    branches: ['qa/ram-snapshot-counterbalanced-20270102']
+    paths:
+      - '.github/workflows/ram-snapshot-counterbalanced-qa.yml'
+permissions:
+  contents: read
+jobs:
+  optional-android-ram-snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 3
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: pilialvu75-hue/AIVEXUS-RAM-Sentinel-
+          ref: c1e9e0eb3b4e9e150c3cd5312ff890245b84a3c7
+          path: ram-sentinel-source
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.35.7'
+          channel: stable
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate clean and explicit RAM snapshot projects
+        shell: bash
+        run: |
+          set -euo pipefail
+          python starter-kits/aivexus/generate.py --name starter_ram_smoke --display-name "AIVEXUS RAM Smoke" --out ram-clean
+          python starter-kits/aivexus/generate.py --name starter_ram_smoke --display-name "AIVEXUS RAM Smoke" --out ram-opt --android-ram-snapshot ram-sentinel-source
+          test ! -f ram-clean/RAM-SNAPSHOT-PROVENANCE.json
+          test ! -f ram-clean/lib/ram_snapshot.dart
+          test ! -d ram-opt/windows
+          test -f ram-opt/RAM-SNAPSHOT-PROVENANCE.json
+          diff -u ram-clean/pubspec.yaml ram-opt/pubspec.yaml
+          diff -u ram-clean/android/app/src/main/AndroidManifest.xml ram-opt/android/app/src/main/AndroidManifest.xml
+          for name in RamReading.kt RamSnapshotProbe.kt; do
+            cmp "ram-sentinel-source/app/src/main/kotlin/com/aivexus/ramsentinel/$name" "ram-opt/android/app/src/main/kotlin/com/aivexus/ramsentinel/$name"
+          done
+          if python starter-kits/aivexus/generate.py --name refused --display-name Refused --out ram-refused --android-ram-snapshot no-such-checkout; then exit 1; fi
+          test ! -d ram-refused
+          if python starter-kits/aivexus/generate.py --name refused --display-name Refused --out ram-refused --android-ram-snapshot ram-sentinel-source --android-updater --github-owner example --github-repo example; then exit 1; fi
+          test ! -d ram-refused
+          # C: disposable UI+method-channel placebo derived from B; no checkout change.
+          cp -a ram-opt ram-sham
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("ram-sham/android/app/src/main/kotlin/com/aivexus/starter_ram_smoke/MainActivity.kt")
+          text = p.read_text()
+          target = "RamSnapshotProbe.read(applicationContext)"
+          assert text.count(target) == 1
+          p.write_text(text.replace(target, "com.aivexus.ramsentinel.RamReading(3072L, 2450L, 400L, false, 0L)"))
+          PY
+          diff -u ram-opt/lib/ram_snapshot.dart ram-sham/lib/ram_snapshot.dart
+          diff -u ram-opt/android/app/src/main/AndroidManifest.xml ram-sham/android/app/src/main/AndroidManifest.xml
+      - name: Test and compile release-mode test APKs
+        shell: bash
+        run: |
+          set -euo pipefail
+          for app in ram-clean ram-opt ram-sham; do
+            (cd "$app" && flutter pub get && flutter analyze && flutter test && flutter build apk --release --target-platform android-arm,android-arm64,android-x64)
+          done
+          aapt="$(find "$ANDROID_HOME/build-tools" -type f -name aapt | sort -V | tail -1)"
+          test -x "$aapt"
+          apksigner="$(dirname "$aapt")/apksigner"
+          test -x "$apksigner"
+          for app in ram-clean ram-opt ram-sham; do
+            apk="$app/build/app/outputs/flutter-apk/app-release.apk"
+            "$aapt" dump permissions "$apk" | sort > "$app/permissions.txt"
+            "$aapt" dump badging "$apk" > "$app/badging.txt"
+            grep -F "package: name='com.aivexus.starter_ram_smoke'" "$app/badging.txt"
+            grep -E '^native-code:.*arm64-v8a' "$app/badging.txt"
+            grep -E '^native-code:.*x86_64' "$app/badging.txt"
+            if grep -Fq 'application-debuggable' "$app/badging.txt"; then
+              echo 'Expected release-mode AOT package, not a debuggable APK'
+              exit 1
+            fi
+            "$apksigner" verify --verbose --print-certs "$apk" > "$app/signing-public.txt"
+            grep -F 'CN=Android Debug' "$app/signing-public.txt"
+            if grep 'certificate DN:' "$app/signing-public.txt" | grep -vF 'CN=Android Debug'; then
+              echo 'Unexpected non-test signer'; exit 1
+            fi
+            # apksigner versions prefix certificate lines with either a numbered signer or a signature scheme.
+            # Normalize all reported fingerprints; the single-fingerprint check rejects mixed signers.
+            cert="$(sed -nE 's/^.*certificate SHA-256 digest:[[:space:]]*([0-9A-Fa-f:]+)[[:space:]]*$/\1/p' "$app/signing-public.txt" | tr -d ':' | tr '[:upper:]' '[:lower:]' | sort -u)"
+            [[ "$cert" =~ ^[0-9a-f]{64}$ ]]
+            printf '%s\n' "$cert" > "$app/signer-sha256.txt"
+            echo "RAM_QA_TEST_SIGNER_SHA256 $app $cert"
+            bytes="$(stat -c%s "$apk")"
+            echo "RAM_SNAPSHOT_APK_BYTES $app $bytes"
+            sha256sum "$apk"
+            cat "$app/permissions.txt"
+          done
+          diff -u ram-clean/permissions.txt ram-opt/permissions.txt
+          diff -u ram-clean/signer-sha256.txt ram-opt/signer-sha256.txt
+          diff -u ram-clean/permissions.txt ram-sham/permissions.txt
+          diff -u ram-clean/signer-sha256.txt ram-sham/signer-sha256.txt
+          echo RAM_QA_SAME_TEST_SIGNER
+          echo RAM_SNAPSHOT_PACKAGED_PERMISSIONS_IDENTICAL
+      - name: Enable the Android emulator on disposable runner
+        run: |
+          set -euo pipefail
+          test -c /dev/kvm
+          sudo setfacl -m "u:$(id -un):rw" /dev/kvm
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+          log-accepted-android-sdk-licenses: 'false'
+      - name: Verify native snapshot on Android 15 (not Galaxy S24)
+        shell: bash
+        run: |
+          set -euo pipefail
+          image="system-images;android-35;google_apis;x86_64"
+          sdkmanager "emulator" "$image"
+          export ANDROID_USER_HOME="$RUNNER_TEMP/ram-android-user"
+          export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          avd="$ANDROID_AVD_HOME/ram-smoke.avd"
+          printf 'no\n' | avdmanager create avd --force --name ram-smoke --package "$image" --path "$avd"
+          test -s "$avd/config.ini"
+          if [[ ! -s "$ANDROID_AVD_HOME/ram-smoke.ini" ]]; then
+            printf 'avd.ini.encoding=UTF-8\npath=%s\ntarget=android-35\n' "$avd" > "$ANDROID_AVD_HOME/ram-smoke.ini"
+          fi
+          "$ANDROID_HOME/emulator/emulator" -list-avds | grep -Fx ram-smoke
+          adb start-server
+          "$ANDROID_HOME/emulator/emulator" -avd ram-smoke -no-window -no-audio -no-snapshot -no-boot-anim -gpu swiftshader_indirect >"$RUNNER_TEMP/ram-emulator.log" 2>&1 &
+          trap 'adb emu kill >/dev/null 2>&1 || true; tail -30 "$RUNNER_TEMP/ram-emulator.log"' EXIT
+          timeout 180 adb wait-for-device
+          for i in {1..90}; do
+            if [[ "$(adb shell getprop sys.boot_completed | tr -d '\r')" == 1 ]]; then break; fi
+            sleep 2
+          done
+          test "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1
+          test "$(adb shell getprop ro.build.version.sdk | tr -d '\r')" = 35
+          adb shell svc power stayon true
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          pkg=com.aivexus.starter_ram_smoke
+          dump_ui() {
+            timeout 10 adb shell rm -f /sdcard/ram-smoke-ui.xml &&
+            timeout 20 adb shell uiautomator dump /sdcard/ram-smoke-ui.xml &&
+            timeout 10 adb pull /sdcard/ram-smoke-ui.xml "$RUNNER_TEMP/ram-smoke-ui.xml"
+          }
+          wait_ready() {
+            for i in {1..12}; do
+              if dump_ui && python3 starter-kits/aivexus/profiles/android-ram-snapshot/verify_ui.py "$RUNNER_TEMP/ram-smoke-ui.xml" "$pkg" ready &&
+                test -n "$(timeout 10 adb shell pidof "$pkg" | tr -d '\r')"; then
+                return 0
+              fi
+              sleep 2
+            done
+            echo "App-owned ready UI not observed by deadline: $1"
+            return 1
+          }
+          report="$RUNNER_TEMP/ram-ab-report"
+          mkdir -p "$report"
+          printf 'block,order,variant,phase,sample,pss_kib,native_kib,java_kib,graphics_kib\n' > "$report/samples.csv"
+          adb shell getprop ro.build.version.sdk | tee "$report/sdk.txt"
+          adb shell getprop ro.product.cpu.abi | tee "$report/abi.txt"
+          adb shell cat /proc/meminfo > "$report/initial-meminfo.txt"
+          adb shell wm size | tee "$report/display.txt"
+          adb shell wm density | tee -a "$report/display.txt"
+          boot_fresh() {
+            if adb shell pm path "$pkg" | grep -q '^package:'; then
+              adb uninstall "$pkg" | grep -Fx Success
+            fi
+            if adb shell pm path "$pkg" | grep -q '^package:'; then exit 1; fi
+            test -z "$(adb shell pidof "$pkg" | tr -d '\r')"
+            old_boot="$(adb shell cat /proc/sys/kernel/random/boot_id | tr -d '\r')"
+            adb reboot
+            timeout 180 adb wait-for-device
+            for i in {1..100}; do
+              new_boot="$(adb shell cat /proc/sys/kernel/random/boot_id 2>/dev/null | tr -d '\r' || true)"
+              complete="$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)"
+              if [[ -n "$new_boot" && "$old_boot" != "$new_boot" && "$complete" == 1 ]]; then break; fi
+              sleep 2
+            done
+            test -n "$new_boot"
+            test "$old_boot" != "$new_boot"
+            test "$complete" = 1
+            adb shell svc power stayon true
+            adb shell input keyevent KEYCODE_WAKEUP
+            adb shell wm dismiss-keyguard
+            adb shell input keyevent KEYCODE_HOME
+            sleep 12
+            if adb shell pm path "$pkg" | grep -q '^package:'; then exit 1; fi
+            test -z "$(adb shell pidof "$pkg" | tr -d '\r')"
+            echo "RAM_AB_FRESH_BOOT $new_boot"
+          }
+          sample_phase() {
+            phase="$1"
+            for sample in 1 2 3 4 5; do
+              observed_pid="$(adb shell pidof "$pkg" | tr -d '\r' || true)"
+              if [[ "$phase" == background && -z "$observed_pid" ]]; then
+                echo "RAM_AB_BACKGROUND_EVICTED $block $variant $sample"
+                echo "$block,$order,$variant,$phase,$sample,,,," >> "$report/samples.csv"
+                sleep 2
+                continue
+              fi
+              test "$observed_pid" = "$pid"
+              file="$report/$block-$order-$variant-$phase-$sample.txt"
+              adb shell dumpsys meminfo "$pid" > "$file"
+              grep -F "$pkg" "$file" >/dev/null
+              pss="$(awk '/TOTAL PSS:/ {print $3; exit}' "$file")"
+              test "$pss" -gt 0
+              native="$(awk '/Native Heap:/ {print $3; exit}' "$file")"
+              java="$(awk '/Java Heap:/ {print $3; exit}' "$file")"
+              graphics="$(awk '/Graphics:/ {print $2; exit}' "$file")"
+              echo "$block,$order,$variant,$phase,$sample,$pss,$native,$java,$graphics" >> "$report/samples.csv"
+              echo "RAM_AB_PSS_KIB $block $order $variant $phase $sample $pss"
+              sleep 2
+            done
+          }
+          # Pairwise-balanced order. A unchanged clean; B actual #428; C placebo.
+          block=0
+          xy=""
+          for sequence in 'B A C' 'C A B' 'B C A' 'A C B'; do
+            block=$((block+1))
+            order=0
+            for variant in $sequence; do
+              order=$((order+1))
+              case "$variant" in
+                A) app=ram-clean;;
+                B) app=ram-opt;;
+                C) app=ram-sham;;
+              esac
+              boot_fresh
+              adb shell cat /proc/meminfo > "$report/$block-$order-before-install.txt"
+              adb install "$app/build/app/outputs/flutter-apk/app-release.apk" | grep -Fx Success
+              adb shell am start -W -n "$pkg/.MainActivity" | tee "$report/$block-$order-launch.txt"
+              grep -Eq '^Status: (ok|timeout)
+              wait_ready "$app"
+              pid="$(adb shell pidof "$pkg" | tr -d '\r')"
+              [[ "$pid" =~ ^[0-9]+$ ]]
+              echo "RAM_AB_READY $block $variant $pid"
+              if [[ "$variant" != A ]]; then
+                pos="$(python3 starter-kits/aivexus/profiles/android-ram-snapshot/verify_ui.py "$RUNNER_TEMP/ram-smoke-ui.xml" "$pkg" button)"
+                if [[ -z "$xy" ]]; then xy="$pos"; fi
+                test "$pos" = "$xy"
+                if python3 starter-kits/aivexus/profiles/android-ram-snapshot/verify_ui.py "$RUNNER_TEMP/ram-smoke-ui.xml" "$pkg" reading; then exit 1; fi
+              fi
+              test -n "$xy"
+              sleep 12
+              sample_phase idle
+              read -r x y <<<"$xy"
+              adb shell input tap "$x" "$y"
+              if [[ "$variant" == A ]]; then
+                # A has no button: identical coordinate tap is the no-op control.
+                wait_ready "$app"
+              else
+                observed=""
+                for i in {1..12}; do
+                  if dump_ui && observed="$(python3 starter-kits/aivexus/profiles/android-ram-snapshot/verify_ui.py "$RUNNER_TEMP/ram-smoke-ui.xml" "$pkg" reading)"; then break; fi
+                  sleep 1
+                done
+                test -n "$observed"
+                if [[ "$variant" == C ]]; then test "$observed" = 'RAM_SNAPSHOT_NATIVE_READING 2450 3072'; fi
+                echo "RAM_AB_ONE_SHOT $block $variant $observed"
+              fi
+              test "$(adb shell pidof "$pkg" | tr -d '\r')" = "$pid"
+              sleep 12
+              sample_phase post
+              adb shell input keyevent KEYCODE_HOME
+              sleep 12
+              adb shell dumpsys activity activities > "$report/$block-$order-background.txt"
+              resumed="$(grep -E 'mResumedActivity:|topResumedActivity=' "$report/$block-$order-background.txt")"
+              test -n "$resumed"
+              if grep -F "$pkg" <<<"$resumed"; then exit 1; fi
+              sample_phase background
+              adb shell dumpsys activity services "$pkg" > "$report/$block-$order-services.txt"
+              if grep -Fq 'RamSentinelForegroundService' "$report/$block-$order-services.txt"; then exit 1; fi
+              adb shell am force-stop "$pkg"
+              adb uninstall "$pkg" | grep -Fx Success
+            done
+          done
+          python3 - "$report" <<'PY'
+          import csv, statistics as s, sys
+          from collections import defaultdict
+          from pathlib import Path
+          root = Path(sys.argv[1])
+          trials = defaultdict(list)
+          all_values = defaultdict(list)
+          for row in csv.DictReader((root/'samples.csv').open()):
+              key=(int(row['block']),row['variant'],row['phase'])
+              trials[key].append(float(row['pss_kib'])/1024 if row['pss_kib'] else None)
+          medians={}
+          for key, vals in sorted(trials.items()):
+              assert len(vals)==5, (key,vals)
+              valid=[v for v in vals if v is not None]
+              print("RAM_AB_TRIAL",*key,"PSS_MiB",valid,"evictions",len(vals)-len(valid))
+              if len(valid)==5: medians[key]=s.median(valid)
+              elif key[2] != 'background': raise AssertionError((key, vals))
+              if key in medians: all_values[key[1:]].append(medians[key])
+          assert len(trials)==36
+          def metrics(values):
+              return f"n={len(values)} median={s.median(values):.2f} min={min(values):.2f} max={max(values):.2f} sd={s.stdev(values):.2f}" if len(values)>1 else str(values)
+          for key, vals in sorted(all_values.items()):
+              print("RAM_AB_SUMMARY",*key,metrics(vals),"MiB")
+          for phase in ('idle','post','background'):
+              for left,right in [('B','A'),('C','A'),('B','C')]:
+                  diffs=[medians[(i,left,phase)]-medians[(i,right,phase)] for i in range(1,5)
+                         if (i,left,phase) in medians and (i,right,phase) in medians]
+                  print("RAM_AB_PAIRED_DELTA",left+'-'+right,phase,metrics(diffs),"MiB", "pairs",diffs)
+          for left,right in [('B','C'),('B','A')]:
+              diffs=[(medians[(i,left,'post')]-medians[(i,left,'idle')])-
+                     (medians[(i,right,'post')]-medians[(i,right,'idle')]) for i in range(1,5)]
+              print("RAM_AB_DIFFERENCE_IN_DIFFERENCES",left+'-'+right,metrics(diffs),"MiB","pairs",diffs)
+          PY
+          git merge-base --is-ancestor c2412248b1c5b2acea9f1c909d7e6bf1e006853a HEAD
+          test "$(git diff --name-only c2412248b1c5b2acea9f1c909d7e6bf1e006853a HEAD)" = .github/workflows/ram-snapshot-counterbalanced-qa.yml
+          echo RAM_AB_COUNTERBALANCED_COMPLETE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: RAM-snapshot-release-measurements-only
+          path: ${{ runner.temp }}/ram-ab-report/
+          if-no-files-found: warn
+          retention-days: 7
+ "$report/$block-$order-launch.txt"
+              wait_ready "$app"
+              pid="$(adb shell pidof "$pkg" | tr -d '\r')"
+              [[ "$pid" =~ ^[0-9]+$ ]]
+              echo "RAM_AB_READY $block $variant $pid"
+              if [[ "$variant" != A ]]; then
+                pos="$(python3 starter-kits/aivexus/profiles/android-ram-snapshot/verify_ui.py "$RUNNER_TEMP/ram-smoke-ui.xml" "$pkg" button)"
+                if [[ -z "$xy" ]]; then xy="$pos"; fi
+                test "$pos" = "$xy"
+                if python3 starter-kits/aivexus/profiles/android-ram-snapshot/verify_ui.py "$RUNNER_TEMP/ram-smoke-ui.xml" "$pkg" reading; then exit 1; fi
+              fi
+              test -n "$xy"
+              sleep 12
+              sample_phase idle
+              read -r x y <<<"$xy"
+              adb shell input tap "$x" "$y"
+              if [[ "$variant" == A ]]; then
+                # A has no button: identical coordinate tap is the no-op control.
+                wait_ready "$app"
+              else
+                observed=""
+                for i in {1..12}; do
+                  if dump_ui && observed="$(python3 starter-kits/aivexus/profiles/android-ram-snapshot/verify_ui.py "$RUNNER_TEMP/ram-smoke-ui.xml" "$pkg" reading)"; then break; fi
+                  sleep 1
+                done
+                test -n "$observed"
+                if [[ "$variant" == C ]]; then test "$observed" = 'RAM_SNAPSHOT_NATIVE_READING 2450 3072'; fi
+                echo "RAM_AB_ONE_SHOT $block $variant $observed"
+              fi
+              test "$(adb shell pidof "$pkg" | tr -d '\r')" = "$pid"
+              sleep 12
+              sample_phase post
+              adb shell input keyevent KEYCODE_HOME
+              sleep 12
+              adb shell dumpsys activity activities > "$report/$block-$order-background.txt"
+              resumed="$(grep -E 'mResumedActivity:|topResumedActivity=' "$report/$block-$order-background.txt")"
+              test -n "$resumed"
+              if grep -F "$pkg" <<<"$resumed"; then exit 1; fi
+              sample_phase background
+              adb shell dumpsys activity services "$pkg" > "$report/$block-$order-services.txt"
+              if grep -Fq 'RamSentinelForegroundService' "$report/$block-$order-services.txt"; then exit 1; fi
+              adb shell am force-stop "$pkg"
+              adb uninstall "$pkg" | grep -Fx Success
+            done
+          done
+          python3 - "$report" <<'PY'
+          import csv, statistics as s, sys
+          from collections import defaultdict
+          from pathlib import Path
+          root = Path(sys.argv[1])
+          trials = defaultdict(list)
+          all_values = defaultdict(list)
+          for row in csv.DictReader((root/'samples.csv').open()):
+              key=(int(row['block']),row['variant'],row['phase'])
+              trials[key].append(float(row['pss_kib'])/1024 if row['pss_kib'] else None)
+          medians={}
+          for key, vals in sorted(trials.items()):
+              assert len(vals)==5, (key,vals)
+              valid=[v for v in vals if v is not None]
+              print("RAM_AB_TRIAL",*key,"PSS_MiB",valid,"evictions",len(vals)-len(valid))
+              if len(valid)==5: medians[key]=s.median(valid)
+              elif key[2] != 'background': raise AssertionError((key, vals))
+              if key in medians: all_values[key[1:]].append(medians[key])
+          assert len(trials)==36
+          def metrics(values):
+              return f"n={len(values)} median={s.median(values):.2f} min={min(values):.2f} max={max(values):.2f} sd={s.stdev(values):.2f}" if len(values)>1 else str(values)
+          for key, vals in sorted(all_values.items()):
+              print("RAM_AB_SUMMARY",*key,metrics(vals),"MiB")
+          for phase in ('idle','post','background'):
+              for left,right in [('B','A'),('C','A'),('B','C')]:
+                  diffs=[medians[(i,left,phase)]-medians[(i,right,phase)] for i in range(1,5)
+                         if (i,left,phase) in medians and (i,right,phase) in medians]
+                  print("RAM_AB_PAIRED_DELTA",left+'-'+right,phase,metrics(diffs),"MiB", "pairs",diffs)
+          for left,right in [('B','C'),('B','A')]:
+              diffs=[(medians[(i,left,'post')]-medians[(i,left,'idle')])-
+                     (medians[(i,right,'post')]-medians[(i,right,'idle')]) for i in range(1,5)]
+              print("RAM_AB_DIFFERENCE_IN_DIFFERENCES",left+'-'+right,metrics(diffs),"MiB","pairs",diffs)
+          PY
+          git merge-base --is-ancestor c2412248b1c5b2acea9f1c909d7e6bf1e006853a HEAD
+          test "$(git diff --name-only c2412248b1c5b2acea9f1c909d7e6bf1e006853a HEAD)" = .github/workflows/ram-snapshot-counterbalanced-qa.yml
+          echo RAM_AB_COUNTERBALANCED_COMPLETE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: RAM-snapshot-release-measurements-only
+          path: ${{ runner.temp }}/ram-ab-report/
+          if-no-files-found: warn
+          retention-days: 7
