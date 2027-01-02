@@ -204,10 +204,30 @@ jobs:
           adb shell input keyevent KEYCODE_WAKEUP
           adb shell wm dismiss-keyguard
           pkg=com.aivexus.starter_ram_smoke
+          dump_ui() {
+            timeout 10 adb shell rm -f /sdcard/ram-smoke-ui.xml &&
+            timeout 20 adb shell uiautomator dump /sdcard/ram-smoke-ui.xml &&
+            timeout 10 adb pull /sdcard/ram-smoke-ui.xml "$RUNNER_TEMP/ram-smoke-ui.xml"
+          }
+          wait_ready() {
+            for i in {1..12}; do
+              if dump_ui && python3 starter-kits/aivexus/profiles/android-ram-snapshot/verify_ui.py "$RUNNER_TEMP/ram-smoke-ui.xml" "$pkg" ready &&
+                test -n "$(timeout 10 adb shell pidof "$pkg" | tr -d '\r')"; then
+                return 0
+              fi
+              sleep 2
+            done
+            echo "App-owned ready UI not observed by deadline: $1"
+            return 1
+          }
           for app in ram-clean ram-opt; do
             adb install -r "$app/build/app/outputs/flutter-apk/app-debug.apk"
             adb shell am start -W -n "$pkg/.MainActivity" | tee "$RUNNER_TEMP/$app-launch.txt"
-            grep -q '^Status: ok' "$RUNNER_TEMP/$app-launch.txt"
+            # am's short wait can time out on an otherwise booting debug emulator.
+            # Never accept it alone: require the actual app-owned ready label and PID.
+            grep -Eq '^Status: (ok|timeout)$' "$RUNNER_TEMP/$app-launch.txt"
+            wait_ready "$app"
+            echo "RAM_SNAPSHOT_READY_UI $app"
             sleep 12
             for sample in 1 2 3; do
               adb shell dumpsys meminfo "$pkg" > "$RUNNER_TEMP/$app-meminfo-$sample.txt"
@@ -219,14 +239,9 @@ jobs:
             adb shell am force-stop "$pkg"
           done
           adb shell am start -W -n "$pkg/.MainActivity"
-          dump_ui() {
-            adb shell uiautomator dump /sdcard/ram-smoke-ui.xml
-            adb pull /sdcard/ram-smoke-ui.xml "$RUNNER_TEMP/ram-smoke-ui.xml"
-          }
           xy=""
           for i in {1..8}; do
-            dump_ui
-            if xy="$(python3 starter-kits/aivexus/profiles/android-ram-snapshot/verify_ui.py "$RUNNER_TEMP/ram-smoke-ui.xml" "$pkg" button)"; then break; fi
+            if dump_ui && xy="$(python3 starter-kits/aivexus/profiles/android-ram-snapshot/verify_ui.py "$RUNNER_TEMP/ram-smoke-ui.xml" "$pkg" button)"; then break; fi
             sleep 1
           done
           test -n "$xy"
@@ -234,8 +249,7 @@ jobs:
           adb shell input tap "$x" "$y"
           observed=""
           for i in {1..8}; do
-            dump_ui
-            if observed="$(python3 starter-kits/aivexus/profiles/android-ram-snapshot/verify_ui.py "$RUNNER_TEMP/ram-smoke-ui.xml" "$pkg" reading)"; then break; fi
+            if dump_ui && observed="$(python3 starter-kits/aivexus/profiles/android-ram-snapshot/verify_ui.py "$RUNNER_TEMP/ram-smoke-ui.xml" "$pkg" reading)"; then break; fi
             sleep 1
           done
           test -n "$observed"

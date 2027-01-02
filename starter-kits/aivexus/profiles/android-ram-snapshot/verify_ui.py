@@ -5,10 +5,14 @@ import xml.etree.ElementTree as ET
 
 path, package, mode = sys.argv[1:]
 labels = ("Check RAM", "Controlla RAM", "Vérifier la RAM", "Comprobar RAM")
+ready_labels = ("Application ready", "Applicazione pronta", "Application prête", "Aplicación lista")
 for node in ET.parse(path).iter("node"):
     if node.get("package") != package:
         continue
     label = node.get("text", "") or node.get("content-desc", "")
+    if mode == "ready" and label in ready_labels:
+        print("READY")
+        break
     if mode == "button" and label in labels and node.get("enabled") == "true":
         x1, y1, x2, y2 = map(int, re.findall(r"\d+", node.get("bounds", "")))
         if x2 > x1 and y2 > y1:
