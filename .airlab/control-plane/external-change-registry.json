@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2027-01-02T13:25:46Z"
+      "cursor_merged_at": "2027-01-02T14:38:11Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -22185,6 +22185,57 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/d720aadb3322b560882925a03af636f378d23314",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "75881f9ceaa3b73b1511",
+      "status": "UNRECONCILED",
+      "detected_at": "2027-01-02T14:38:57Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "3201fa4265c83a24038fc981d10f1968107baac3",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2027-01-02T13:48:33Z",
+      "title": "fix(assistant): Android explicit Local web evidence budget (#1306) (#1672)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/3201fa4265c83a24038fc981d10f1968107baac3",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "e0036260d28f98d5671f",
+      "status": "UNRECONCILED",
+      "detected_at": "2027-01-02T14:38:57Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "c73cd7df522c48b7045468eccadae2bf6f94cf44",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2027-01-02T14:12:42Z",
+      "title": "Diagnostics: bounded Assistant context selection receipts (#839) (#1673)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/c73cd7df522c48b7045468eccadae2bf6f94cf44",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "7cba737abbcec757e366",
+      "status": "UNRECONCILED",
+      "detected_at": "2027-01-02T14:38:57Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "182f89ba4275e71fae506b5291a7404357b96da7",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2027-01-02T14:38:11Z",
+      "title": "fix(assistant): preserve LOCAL AUTO timed-out runtime recovery guard (#1086) (#1674)",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/182f89ba4275e71fae506b5291a7404357b96da7",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -22195,35 +22246,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2027-01-02T13:39:00Z",
+  "last_scan_at": "2027-01-02T14:38:57Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2027-01-02T13:39:00Z",
+      "last_success_at": "2027-01-02T14:38:57Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2027-01-02T13:39:00Z",
+      "last_success_at": "2027-01-02T14:38:57Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2027-01-02T13:39:00Z",
+      "last_success_at": "2027-01-02T14:38:57Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2027-01-02T13:39:00Z",
+      "last_success_at": "2027-01-02T14:38:57Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2027-01-02T13:39:00Z",
+      "last_success_at": "2027-01-02T14:38:57Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
