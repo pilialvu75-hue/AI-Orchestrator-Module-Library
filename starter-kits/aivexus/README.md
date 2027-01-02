@@ -29,3 +29,30 @@ python generate.py --name my_app --display-name "AIVEXUS My App" --out ./my_app 
 Run from a Library checkout containing pinned commit 5f0b3093c15177dff850a914fcfe52ac7e2fc70a. The generator exports only that updater package into vendor/, copies the owner-approved RendezVous notice UI and native install/download bridge, and adds a local dependency. The generated app is Android-only; the other platforms retain the clean scaffold until physical OTA validation. The feed and APK downloads must belong to the configured public GitHub repository. No embedded credentials. The signing workflow remains opt-in; provision the owner's permanent key and configure signing/README.md before release.
 
 Customer profile starts stable with selector hidden. Tester profile (--tester) keeps the selector; use a separate application ID for tester builds to avoid migrating pending prerelease APKs into customer builds. An in-place tester-to-customer migration is not yet supported. Approved French updater labels preserved; four-language translation and commercial migration tests remain pending. This is a new integration of the approved functionality with dev.3 strict checksum/manifest options; it needs consumer CI and physical tests. No global certification.
+
+## Optional Android RAM snapshot (development candidate)
+
+The RAM Sentinel core is reusable without running the standalone service, and
+without changing any existing app or the default Starter Pack. Generate this
+Android-only candidate explicitly against a local RAM Sentinel checkout:
+
+```powershell
+python generate.py --name ram_demo --display-name "AIVEXUS RAM Demo" --out ./ram_demo --android-ram-snapshot ../AIVEXUS-RAM-Sentinel-
+```
+
+The checkout must contain the immutable candidate commit
+`ffa6a03d2fff82152a6b96ce177130524b12e9b1` from RAM Sentinel PR #2. The generator
+extracts exactly `RamReading.kt` and `RamSnapshotProbe.kt` and verifies both Git
+blob IDs; uncommitted changes are never consumed. It records provenance in the
+generated project. The upstream pin currently has no root LICENSE file; no
+new license or redistribution grant is asserted. Keep this first-party
+development qualification draft until the standalone extraction is independently
+integrated.
+
+Press **Check RAM** to read one local snapshot through the standard Flutter
+Android host channel. No startup sampling, polling, file, analytics, network,
+notifications, additional dependency, service or permission is introduced.
+An unsuccessful reading displays an explicit unavailable state, not zero or
+stale data. The optional profile currently cannot be combined with the distinct
+approved updater profile. The existing default multiplatform and updater
+profiles are unchanged. Physical S24 testing and release are not claimed.
