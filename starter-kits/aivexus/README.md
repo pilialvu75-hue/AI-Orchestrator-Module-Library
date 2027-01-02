@@ -40,14 +40,13 @@ Android-only candidate explicitly against a local RAM Sentinel checkout:
 python generate.py --name ram_demo --display-name "AIVEXUS RAM Demo" --out ./ram_demo --android-ram-snapshot ../AIVEXUS-RAM-Sentinel-
 ```
 
-The checkout must contain the immutable candidate commit
-`ffa6a03d2fff82152a6b96ce177130524b12e9b1` from RAM Sentinel PR #2. The generator
+The checkout must contain the immutable main commit
+`c1e9e0eb3b4e9e150c3cd5312ff890245b84a3c7` integrating RAM Sentinel PR #2. The generator
 extracts exactly `RamReading.kt` and `RamSnapshotProbe.kt` and verifies both Git
 blob IDs; uncommitted changes are never consumed. It records provenance in the
 generated project. The upstream pin currently has no root LICENSE file; no
-new license or redistribution grant is asserted. Keep this first-party
-development qualification draft until the standalone extraction is independently
-integrated.
+new license or redistribution grant is asserted. This consumer remains a first-party development qualification draft pending
+exact-head review and consumer validation.
 
 Press **Check RAM** to read one local snapshot through the standard Flutter
 Android host channel. No startup sampling, polling, file, analytics, network,

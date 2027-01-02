@@ -6,7 +6,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parent
 PROFILE = ROOT / "profiles/android-ram-snapshot"
-PIN = "ffa6a03d2fff82152a6b96ce177130524b12e9b1"
+PIN = "c1e9e0eb3b4e9e150c3cd5312ff890245b84a3c7"
 SOURCE_PREFIX = "app/src/main/kotlin/com/aivexus/ramsentinel/"
 BLOBS = {
     "RamReading.kt": "472d347c330463aebd48a0848b9479e8efe20bf8",
@@ -67,7 +67,7 @@ def install_ram_snapshot(output, name, sources):
     provenance = {
         "repository": REPOSITORY, "commit": PIN,
         "files": {SOURCE_PREFIX + name: blob for name, blob in BLOBS.items()},
-        "qualification": "candidate-source-only; standalone PR #2 not merged at creation",
+        "qualification": "candidate-consumer; standalone extraction integrated in PR #2",
     }
     (output / "RAM-SNAPSHOT-PROVENANCE.json").write_text(
         json.dumps(provenance, indent=2) + "\n", encoding="utf-8")
