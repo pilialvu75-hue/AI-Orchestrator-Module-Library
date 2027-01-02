@@ -16,7 +16,7 @@
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
       "baseline_at": "2026-10-03T16:20:00Z",
-      "cursor_merged_at": "2027-01-02T03:13:42Z"
+      "cursor_merged_at": "2027-01-02T10:22:44Z"
     },
     {
       "repository": "pilialvu75-hue/Ai-orchestrator-diagnostics",
@@ -22083,6 +22083,40 @@
       "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/bc8f29033bfa0b8c5bf062b5967005275d6ca5f9",
       "match_ref": null,
       "reconciliation": null
+    },
+    {
+      "incident_id": "4c0bf87055fa6ef33199",
+      "status": "UNRECONCILED",
+      "detected_at": "2027-01-02T10:38:58Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "direct_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "1524d0785a6ea19ab32ca646c9c3ccb96eb5caa1",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2027-01-02T10:04:11Z",
+      "title": "Studio Web 3D: route stylized figurative descriptions to validated printable plans, explain unsupported responses",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/1524d0785a6ea19ab32ca646c9c3ccb96eb5caa1",
+      "match_ref": null,
+      "reconciliation": null
+    },
+    {
+      "incident_id": "353de18388c98e6213a2",
+      "status": "UNRECONCILED",
+      "detected_at": "2027-01-02T10:38:58Z",
+      "repository": "pilialvu75-hue/Ai-orchestrator-riserva",
+      "kind": "unmatched_merge_commit",
+      "pull_request": null,
+      "merge_sha": null,
+      "commit_sha": "491e3fc7e3db93fa4b00a0726cf8466012653e2e",
+      "head_branch": null,
+      "base_branch": "main",
+      "change_at": "2027-01-02T10:22:44Z",
+      "title": "Merge pull request #1666 from pilialvu75-hue/aivexus-web/cad-figurative-brief",
+      "url": "https://github.com/pilialvu75-hue/Ai-orchestrator-riserva/commit/491e3fc7e3db93fa4b00a0726cf8466012653e2e",
+      "match_ref": null,
+      "reconciliation": null
     }
   ],
   "reconciliation_history": [
@@ -22093,35 +22127,35 @@
       "note": "Known motivating example for CP-HARDEN-03. It predates this incremental detector and is not retroactively reopened."
     }
   ],
-  "last_scan_at": "2027-01-02T09:38:57Z",
+  "last_scan_at": "2027-01-02T10:38:58Z",
   "scan_health": {
     "pilialvu75-hue/AI-Orchestrator-Module-Library": {
       "state": "OK",
-      "last_success_at": "2027-01-02T09:38:57Z",
+      "last_success_at": "2027-01-02T10:38:58Z",
       "last_failure_at": null,
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-riserva": {
       "state": "OK",
-      "last_success_at": "2027-01-02T09:38:57Z",
+      "last_success_at": "2027-01-02T10:38:58Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai-orchestrator-diagnostics": {
       "state": "OK",
-      "last_success_at": "2027-01-02T09:38:57Z",
+      "last_success_at": "2027-01-02T10:38:58Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/AI-Orchestrator-Module-Researcher": {
       "state": "OK",
-      "last_success_at": "2027-01-02T09:38:57Z",
+      "last_success_at": "2027-01-02T10:38:58Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     },
     "pilialvu75-hue/Ai_orchestrator-prova": {
       "state": "OK",
-      "last_success_at": "2027-01-02T09:38:57Z",
+      "last_success_at": "2027-01-02T10:38:58Z",
       "last_failure_at": "2026-10-28T07:39:58Z",
       "error_code": null
     }
